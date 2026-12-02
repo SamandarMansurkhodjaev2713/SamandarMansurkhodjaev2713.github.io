@@ -1,0 +1,120 @@
+[
+  {
+    "state": "index",
+    "audit": {
+      "bodyFont": "Onest, Arial, sans-serif",
+      "clippedText": [],
+      "displayFont": "Oranienbaum, Georgia, serif",
+      "imageTitleCollisions": [],
+      "lang": "ru",
+      "overflow": 0,
+      "smallKeyTargets": [],
+      "textOutside": [],
+      "url": "/ru/projects/",
+      "viewport": {
+        "contentWidth": 383,
+        "height": 843,
+        "width": 390
+      }
+    }
+  },
+  {
+    "state": "grid",
+    "audit": {
+      "bodyFont": "Onest, Arial, sans-serif",
+      "clippedText": [],
+      "displayFont": "Oranienbaum, Georgia, serif",
+      "imageTitleCollisions": [],
+      "lang": "ru",
+      "overflow": 0,
+      "smallKeyTargets": [],
+      "textOutside": [],
+      "url": "/ru/projects/?view=grid",
+      "viewport": {
+        "contentWidth": 383,
+        "height": 843,
+        "width": 390
+      }
+    }
+  },
+  {
+    "state": "event",
+    "audit": {
+      "bodyFont": "Onest, Arial, sans-serif",
+      "clippedText": [],
+      "displayFont": "Oranienbaum, Georgia, serif",
+      "imageTitleCollisions": [],
+      "lang": "ru",
+      "overflow": 0,
+      "smallKeyTargets": [],
+      "textOutside": [],
+      "url": "/ru/projects/?view=grid&filter=event",
+      "viewport": {
+        "contentWidth": 383,
+        "height": 843,
+        "width": 390
+      }
+    },
+    "count": "Проектов: 10"
+  },
+  {
+    "state": "set",
+    "audit": {
+      "bodyFont": "Onest, Arial, sans-serif",
+      "clippedText": [],
+      "displayFont": "Oranienbaum, Georgia, serif",
+      "imageTitleCollisions": [],
+      "lang": "ru",
+      "overflow": 0,
+      "smallKeyTargets": [],
+      "textOutside": [],
+      "url": "/ru/projects/?view=grid&filter=set",
+      "viewport": {
+        "contentWidth": 383,
+        "height": 843,
+        "width": 390
+      }
+    },
+    "count": "Проектов: 2"
+  },
+  {
+    "state": "special",
+    "audit": {
+      "bodyFont": "Onest, Arial, sans-serif",
+      "clippedText": [],
+      "displayFont": "Oranienbaum, Georgia, serif",
+      "imageTitleCollisions": [],
+      "lang": "ru",
+      "overflow": 0,
+      "smallKeyTargets": [],
+      "textOutside": [],
+      "url": "/ru/projects/?view=grid&filter=special",
+      "viewport": {
+        "contentWidth": 383,
+        "height": 843,
+        "width": 390
+      }
+    },
+    "count": "Проектов: 4"
+  },
+  {
+    "state": "all",
+    "audit": {
+      "bodyFont": "Onest, Arial, sans-serif",
+      "clippedText": [],
+      "displayFont": "Oranienbaum, Georgia, serif",
+      "imageTitleCollisions": [],
+      "lang": "ru",
+      "overflow": 0,
+      "smallKeyTargets": [],
+      "textOutside": [],
+      "url": "/ru/projects/?view=grid&filter=all",
+      "viewport": {
+        "contentWidth": 383,
+        "height": 843,
+        "width": 390
+      }
+    },
+    "count": "Проектов: 16"
+  }
+]

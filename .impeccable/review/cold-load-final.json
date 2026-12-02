@@ -1,0 +1,81 @@
+{
+  "current": "http://localhost:4173/assets/media/pushkin-hero-portrait.webp",
+  "fonts": "loaded",
+  "metrics": {
+    "cls": 0,
+    "lcp": 3376,
+    "longTasks": 2
+  },
+  "nav": [
+    {
+      "dcl": 2433.7999999988824,
+      "load": 3146.199999999255
+    }
+  ],
+  "resources": [
+    {
+      "bytes": 30076,
+      "name": "onest-normal-400.woff2",
+      "transfer": 30376
+    },
+    {
+      "bytes": 39812,
+      "name": "oranienbaum-normal-400.woff2",
+      "transfer": 40112
+    },
+    {
+      "bytes": 1098,
+      "name": "fonts.css",
+      "transfer": 1398
+    },
+    {
+      "bytes": 54385,
+      "name": "world.css",
+      "transfer": 54685
+    },
+    {
+      "bytes": 19078,
+      "name": "director.js",
+      "transfer": 19378
+    },
+    {
+      "bytes": 3480,
+      "name": "byro-mark.svg",
+      "transfer": 3780
+    },
+    {
+      "bytes": 55862,
+      "name": "pushkin-hero-portrait.webp",
+      "transfer": 56162
+    },
+    {
+      "bytes": 123910,
+      "name": "pushkin-01.webp",
+      "transfer": 124210
+    },
+    {
+      "bytes": 3480,
+      "name": "byro-mark.svg",
+      "transfer": 3780
+    },
+    {
+      "bytes": 39204,
+      "name": "commissioner-display-550.woff2",
+      "transfer": 39504
+    },
+    {
+      "bytes": 44268,
+      "name": "ibm-plex-mono-normal-400.woff2",
+      "transfer": 44568
+    },
+    {
+      "bytes": 109246,
+      "name": "pushkin-02.webp",
+      "transfer": 109546
+    }
+  ],
+  "viewport": {
+    "h": 620,
+    "w": 390
+  }
+}

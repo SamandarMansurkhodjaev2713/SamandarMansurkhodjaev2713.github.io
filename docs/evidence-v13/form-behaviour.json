@@ -1,0 +1,19 @@
+{
+  "invalid": {
+    "focus": "project",
+    "invalid": [
+      "project",
+      "name",
+      "email"
+    ],
+    "status": "Добавьте идею, имя и email, чтобы подготовить письмо."
+  },
+  "ready": {
+    "direction": "Сценография",
+    "invalid": 0,
+    "progress": "Бриф готов к письму.",
+    "ready": "ready",
+    "valid": true
+  },
+  "submission": "Not triggered; email draft remains user-owned"
+}

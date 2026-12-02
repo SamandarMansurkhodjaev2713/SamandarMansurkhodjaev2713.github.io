@@ -1,0 +1,12 @@
+{
+  "status": "Rendered review complete, two focused findings resolved; publication receipt is generated separately after push",
+  "checked_at": "2026-11-04T00:15:12.9057185Z",
+  "files": {
+    "src/stage.mjs": "ee6f0e4733d70c7645dd4285eb4e890ff659cb1825751dca1b771065b51d85b8",
+    "scripts/build.mjs": "1ae2cbeef57c8d2d8e4cc4c5bb2c455a4d2a025d0d5e7863a3bd8e669eb1dc89",
+    "public/experience.css": "53956888071a34e1c0a8edf01e355ab43f9239c68415c0abf660032da3275f2a",
+    "public/director.js": "d2c3b09081fe807d8ef9c31887539ce438c5285aca3aaaef162214ee6d731958",
+    "public/scene-navigation.mjs": "714c698c3dcf2331f60123b124a111d7384fd55fb61259792091b592b3eb53ca",
+    "public/fonts.css": "096fcd07624cf6b61280957d17368a4299a9f1afba0c937390d79accfa75f055"
+  }
+}

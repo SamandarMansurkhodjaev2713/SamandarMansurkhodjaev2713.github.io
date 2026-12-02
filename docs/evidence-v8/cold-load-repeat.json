@@ -1,0 +1,57 @@
+{
+  "metrics": {
+    "cls": 0,
+    "lcp": 2276,
+    "longTasks": 1
+  },
+  "navigation": [
+    {
+      "bytes": 215136,
+      "dom": 2184,
+      "load": 2295.9000000000233,
+      "ttfb": 47.70000000006985
+    }
+  ],
+  "ready": true,
+  "resources": [
+    {
+      "bytes": 30376,
+      "duration": 633.5999999999767,
+      "name": "onest-normal-400.woff2"
+    },
+    {
+      "bytes": 40112,
+      "duration": 750,
+      "name": "oranienbaum-normal-400.woff2"
+    },
+    {
+      "bytes": 3780,
+      "duration": 193.39999999990687,
+      "name": "byro-mark.svg"
+    },
+    {
+      "bytes": 54496,
+      "duration": 496.80000000004657,
+      "name": "pushkin-01-640.webp"
+    },
+    {
+      "bytes": 3780,
+      "duration": 211.5,
+      "name": "byro-mark.svg"
+    },
+    {
+      "bytes": 3780,
+      "duration": 199.20000000006985,
+      "name": "byro-mark.svg"
+    },
+    {
+      "bytes": 706,
+      "duration": 177.59999999997672,
+      "name": "architectural-lines.svg"
+    }
+  ],
+  "viewport": [
+    390,
+    842
+  ]
+}

@@ -1,0 +1,27 @@
+[
+  {
+    "recent": false,
+    "sources": [
+      {
+        "from": {},
+        "to": {}
+      }
+    ],
+    "time": 1491.5,
+    "value": 0.07940203202458418
+  },
+  {
+    "recent": false,
+    "sources": [
+      {
+        "cls": "header-actions",
+        "from": {},
+        "tag": "DIV",
+        "text": "ENМеню",
+        "to": {}
+      }
+    ],
+    "time": 1741,
+    "value": 0.003857482155160993
+  }
+]

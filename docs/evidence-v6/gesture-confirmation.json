@@ -1,0 +1,12 @@
+{
+  "input": "Synthetic DOM touch events; native dispatch unsupported",
+  "beforeResize": 41.25,
+  "resizeResult": {
+    "expected": 1114.0800000000002,
+    "h": 843,
+    "w": 390,
+    "y": 1113.75
+  },
+  "reverseY": 1171.25,
+  "reverseAfter": 1171.25
+}

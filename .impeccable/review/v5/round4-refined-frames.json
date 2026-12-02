@@ -1,0 +1,33 @@
+{
+  "conditions": "CPU4x; after direct composited property updates and pre-promoted wordmark layer; rAF lab probe, not physical FPS",
+  "runs": [
+    {
+      "width": 390,
+      "result": {
+        "max": 27.70000000001164,
+        "mean": 9.927685950413224,
+        "over34": 0,
+        "p95": 20.70000000001164,
+        "samples": 242
+      },
+      "end": {
+        "reveal": "1",
+        "y": 1113.75
+      }
+    },
+    {
+      "width": 1440,
+      "result": {
+        "max": 34.699999999953434,
+        "mean": 11.278873239436455,
+        "over34": 1,
+        "p95": 21,
+        "samples": 213
+      },
+      "end": {
+        "reveal": "1",
+        "y": 1068.75
+      }
+    }
+  ]
+}

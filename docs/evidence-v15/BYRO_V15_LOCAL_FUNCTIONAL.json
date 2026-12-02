@@ -1,0 +1,20 @@
+{
+  "form": {
+    "focus": "project",
+    "status": "Add your idea, name and email to prepare a message.",
+    "hidden": false,
+    "overflow": 0
+  },
+  "ready": {
+    "checked": "space",
+    "invalid": 0
+  },
+  "fieldCustomPointer": false,
+  "menu": {
+    "open": true,
+    "parent": "DIALOG",
+    "world": "navigation",
+    "mode": "close"
+  },
+  "keyboardCustomPointer": false
+}

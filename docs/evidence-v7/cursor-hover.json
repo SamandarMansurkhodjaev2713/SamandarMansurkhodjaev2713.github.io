@@ -1,0 +1,7 @@
+{
+  "coarse": false,
+  "cursor": "scene-cursor active is-case",
+  "hover": true,
+  "image": "http://localhost:4173/assets/media/pushkin-01-640.webp",
+  "label": "Открыть проект"
+}

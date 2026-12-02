@@ -1,0 +1,37 @@
+{
+  "ended": true,
+  "inert": 2,
+  "metrics": {
+    "cls": 0,
+    "lcp": 2424,
+    "longTasks": 6
+  },
+  "overflow": "",
+  "resources": 204160,
+  "shots": [
+    {
+      "decoded": true,
+      "src": "http://localhost:4173/assets/media/pushkin-03-640.webp"
+    },
+    {
+      "decoded": true,
+      "src": "http://localhost:4173/assets/media/pushkin-03-640.webp"
+    },
+    {
+      "decoded": true,
+      "src": "http://localhost:4173/assets/media/pushkin-02-640.webp"
+    },
+    {
+      "decoded": true,
+      "src": "http://localhost:4173/assets/media/pushkin-02-640.webp"
+    },
+    {
+      "decoded": true,
+      "src": "http://localhost:4173/assets/media/pushkin-01-640.webp"
+    },
+    {
+      "decoded": true,
+      "src": "http://localhost:4173/assets/media/pushkin-01-640.webp"
+    }
+  ]
+}

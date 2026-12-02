@@ -1,0 +1,22 @@
+{
+  "bodyFont": "Onest, Arial, sans-serif",
+  "clippedText": [],
+  "displayFont": "Oranienbaum, Georgia, serif",
+  "imageTitleCollisions": [],
+  "lang": "ru",
+  "overflow": 0,
+  "smallKeyTargets": [],
+  "textOutside": [],
+  "url": "/ru/?qa=final",
+  "viewport": {
+    "contentWidth": 383,
+    "height": 842,
+    "width": 390
+  },
+  "captureMode": "finite CSS animations finished for end-state geometry; gesture performance tested separately",
+  "build": {
+    "css": "aed2aecda9b2",
+    "js": "1a5a3e1b961b",
+    "ready": true
+  }
+}

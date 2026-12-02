@@ -1,0 +1,258 @@
+[
+  {
+    "lang": "ru",
+    "view": "index",
+    "filter": "all",
+    "w": 390,
+    "count": 16,
+    "issues": 0
+  },
+  {
+    "lang": "ru",
+    "view": "index",
+    "filter": "event",
+    "w": 390,
+    "count": 10,
+    "issues": 0
+  },
+  {
+    "lang": "ru",
+    "view": "index",
+    "filter": "set",
+    "w": 390,
+    "count": 2,
+    "issues": 0
+  },
+  {
+    "lang": "ru",
+    "view": "index",
+    "filter": "special",
+    "w": 390,
+    "count": 4,
+    "issues": 0
+  },
+  {
+    "lang": "ru",
+    "view": "grid",
+    "filter": "all",
+    "w": 390,
+    "count": 16,
+    "issues": 0
+  },
+  {
+    "lang": "ru",
+    "view": "grid",
+    "filter": "event",
+    "w": 390,
+    "count": 10,
+    "issues": 0
+  },
+  {
+    "lang": "ru",
+    "view": "grid",
+    "filter": "set",
+    "w": 390,
+    "count": 2,
+    "issues": 0
+  },
+  {
+    "lang": "ru",
+    "view": "grid",
+    "filter": "special",
+    "w": 390,
+    "count": 4,
+    "issues": 0
+  },
+  {
+    "lang": "en",
+    "view": "index",
+    "filter": "all",
+    "w": 390,
+    "count": 16,
+    "issues": 0
+  },
+  {
+    "lang": "en",
+    "view": "index",
+    "filter": "event",
+    "w": 390,
+    "count": 10,
+    "issues": 0
+  },
+  {
+    "lang": "en",
+    "view": "index",
+    "filter": "set",
+    "w": 390,
+    "count": 2,
+    "issues": 0
+  },
+  {
+    "lang": "en",
+    "view": "index",
+    "filter": "special",
+    "w": 390,
+    "count": 4,
+    "issues": 0
+  },
+  {
+    "lang": "en",
+    "view": "grid",
+    "filter": "all",
+    "w": 390,
+    "count": 16,
+    "issues": 0
+  },
+  {
+    "lang": "en",
+    "view": "grid",
+    "filter": "event",
+    "w": 390,
+    "count": 10,
+    "issues": 0
+  },
+  {
+    "lang": "en",
+    "view": "grid",
+    "filter": "set",
+    "w": 390,
+    "count": 2,
+    "issues": 0
+  },
+  {
+    "lang": "en",
+    "view": "grid",
+    "filter": "special",
+    "w": 390,
+    "count": 4,
+    "issues": 0
+  },
+  {
+    "lang": "ru",
+    "view": "index",
+    "filter": "all",
+    "w": 1440,
+    "count": 16,
+    "issues": 0
+  },
+  {
+    "lang": "ru",
+    "view": "index",
+    "filter": "event",
+    "w": 1440,
+    "count": 10,
+    "issues": 0
+  },
+  {
+    "lang": "ru",
+    "view": "index",
+    "filter": "set",
+    "w": 1440,
+    "count": 2,
+    "issues": 0
+  },
+  {
+    "lang": "ru",
+    "view": "index",
+    "filter": "special",
+    "w": 1440,
+    "count": 4,
+    "issues": 0
+  },
+  {
+    "lang": "ru",
+    "view": "grid",
+    "filter": "all",
+    "w": 1440,
+    "count": 16,
+    "issues": 0
+  },
+  {
+    "lang": "ru",
+    "view": "grid",
+    "filter": "event",
+    "w": 1440,
+    "count": 10,
+    "issues": 0
+  },
+  {
+    "lang": "ru",
+    "view": "grid",
+    "filter": "set",
+    "w": 1440,
+    "count": 2,
+    "issues": 0
+  },
+  {
+    "lang": "ru",
+    "view": "grid",
+    "filter": "special",
+    "w": 1440,
+    "count": 4,
+    "issues": 0
+  },
+  {
+    "lang": "en",
+    "view": "index",
+    "filter": "all",
+    "w": 1440,
+    "count": 16,
+    "issues": 0
+  },
+  {
+    "lang": "en",
+    "view": "index",
+    "filter": "event",
+    "w": 1440,
+    "count": 10,
+    "issues": 0
+  },
+  {
+    "lang": "en",
+    "view": "index",
+    "filter": "set",
+    "w": 1440,
+    "count": 2,
+    "issues": 0
+  },
+  {
+    "lang": "en",
+    "view": "index",
+    "filter": "special",
+    "w": 1440,
+    "count": 4,
+    "issues": 0
+  },
+  {
+    "lang": "en",
+    "view": "grid",
+    "filter": "all",
+    "w": 1440,
+    "count": 16,
+    "issues": 0
+  },
+  {
+    "lang": "en",
+    "view": "grid",
+    "filter": "event",
+    "w": 1440,
+    "count": 10,
+    "issues": 0
+  },
+  {
+    "lang": "en",
+    "view": "grid",
+    "filter": "set",
+    "w": 1440,
+    "count": 2,
+    "issues": 0
+  },
+  {
+    "lang": "en",
+    "view": "grid",
+    "filter": "special",
+    "w": 1440,
+    "count": 4,
+    "issues": 0
+  }
+]

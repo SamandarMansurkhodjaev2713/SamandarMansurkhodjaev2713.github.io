@@ -1,0 +1,14 @@
+{
+  "runCount": 1,
+  "initialFindings": 87,
+  "byRule": {
+    "layout-transition": 2,
+    "design-system-font-size": 84,
+    "design-system-color": 1
+  },
+  "layoutWarningsCorrected": [
+    "Cursor width/height transition replaced with transform-only shape",
+    "Founder summary padding made constant"
+  ],
+  "remaining": "Design-token advisories; current system documentation refreshed separately. Detector not rerun; no clean-pass claim."
+}

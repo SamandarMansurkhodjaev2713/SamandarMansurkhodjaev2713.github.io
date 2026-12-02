@@ -1,0 +1,2215 @@
+[
+  {
+    "id": "cathedral-01",
+    "originalUrl": "https://static.tildacdn.com/tild3766-3235-4663-b738-653039653062/20072023_shumovphoto.jpg",
+    "sourcePage": "https://byro.team/",
+    "localPath": "public/assets/media/cathedral-01.webp",
+    "mediaType": "image/webp",
+    "project": "cathedral",
+    "verificationStatus": "source-url-confirmed; gallery-layout-mapped",
+    "evidence": "docs/evidence/gallery-context.json gallery 2",
+    "dimensions": [
+      1680,
+      1120
+    ],
+    "bytes": 133598,
+    "derivative": "Full frame; WebP quality90 method6 from verified original; source aspect ratio retained; no upscale, generative change, retouching or sharpening",
+    "credits": null,
+    "rights": "Not established; official site states permission and attribution required",
+    "useLocations": [
+      "en/index.html",
+      "ru/index.html",
+      "en/projects/index.html",
+      "en/services/index.html",
+      "en/studio/index.html",
+      "en/projects/cathedral/index.html",
+      "en/projects/pushkin-museum/index.html",
+      "ru/projects/index.html",
+      "ru/services/index.html",
+      "ru/studio/index.html",
+      "ru/projects/cathedral/index.html",
+      "ru/projects/pushkin-museum/index.html"
+    ],
+    "sha256": "0aab75cbab943d61f3a27413418b44789eb5904975419dc69859cb5c2986f2ee",
+    "originalDimensions": [
+      1680,
+      1120
+    ],
+    "originalBytes": 178352,
+    "originalSha256": "edd532eecd1ba71c0b0bb08f455628fbcbea44f9343cd7afeb3dd7e7acd3e728",
+    "derivatives": [
+      {
+        "localPath": "public/assets/media/cathedral-01-640.webp",
+        "url": "/assets/media/cathedral-01-640.webp",
+        "width": 640,
+        "height": 427,
+        "bytes": 29510,
+        "sha256": "70f047abd87d543679378b8b991881a119a477fa55655723525f7f97efd1b7a4",
+        "quality": 90,
+        "format": "image/webp"
+      },
+      {
+        "localPath": "public/assets/media/cathedral-01-960.webp",
+        "url": "/assets/media/cathedral-01-960.webp",
+        "width": 960,
+        "height": 640,
+        "bytes": 53578,
+        "sha256": "c2a2fd0bff6edcd75f0476f83f541013ea79cf00ef040da28db54abd3c6b1058",
+        "quality": 90,
+        "format": "image/webp"
+      },
+      {
+        "localPath": "public/assets/media/cathedral-01-1440.webp",
+        "url": "/assets/media/cathedral-01-1440.webp",
+        "width": 1440,
+        "height": 960,
+        "bytes": 99176,
+        "sha256": "0d42841ebbe8bc2dc1e31a509257461d38cc93c112a90c22fa4618e3a334ed2e",
+        "quality": 90,
+        "format": "image/webp"
+      },
+      {
+        "localPath": "public/assets/media/cathedral-01.webp",
+        "url": "/assets/media/cathedral-01.webp",
+        "width": 1680,
+        "height": 1120,
+        "bytes": 133598,
+        "sha256": "0aab75cbab943d61f3a27413418b44789eb5904975419dc69859cb5c2986f2ee",
+        "quality": 90,
+        "format": "image/webp"
+      }
+    ],
+    "sourceProvenance": {
+      "checkedDate": "2026-11-04",
+      "originalUrlUnmodified": true,
+      "fetchedFinalUrl": "https://static.tildacdn.com/tild3766-3235-4663-b738-653039653062/20072023_shumovphoto.jpg",
+      "officialSourceUrlFound": true,
+      "officialHtmlEvidence": "docs/evidence/byro-team-2026-11-04.html",
+      "mappingEvidence": "docs/evidence/gallery-context.json gallery 2",
+      "authenticity": "Same original published on official BYRO site; project/founder mapping inherited from verified source context",
+      "rights": "Published source verified; no unrestricted licence inferred"
+    },
+    "deliveryNotes": "Responsive derivatives require srcset/sizes integration; filename alone does not select mobile payload. Original source width is a hard resolution limit."
+  },
+  {
+    "id": "cathedral-02",
+    "originalUrl": "https://static.tildacdn.com/tild6265-6265-4039-a163-363436303237/20072023_shumovphoto.jpg",
+    "sourcePage": "https://byro.team/",
+    "localPath": "public/assets/media/cathedral-02.webp",
+    "mediaType": "image/webp",
+    "project": "cathedral",
+    "verificationStatus": "source-url-confirmed; gallery-layout-mapped",
+    "evidence": "docs/evidence/gallery-context.json gallery 2",
+    "dimensions": [
+      1680,
+      1120
+    ],
+    "bytes": 70730,
+    "derivative": "Full frame; WebP quality90 method6 from verified original; source aspect ratio retained; no upscale, generative change, retouching or sharpening",
+    "credits": null,
+    "rights": "Not established; official site states permission and attribution required",
+    "useLocations": [
+      "en/index.html",
+      "ru/index.html",
+      "en/services/index.html",
+      "en/projects/cathedral/index.html",
+      "ru/services/index.html",
+      "ru/projects/cathedral/index.html"
+    ],
+    "sha256": "1aa707e1d211c7d794e5eb90f6579d7bf608b13ab8b01ea92f15ba141f06c324",
+    "originalDimensions": [
+      1680,
+      1120
+    ],
+    "originalBytes": 110645,
+    "originalSha256": "d92cb71b596c07e4905823be44bfd176aa3dea64204017fd965cab24dccf0604",
+    "derivatives": [
+      {
+        "localPath": "public/assets/media/cathedral-02-640.webp",
+        "url": "/assets/media/cathedral-02-640.webp",
+        "width": 640,
+        "height": 427,
+        "bytes": 20478,
+        "sha256": "579a9025edb6b24cc93a630974f6716fe297d6b6d2d1c8907d4825f9522c8ccb",
+        "quality": 90,
+        "format": "image/webp"
+      },
+      {
+        "localPath": "public/assets/media/cathedral-02-960.webp",
+        "url": "/assets/media/cathedral-02-960.webp",
+        "width": 960,
+        "height": 640,
+        "bytes": 32600,
+        "sha256": "4c9c75e67c6d11f1aa91e0703d57b04be5d4f012e9fdcfcc5d47db77ce6f27b7",
+        "quality": 90,
+        "format": "image/webp"
+      },
+      {
+        "localPath": "public/assets/media/cathedral-02-1440.webp",
+        "url": "/assets/media/cathedral-02-1440.webp",
+        "width": 1440,
+        "height": 960,
+        "bytes": 54702,
+        "sha256": "434d64c47d63669ea8dcce59bae9d1158ab1feb067f81be581483b620927df65",
+        "quality": 90,
+        "format": "image/webp"
+      },
+      {
+        "localPath": "public/assets/media/cathedral-02.webp",
+        "url": "/assets/media/cathedral-02.webp",
+        "width": 1680,
+        "height": 1120,
+        "bytes": 70730,
+        "sha256": "1aa707e1d211c7d794e5eb90f6579d7bf608b13ab8b01ea92f15ba141f06c324",
+        "quality": 90,
+        "format": "image/webp"
+      }
+    ],
+    "sourceProvenance": {
+      "checkedDate": "2026-11-04",
+      "originalUrlUnmodified": true,
+      "fetchedFinalUrl": "https://static.tildacdn.com/tild6265-6265-4039-a163-363436303237/20072023_shumovphoto.jpg",
+      "officialSourceUrlFound": true,
+      "officialHtmlEvidence": "docs/evidence/byro-team-2026-11-04.html",
+      "mappingEvidence": "docs/evidence/gallery-context.json gallery 2",
+      "authenticity": "Same original published on official BYRO site; project/founder mapping inherited from verified source context",
+      "rights": "Published source verified; no unrestricted licence inferred"
+    },
+    "deliveryNotes": "Responsive derivatives require srcset/sizes integration; filename alone does not select mobile payload. Original source width is a hard resolution limit."
+  },
+  {
+    "id": "pushkin-03",
+    "originalUrl": "https://static.tildacdn.com/tild3335-3033-4637-b730-656135303364/__-154.jpg",
+    "sourcePage": "https://byro.team/",
+    "localPath": "public/assets/media/pushkin-03.webp",
+    "mediaType": "image/webp",
+    "project": "pushkin-museum",
+    "verificationStatus": "source-url-confirmed; gallery-layout-mapped",
+    "evidence": "docs/evidence/gallery-context.json gallery 1",
+    "dimensions": [
+      1680,
+      1117
+    ],
+    "bytes": 85612,
+    "derivative": "Full frame; WebP quality90 method6 from verified original; source aspect ratio retained; no upscale, generative change, retouching or sharpening",
+    "credits": null,
+    "rights": "Not established; official site states permission and attribution required",
+    "useLocations": [
+      "en/projects/pushkin-museum/index.html",
+      "ru/projects/pushkin-museum/index.html"
+    ],
+    "sha256": "5e9c31ae9c8b66cf17008f594fc6f0a11c768e9558269f76bc5d49d7f991eb10",
+    "originalDimensions": [
+      1680,
+      1117
+    ],
+    "originalBytes": 114762,
+    "originalSha256": "53b044335cad8b63b0f7bbde11dc87d99dd00907a91e8d7ebeb6f2e9af57ed85",
+    "derivatives": [
+      {
+        "localPath": "public/assets/media/pushkin-03-640.webp",
+        "url": "/assets/media/pushkin-03-640.webp",
+        "width": 640,
+        "height": 426,
+        "bytes": 16798,
+        "sha256": "9232601d4474e602789d4ecf8e0634e6ced6c68b137cc35bf79a5469f6cdc140",
+        "quality": 90,
+        "format": "image/webp"
+      },
+      {
+        "localPath": "public/assets/media/pushkin-03-960.webp",
+        "url": "/assets/media/pushkin-03-960.webp",
+        "width": 960,
+        "height": 638,
+        "bytes": 30984,
+        "sha256": "f6b38fcc569d4d93ceb84cb5342117a91d7c3042f03a9277076bfabe829fc35b",
+        "quality": 90,
+        "format": "image/webp"
+      },
+      {
+        "localPath": "public/assets/media/pushkin-03-1440.webp",
+        "url": "/assets/media/pushkin-03-1440.webp",
+        "width": 1440,
+        "height": 957,
+        "bytes": 63154,
+        "sha256": "551d5e36f6c7708d97da11c0d2dd182a0019c28f6f734ed02ab93fd81351f51f",
+        "quality": 90,
+        "format": "image/webp"
+      },
+      {
+        "localPath": "public/assets/media/pushkin-03.webp",
+        "url": "/assets/media/pushkin-03.webp",
+        "width": 1680,
+        "height": 1117,
+        "bytes": 85612,
+        "sha256": "5e9c31ae9c8b66cf17008f594fc6f0a11c768e9558269f76bc5d49d7f991eb10",
+        "quality": 90,
+        "format": "image/webp"
+      }
+    ],
+    "sourceProvenance": {
+      "checkedDate": "2026-11-04",
+      "originalUrlUnmodified": true,
+      "fetchedFinalUrl": "https://static.tildacdn.com/tild3335-3033-4637-b730-656135303364/__-154.jpg",
+      "officialSourceUrlFound": true,
+      "officialHtmlEvidence": "docs/evidence/byro-team-2026-11-04.html",
+      "mappingEvidence": "docs/evidence/gallery-context.json gallery 1",
+      "authenticity": "Same original published on official BYRO site; project/founder mapping inherited from verified source context",
+      "rights": "Published source verified; no unrestricted licence inferred"
+    },
+    "deliveryNotes": "Responsive derivatives require srcset/sizes integration; filename alone does not select mobile payload. Original source width is a hard resolution limit."
+  },
+  {
+    "id": "cathedral-03",
+    "originalUrl": "https://static.tildacdn.com/tild3465-6665-4166-b238-373664393233/20072023_shumovphoto.jpg",
+    "sourcePage": "https://byro.team/",
+    "localPath": "public/assets/media/cathedral-03.webp",
+    "mediaType": "image/webp",
+    "project": "cathedral",
+    "verificationStatus": "source-url-confirmed; gallery-layout-mapped",
+    "evidence": "docs/evidence/gallery-context.json gallery 2",
+    "dimensions": [
+      1680,
+      2519
+    ],
+    "bytes": 428608,
+    "derivative": "Full frame; WebP quality90 method6 from verified original; source aspect ratio retained; no upscale, generative change, retouching or sharpening",
+    "credits": null,
+    "rights": "Not established; official site states permission and attribution required",
+    "useLocations": [
+      "en/projects/cathedral/index.html",
+      "ru/projects/cathedral/index.html"
+    ],
+    "sha256": "93465c92da1ed3185479b30071ee9e6c22f70812fa85f3d2af9bcbc7f7b24bf3",
+    "originalDimensions": [
+      1680,
+      2519
+    ],
+    "originalBytes": 524002,
+    "originalSha256": "baf05ab8d068dc79340267c4f79364549720d4aed167a430c5dd106b584f8ecf",
+    "derivatives": [
+      {
+        "localPath": "public/assets/media/cathedral-03-640.webp",
+        "url": "/assets/media/cathedral-03-640.webp",
+        "width": 640,
+        "height": 960,
+        "bytes": 73006,
+        "sha256": "cdc598dd47d63d148f86494f78c8bd5b9883ffd26fb687597c3b17fd2294aaa6",
+        "quality": 90,
+        "format": "image/webp"
+      },
+      {
+        "localPath": "public/assets/media/cathedral-03-960.webp",
+        "url": "/assets/media/cathedral-03-960.webp",
+        "width": 960,
+        "height": 1439,
+        "bytes": 145198,
+        "sha256": "1bd00e82091b38f4fa9d02122494c224bf3785d52015a5f972b8064fd621371c",
+        "quality": 90,
+        "format": "image/webp"
+      },
+      {
+        "localPath": "public/assets/media/cathedral-03.webp",
+        "url": "/assets/media/cathedral-03.webp",
+        "width": 1680,
+        "height": 2519,
+        "bytes": 428608,
+        "sha256": "93465c92da1ed3185479b30071ee9e6c22f70812fa85f3d2af9bcbc7f7b24bf3",
+        "quality": 90,
+        "format": "image/webp"
+      }
+    ],
+    "sourceProvenance": {
+      "checkedDate": "2026-11-04",
+      "originalUrlUnmodified": true,
+      "fetchedFinalUrl": "https://static.tildacdn.com/tild3465-6665-4166-b238-373664393233/20072023_shumovphoto.jpg",
+      "officialSourceUrlFound": true,
+      "officialHtmlEvidence": "docs/evidence/byro-team-2026-11-04.html",
+      "mappingEvidence": "docs/evidence/gallery-context.json gallery 2",
+      "authenticity": "Same original published on official BYRO site; project/founder mapping inherited from verified source context",
+      "rights": "Published source verified; no unrestricted licence inferred"
+    },
+    "deliveryNotes": "Responsive derivatives require srcset/sizes integration; filename alone does not select mobile payload. Original source width is a hard resolution limit."
+  },
+  {
+    "id": "zarina-02",
+    "originalUrl": "https://static.tildacdn.com/tild3338-3638-4035-a564-346462646465/DSC09419.jpg",
+    "sourcePage": "https://byro.team/",
+    "localPath": "public/assets/media/zarina-02.webp",
+    "mediaType": "image/webp",
+    "project": "zarina-rogov",
+    "verificationStatus": "source-url-confirmed; gallery-layout-mapped",
+    "evidence": "docs/evidence/gallery-context.json gallery 3",
+    "dimensions": [
+      1680,
+      1120
+    ],
+    "bytes": 263510,
+    "derivative": "Full frame; WebP quality90 method6 from verified original; source aspect ratio retained; no upscale, generative change, retouching or sharpening",
+    "credits": null,
+    "rights": "Not established; official site states permission and attribution required",
+    "useLocations": [
+      "en/index.html",
+      "ru/index.html",
+      "en/projects/zarina-rogov/index.html",
+      "ru/projects/zarina-rogov/index.html"
+    ],
+    "sha256": "4e4216fc8fa0d18dd34370f4a5d21bf79bd60964224bc59602fce02e9934e1cf",
+    "originalDimensions": [
+      1680,
+      1120
+    ],
+    "originalBytes": 320057,
+    "originalSha256": "f9af727af902cc55d75f8f29d84d062f19fde25ce0fcb4ec04a4dbf2099dd7dc",
+    "derivatives": [
+      {
+        "localPath": "public/assets/media/zarina-02-640.webp",
+        "url": "/assets/media/zarina-02-640.webp",
+        "width": 640,
+        "height": 427,
+        "bytes": 52592,
+        "sha256": "77fbccf8cfe6cc58d85eb50262e79adb7d2f7bedc4b176af0fab55c5a185fe5e",
+        "quality": 90,
+        "format": "image/webp"
+      },
+      {
+        "localPath": "public/assets/media/zarina-02-960.webp",
+        "url": "/assets/media/zarina-02-960.webp",
+        "width": 960,
+        "height": 640,
+        "bytes": 100790,
+        "sha256": "2b2deba34f16bc227f448e4d1844ab33d5576142b17b082177a556e6ed4745bf",
+        "quality": 90,
+        "format": "image/webp"
+      },
+      {
+        "localPath": "public/assets/media/zarina-02-1440.webp",
+        "url": "/assets/media/zarina-02-1440.webp",
+        "width": 1440,
+        "height": 960,
+        "bytes": 198472,
+        "sha256": "9f29b090d98f8a6e443e2bde82feec3d4af35be6aba40b6c78f114aec73cecc0",
+        "quality": 90,
+        "format": "image/webp"
+      },
+      {
+        "localPath": "public/assets/media/zarina-02.webp",
+        "url": "/assets/media/zarina-02.webp",
+        "width": 1680,
+        "height": 1120,
+        "bytes": 263510,
+        "sha256": "4e4216fc8fa0d18dd34370f4a5d21bf79bd60964224bc59602fce02e9934e1cf",
+        "quality": 90,
+        "format": "image/webp"
+      }
+    ],
+    "sourceProvenance": {
+      "checkedDate": "2026-11-04",
+      "originalUrlUnmodified": true,
+      "fetchedFinalUrl": "https://static.tildacdn.com/tild3338-3638-4035-a564-346462646465/DSC09419.jpg",
+      "officialSourceUrlFound": true,
+      "officialHtmlEvidence": "docs/evidence/byro-team-2026-11-04.html",
+      "mappingEvidence": "docs/evidence/gallery-context.json gallery 3",
+      "authenticity": "Same original published on official BYRO site; project/founder mapping inherited from verified source context",
+      "rights": "Published source verified; no unrestricted licence inferred"
+    },
+    "deliveryNotes": "Responsive derivatives require srcset/sizes integration; filename alone does not select mobile payload. Original source width is a hard resolution limit.",
+    "revisionV8Use": "v8: landscape public-talk photograph replaces repeated museum chapter and avoids portrait containment in a landscape plane."
+  },
+  {
+    "id": "zarina-01",
+    "originalUrl": "https://static.tildacdn.com/tild3837-6361-4730-b661-633335313732/Project_Photo_DSC099.jpg",
+    "sourcePage": "https://byro.team/",
+    "localPath": "public/assets/media/zarina-01.webp",
+    "mediaType": "image/webp",
+    "project": "zarina-rogov",
+    "verificationStatus": "source-url-confirmed; gallery-layout-mapped",
+    "evidence": "docs/evidence/gallery-context.json gallery 3",
+    "dimensions": [
+      1680,
+      2520
+    ],
+    "bytes": 725910,
+    "derivative": "Full frame; WebP quality90 method6 from verified original; source aspect ratio retained; no upscale, generative change, retouching or sharpening",
+    "credits": null,
+    "rights": "Not established; official site states permission and attribution required",
+    "useLocations": [
+      "en/index.html",
+      "ru/index.html",
+      "en/projects/index.html",
+      "en/services/index.html",
+      "en/projects/cathedral/index.html",
+      "en/projects/zarina-rogov/index.html",
+      "ru/projects/index.html",
+      "ru/services/index.html",
+      "ru/projects/cathedral/index.html",
+      "ru/projects/zarina-rogov/index.html"
+    ],
+    "sha256": "b0767f9587f33d1bd151886a59ca935ba068001f74b8e3bff04b374e72a096c2",
+    "originalDimensions": [
+      1680,
+      2520
+    ],
+    "originalBytes": 815729,
+    "originalSha256": "24c91aa2411cb576b8256adb126ca81e8209398e200ec3a6c0c43b8acc61732e",
+    "derivatives": [
+      {
+        "localPath": "public/assets/media/zarina-01-640.webp",
+        "url": "/assets/media/zarina-01-640.webp",
+        "width": 640,
+        "height": 960,
+        "bytes": 117304,
+        "sha256": "ef13060d1d2848dee1fd6a2f127a54966c80b3553227cc37897c1a14541206ed",
+        "quality": 90,
+        "format": "image/webp"
+      },
+      {
+        "localPath": "public/assets/media/zarina-01-960.webp",
+        "url": "/assets/media/zarina-01-960.webp",
+        "width": 960,
+        "height": 1440,
+        "bytes": 255406,
+        "sha256": "f96025e789519a4aade7b3e04c095ca08fa3e5963c384cf15265d4fc91758e97",
+        "quality": 90,
+        "format": "image/webp"
+      },
+      {
+        "localPath": "public/assets/media/zarina-01.webp",
+        "url": "/assets/media/zarina-01.webp",
+        "width": 1680,
+        "height": 2520,
+        "bytes": 725910,
+        "sha256": "b0767f9587f33d1bd151886a59ca935ba068001f74b8e3bff04b374e72a096c2",
+        "quality": 90,
+        "format": "image/webp"
+      }
+    ],
+    "sourceProvenance": {
+      "checkedDate": "2026-11-04",
+      "originalUrlUnmodified": true,
+      "fetchedFinalUrl": "https://static.tildacdn.com/tild3837-6361-4730-b661-633335313732/Project_Photo_DSC099.jpg",
+      "officialSourceUrlFound": true,
+      "officialHtmlEvidence": "docs/evidence/byro-team-2026-11-04.html",
+      "mappingEvidence": "docs/evidence/gallery-context.json gallery 3",
+      "authenticity": "Same original published on official BYRO site; project/founder mapping inherited from verified source context",
+      "rights": "Published source verified; no unrestricted licence inferred"
+    },
+    "deliveryNotes": "Responsive derivatives require srcset/sizes integration; filename alone does not select mobile payload. Original source width is a hard resolution limit."
+  },
+  {
+    "id": "zarina-03",
+    "originalUrl": "https://static.tildacdn.com/tild3233-3466-4331-a362-333634633839/Project_Photo_DSC084.jpg",
+    "sourcePage": "https://byro.team/",
+    "localPath": "public/assets/media/zarina-03.webp",
+    "mediaType": "image/webp",
+    "project": "zarina-rogov",
+    "verificationStatus": "source-url-confirmed; gallery-layout-mapped",
+    "evidence": "docs/evidence/gallery-context.json gallery 3",
+    "dimensions": [
+      1680,
+      2520
+    ],
+    "bytes": 450522,
+    "derivative": "Full frame; WebP quality90 method6 from verified original; source aspect ratio retained; no upscale, generative change, retouching or sharpening",
+    "credits": null,
+    "rights": "Not established; official site states permission and attribution required",
+    "useLocations": [
+      "en/projects/zarina-rogov/index.html",
+      "ru/projects/zarina-rogov/index.html"
+    ],
+    "sha256": "ba554897123b414f51a78bb4f0d3747afe6c1222a58b4b7252b43de4e486a2e1",
+    "originalDimensions": [
+      1680,
+      2520
+    ],
+    "originalBytes": 577522,
+    "originalSha256": "57fa9e2976c79b892b53130e76cf2511f04b8823d73832d586fb7c5a344ef842",
+    "derivatives": [
+      {
+        "localPath": "public/assets/media/zarina-03-640.webp",
+        "url": "/assets/media/zarina-03-640.webp",
+        "width": 640,
+        "height": 960,
+        "bytes": 95144,
+        "sha256": "f32c0ad54606ecdea973d41ccbcb95cdfdc85ab3d08aaa381b66251c0c404d51",
+        "quality": 90,
+        "format": "image/webp"
+      },
+      {
+        "localPath": "public/assets/media/zarina-03-960.webp",
+        "url": "/assets/media/zarina-03-960.webp",
+        "width": 960,
+        "height": 1440,
+        "bytes": 175496,
+        "sha256": "353cd35f865a80e3fefb2da49dae5796c2cba62669a06e11af4561a8d871915c",
+        "quality": 90,
+        "format": "image/webp"
+      },
+      {
+        "localPath": "public/assets/media/zarina-03.webp",
+        "url": "/assets/media/zarina-03.webp",
+        "width": 1680,
+        "height": 2520,
+        "bytes": 450522,
+        "sha256": "ba554897123b414f51a78bb4f0d3747afe6c1222a58b4b7252b43de4e486a2e1",
+        "quality": 90,
+        "format": "image/webp"
+      }
+    ],
+    "sourceProvenance": {
+      "checkedDate": "2026-11-04",
+      "originalUrlUnmodified": true,
+      "fetchedFinalUrl": "https://static.tildacdn.com/tild3233-3466-4331-a362-333634633839/Project_Photo_DSC084.jpg",
+      "officialSourceUrlFound": true,
+      "officialHtmlEvidence": "docs/evidence/byro-team-2026-11-04.html",
+      "mappingEvidence": "docs/evidence/gallery-context.json gallery 3",
+      "authenticity": "Same original published on official BYRO site; project/founder mapping inherited from verified source context",
+      "rights": "Published source verified; no unrestricted licence inferred"
+    },
+    "deliveryNotes": "Responsive derivatives require srcset/sizes integration; filename alone does not select mobile payload. Original source width is a hard resolution limit."
+  },
+  {
+    "id": "pushkin-01",
+    "originalUrl": "https://static.tildacdn.com/tild3665-6263-4433-b332-663030396463/____.png",
+    "sourcePage": "https://byro.team/",
+    "localPath": "public/assets/media/pushkin-01.webp",
+    "sceneTreatments": [
+      "v7: the same authentic frame is optically aligned inside the unchanged BYRO silhouette and across the HERO background; bounded local light uses another rendering of this same source"
+    ],
+    "mediaType": "image/webp",
+    "project": "pushkin-museum",
+    "verificationStatus": "source-url-confirmed; gallery-layout-mapped",
+    "evidence": "docs/evidence/gallery-context.json gallery 1",
+    "dimensions": [
+      1680,
+      1117
+    ],
+    "bytes": 243678,
+    "derivative": "Full frame; WebP quality90 method6 from verified original; source aspect ratio retained; no upscale, generative change, retouching or sharpening",
+    "credits": null,
+    "rights": "Not established; official site states permission and attribution required",
+    "useLocations": [
+      "en/index.html",
+      "ru/index.html",
+      "en/projects/index.html",
+      "en/projects/graphic/index.html",
+      "en/projects/pushkin-museum/index.html",
+      "ru/projects/index.html",
+      "ru/projects/graphic/index.html",
+      "ru/projects/pushkin-museum/index.html"
+    ],
+    "sha256": "221463cbfbbe2540183abd0aefb4b0d981d2c5226054a53d998924c95de8b7b8",
+    "originalDimensions": [
+      1680,
+      1117
+    ],
+    "originalBytes": 2606535,
+    "originalSha256": "2387ec4fb5ccdb6dd137c04025d6edf581b02eeb18d64c817e92b4250e00c241",
+    "derivatives": [
+      {
+        "localPath": "public/assets/media/pushkin-01-640.webp",
+        "url": "/assets/media/pushkin-01-640.webp",
+        "width": 640,
+        "height": 426,
+        "bytes": 54196,
+        "sha256": "787873b4e2596d47c99e0220c90b6f92c1709f0d72f6647046fd4a08d6a7703f",
+        "quality": 90,
+        "format": "image/webp"
+      },
+      {
+        "localPath": "public/assets/media/pushkin-01-960.webp",
+        "url": "/assets/media/pushkin-01-960.webp",
+        "width": 960,
+        "height": 638,
+        "bytes": 106174,
+        "sha256": "910569c784d57ddddab77dc5443b41d86a5adcd5ac4eccf07a06af0e7454856f",
+        "quality": 90,
+        "format": "image/webp"
+      },
+      {
+        "localPath": "public/assets/media/pushkin-01-1440.webp",
+        "url": "/assets/media/pushkin-01-1440.webp",
+        "width": 1440,
+        "height": 957,
+        "bytes": 192524,
+        "sha256": "5d741949dd2370afcb53c38c8723a9ee4ba248472131391e64de58162d65c123",
+        "quality": 90,
+        "format": "image/webp"
+      },
+      {
+        "localPath": "public/assets/media/pushkin-01.webp",
+        "url": "/assets/media/pushkin-01.webp",
+        "width": 1680,
+        "height": 1117,
+        "bytes": 243678,
+        "sha256": "221463cbfbbe2540183abd0aefb4b0d981d2c5226054a53d998924c95de8b7b8",
+        "quality": 90,
+        "format": "image/webp"
+      }
+    ],
+    "sourceProvenance": {
+      "checkedDate": "2026-11-04",
+      "originalUrlUnmodified": true,
+      "fetchedFinalUrl": "https://static.tildacdn.com/tild3665-6263-4433-b332-663030396463/____.png",
+      "officialSourceUrlFound": true,
+      "officialHtmlEvidence": "docs/evidence/byro-team-2026-11-04.html",
+      "mappingEvidence": "docs/evidence/gallery-context.json gallery 1",
+      "authenticity": "Same original published on official BYRO site; project/founder mapping inherited from verified source context",
+      "rights": "Published source verified; no unrestricted licence inferred"
+    },
+    "deliveryNotes": "Responsive derivatives require srcset/sizes integration; filename alone does not select mobile payload. Original source width is a hard resolution limit.",
+    "revisionV8Use": "v8: exact photograph reused in aligned HERO type and a small architectural foreground column cut in code; original file and source mapping unchanged."
+  },
+  {
+    "id": "pushkin-02",
+    "originalUrl": "https://static.tildacdn.com/tild3465-6261-4463-b165-333562353639/__-.png",
+    "sourcePage": "https://byro.team/",
+    "localPath": "public/assets/media/pushkin-02.webp",
+    "sceneTreatments": [
+      "v7: continuous occasion/Approach room and museum chapter; the decoded responsive frame briefly textures the word occasion without a new image request; no before/after or real-video claim"
+    ],
+    "mediaType": "image/webp",
+    "project": "pushkin-museum",
+    "verificationStatus": "source-url-confirmed; gallery-layout-mapped",
+    "evidence": "docs/evidence/gallery-context.json gallery 1",
+    "dimensions": [
+      1680,
+      1117
+    ],
+    "bytes": 220766,
+    "derivative": "Full frame; WebP quality90 method6 from verified original; source aspect ratio retained; no upscale, generative change, retouching or sharpening",
+    "credits": null,
+    "rights": "Not established; official site states permission and attribution required",
+    "useLocations": [
+      "en/index.html",
+      "ru/index.html",
+      "en/contact/index.html",
+      "en/projects/index.html",
+      "en/services/index.html",
+      "en/studio/index.html",
+      "en/projects/alfa-bank/index.html",
+      "en/projects/art-auction/index.html",
+      "en/projects/blazar/index.html",
+      "en/projects/cathedral/index.html",
+      "en/projects/circus/index.html",
+      "en/projects/estate/index.html",
+      "en/projects/graphic/index.html",
+      "en/projects/hamlet/index.html",
+      "en/projects/mr-group/index.html",
+      "en/projects/print/index.html",
+      "en/projects/product-launch/index.html",
+      "en/projects/pushkin-museum/index.html",
+      "en/projects/sminex/index.html",
+      "en/projects/symphony/index.html",
+      "en/projects/winter-moscow/index.html",
+      "en/projects/zarina-rogov/index.html",
+      "ru/contact/index.html",
+      "ru/projects/index.html",
+      "ru/services/index.html",
+      "ru/studio/index.html",
+      "ru/projects/alfa-bank/index.html",
+      "ru/projects/art-auction/index.html",
+      "ru/projects/blazar/index.html",
+      "ru/projects/cathedral/index.html",
+      "ru/projects/circus/index.html",
+      "ru/projects/estate/index.html",
+      "ru/projects/graphic/index.html",
+      "ru/projects/hamlet/index.html",
+      "ru/projects/mr-group/index.html",
+      "ru/projects/print/index.html",
+      "ru/projects/product-launch/index.html",
+      "ru/projects/pushkin-museum/index.html",
+      "ru/projects/sminex/index.html",
+      "ru/projects/symphony/index.html",
+      "ru/projects/winter-moscow/index.html",
+      "ru/projects/zarina-rogov/index.html"
+    ],
+    "sha256": "c5614c9873df664e21b559b81e9721ca64a76ed0033236c4fbba9d6687d06f71",
+    "originalDimensions": [
+      1680,
+      1117
+    ],
+    "originalBytes": 2461987,
+    "originalSha256": "f8f35fb1e89ea33b088c912b0b3067c95783551bc5ebd51705986f210be2d1d3",
+    "derivatives": [
+      {
+        "localPath": "public/assets/media/pushkin-02-640.webp",
+        "url": "/assets/media/pushkin-02-640.webp",
+        "width": 640,
+        "height": 426,
+        "bytes": 49732,
+        "sha256": "eed3f3fa6311b459b41a679a771f76e7ce5a61b6511e98856481dc3fab5c59eb",
+        "quality": 90,
+        "format": "image/webp"
+      },
+      {
+        "localPath": "public/assets/media/pushkin-02-960.webp",
+        "url": "/assets/media/pushkin-02-960.webp",
+        "width": 960,
+        "height": 638,
+        "bytes": 93812,
+        "sha256": "e4ada020a05ce2663e0b331851afbc2afd636320fb2f046fd26c7429f1d0af2a",
+        "quality": 90,
+        "format": "image/webp"
+      },
+      {
+        "localPath": "public/assets/media/pushkin-02-1440.webp",
+        "url": "/assets/media/pushkin-02-1440.webp",
+        "width": 1440,
+        "height": 957,
+        "bytes": 178016,
+        "sha256": "441e534319afb07afaf229178f3e4edf647a5446fe105a2bae5d084ab611a6fa",
+        "quality": 90,
+        "format": "image/webp"
+      },
+      {
+        "localPath": "public/assets/media/pushkin-02.webp",
+        "url": "/assets/media/pushkin-02.webp",
+        "width": 1680,
+        "height": 1117,
+        "bytes": 220766,
+        "sha256": "c5614c9873df664e21b559b81e9721ca64a76ed0033236c4fbba9d6687d06f71",
+        "quality": 90,
+        "format": "image/webp"
+      }
+    ],
+    "sourceProvenance": {
+      "checkedDate": "2026-11-04",
+      "originalUrlUnmodified": true,
+      "fetchedFinalUrl": "https://static.tildacdn.com/tild3465-6261-4463-b165-333562353639/__-.png",
+      "officialSourceUrlFound": true,
+      "officialHtmlEvidence": "docs/evidence/byro-team-2026-11-04.html",
+      "mappingEvidence": "docs/evidence/gallery-context.json gallery 1",
+      "authenticity": "Same original published on official BYRO site; project/founder mapping inherited from verified source context",
+      "rights": "Published source verified; no unrestricted licence inferred"
+    },
+    "deliveryNotes": "Responsive derivatives require srcset/sizes integration; filename alone does not select mobile payload. Original source width is a hard resolution limit."
+  },
+  {
+    "id": "hamlet-01",
+    "originalUrl": "https://static.tildacdn.com/tild6138-6662-4661-a562-373631663535/BoykoS_Oct_16_2024_6.jpg",
+    "sourcePage": "https://byro.team/",
+    "localPath": "public/assets/media/hamlet-01.webp",
+    "mediaType": "image/webp",
+    "project": "hamlet",
+    "verificationStatus": "source-url-confirmed; gallery-layout-mapped",
+    "evidence": "docs/evidence/gallery-context.json gallery 0",
+    "dimensions": [
+      1680,
+      1119
+    ],
+    "bytes": 243106,
+    "derivative": "Full frame; WebP quality90 method6 from verified original; source aspect ratio retained; no upscale, generative change, retouching or sharpening",
+    "credits": null,
+    "rights": "Not established; official site states permission and attribution required",
+    "useLocations": [
+      "en/index.html",
+      "ru/index.html",
+      "en/projects/index.html",
+      "en/studio/index.html",
+      "en/projects/hamlet/index.html",
+      "en/projects/zarina-rogov/index.html",
+      "ru/projects/index.html",
+      "ru/studio/index.html",
+      "ru/projects/hamlet/index.html",
+      "ru/projects/zarina-rogov/index.html"
+    ],
+    "sha256": "f0e7920c91a608406653e6c128a417729477a2b51c7b972a2d1ab4bb4d87dbb7",
+    "originalDimensions": [
+      1680,
+      1119
+    ],
+    "originalBytes": 282379,
+    "originalSha256": "aaff19e11ac1afb03f554af5e864de4e58f9153dd70e52fb0ffcdf6e8beb25ac",
+    "derivatives": [
+      {
+        "localPath": "public/assets/media/hamlet-01-640.webp",
+        "url": "/assets/media/hamlet-01-640.webp",
+        "width": 640,
+        "height": 426,
+        "bytes": 51280,
+        "sha256": "fa749f4d008d1b138a7b7d526cb4ee1cfdabf84e24dba2609c6d8e1ef117a697",
+        "quality": 90,
+        "format": "image/webp"
+      },
+      {
+        "localPath": "public/assets/media/hamlet-01-960.webp",
+        "url": "/assets/media/hamlet-01-960.webp",
+        "width": 960,
+        "height": 639,
+        "bytes": 95742,
+        "sha256": "546e2ec623ff74d863b2adec85adf6d3872f0a6be87a349ffef72bdff8dfc800",
+        "quality": 90,
+        "format": "image/webp"
+      },
+      {
+        "localPath": "public/assets/media/hamlet-01-1440.webp",
+        "url": "/assets/media/hamlet-01-1440.webp",
+        "width": 1440,
+        "height": 959,
+        "bytes": 182370,
+        "sha256": "c1c30d4fd5d3c2c6870518915979c8c8ec19f1b86f1ea9c0d068c1cd7c4ac5b8",
+        "quality": 90,
+        "format": "image/webp"
+      },
+      {
+        "localPath": "public/assets/media/hamlet-01.webp",
+        "url": "/assets/media/hamlet-01.webp",
+        "width": 1680,
+        "height": 1119,
+        "bytes": 243106,
+        "sha256": "f0e7920c91a608406653e6c128a417729477a2b51c7b972a2d1ab4bb4d87dbb7",
+        "quality": 90,
+        "format": "image/webp"
+      }
+    ],
+    "sourceProvenance": {
+      "checkedDate": "2026-11-04",
+      "originalUrlUnmodified": true,
+      "fetchedFinalUrl": "https://static.tildacdn.com/tild6138-6662-4661-a562-373631663535/BoykoS_Oct_16_2024_6.jpg",
+      "officialSourceUrlFound": true,
+      "officialHtmlEvidence": "docs/evidence/byro-team-2026-11-04.html",
+      "mappingEvidence": "docs/evidence/gallery-context.json gallery 0",
+      "authenticity": "Same original published on official BYRO site; project/founder mapping inherited from verified source context",
+      "rights": "Published source verified; no unrestricted licence inferred"
+    },
+    "deliveryNotes": "Responsive derivatives require srcset/sizes integration; filename alone does not select mobile payload. Original source width is a hard resolution limit."
+  },
+  {
+    "id": "hamlet-02",
+    "originalUrl": "https://static.tildacdn.com/tild3833-3439-4561-b332-643336316266/BoykoS_Oct_16_2024.jpg",
+    "sourcePage": "https://byro.team/",
+    "localPath": "public/assets/media/hamlet-02.webp",
+    "mediaType": "image/webp",
+    "project": "hamlet",
+    "verificationStatus": "source-url-confirmed; gallery-layout-mapped",
+    "evidence": "docs/evidence/gallery-context.json gallery 0",
+    "dimensions": [
+      1680,
+      1031
+    ],
+    "bytes": 285962,
+    "derivative": "Full frame; WebP quality90 method6 from verified original; source aspect ratio retained; no upscale, generative change, retouching or sharpening",
+    "credits": null,
+    "rights": "Not established; official site states permission and attribution required",
+    "useLocations": [
+      "en/index.html",
+      "ru/index.html",
+      "en/projects/hamlet/index.html",
+      "ru/projects/hamlet/index.html"
+    ],
+    "sha256": "8266f94d948921f6f861ea58c255163a13d9f71d97023c0b8585f04d87f976a0",
+    "originalDimensions": [
+      1680,
+      1031
+    ],
+    "originalBytes": 297947,
+    "originalSha256": "83694475f8223a8297fcafcce8fa19aef9ba2c68e3ec4bc34ef12bac7b5cc259",
+    "derivatives": [
+      {
+        "localPath": "public/assets/media/hamlet-02-640.webp",
+        "url": "/assets/media/hamlet-02-640.webp",
+        "width": 640,
+        "height": 393,
+        "bytes": 61862,
+        "sha256": "abd2f951fccdfc52c1d67a9bf57bdd263288ab1107c4130ac40846ca31944b5b",
+        "quality": 90,
+        "format": "image/webp"
+      },
+      {
+        "localPath": "public/assets/media/hamlet-02-960.webp",
+        "url": "/assets/media/hamlet-02-960.webp",
+        "width": 960,
+        "height": 589,
+        "bytes": 116998,
+        "sha256": "ceb16d9ac921e1b791a08246b192b24f6edffc998cdf465b96c8626d0b9cb7d7",
+        "quality": 90,
+        "format": "image/webp"
+      },
+      {
+        "localPath": "public/assets/media/hamlet-02-1440.webp",
+        "url": "/assets/media/hamlet-02-1440.webp",
+        "width": 1440,
+        "height": 884,
+        "bytes": 221474,
+        "sha256": "1fe5924d333c554f2c6125c65be1017e658b0af6ab8ffe6c09465fb627482e85",
+        "quality": 90,
+        "format": "image/webp"
+      },
+      {
+        "localPath": "public/assets/media/hamlet-02.webp",
+        "url": "/assets/media/hamlet-02.webp",
+        "width": 1680,
+        "height": 1031,
+        "bytes": 285962,
+        "sha256": "8266f94d948921f6f861ea58c255163a13d9f71d97023c0b8585f04d87f976a0",
+        "quality": 90,
+        "format": "image/webp"
+      }
+    ],
+    "sourceProvenance": {
+      "checkedDate": "2026-11-04",
+      "originalUrlUnmodified": true,
+      "fetchedFinalUrl": "https://static.tildacdn.com/tild3833-3439-4561-b332-643336316266/BoykoS_Oct_16_2024.jpg",
+      "officialSourceUrlFound": true,
+      "officialHtmlEvidence": "docs/evidence/byro-team-2026-11-04.html",
+      "mappingEvidence": "docs/evidence/gallery-context.json gallery 0",
+      "authenticity": "Same original published on official BYRO site; project/founder mapping inherited from verified source context",
+      "rights": "Published source verified; no unrestricted licence inferred"
+    },
+    "deliveryNotes": "Responsive derivatives require srcset/sizes integration; filename alone does not select mobile payload. Original source width is a hard resolution limit."
+  },
+  {
+    "id": "hamlet-03",
+    "originalUrl": "https://static.tildacdn.com/tild3436-3962-4565-a661-353465346464/BoykoS_Oct_16_2024_5.jpg",
+    "sourcePage": "https://byro.team/",
+    "localPath": "public/assets/media/hamlet-03.webp",
+    "mediaType": "image/webp",
+    "project": "hamlet",
+    "verificationStatus": "source-url-confirmed; gallery-layout-mapped",
+    "evidence": "docs/evidence/gallery-context.json gallery 0",
+    "dimensions": [
+      1680,
+      2524
+    ],
+    "bytes": 746614,
+    "derivative": "Full frame; WebP quality90 method6 from verified original; source aspect ratio retained; no upscale, generative change, retouching or sharpening",
+    "credits": null,
+    "rights": "Not established; official site states permission and attribution required",
+    "useLocations": [
+      "en/projects/hamlet/index.html",
+      "ru/projects/hamlet/index.html"
+    ],
+    "sha256": "f7fb94a8aff340926727fea058e6882fc4e11caa42871a1cdeb4b32f22d486ed",
+    "originalDimensions": [
+      1680,
+      2524
+    ],
+    "originalBytes": 805525,
+    "originalSha256": "5f5df2d57cc3708bd1899ba3d430a809fb791dca1b59172edb4837e8694b5dc5",
+    "derivatives": [
+      {
+        "localPath": "public/assets/media/hamlet-03-640.webp",
+        "url": "/assets/media/hamlet-03-640.webp",
+        "width": 640,
+        "height": 962,
+        "bytes": 166436,
+        "sha256": "2324e159cdd3910c3e3b0479df92504eef842b9f61d476cafb2554bdb7d2992c",
+        "quality": 90,
+        "format": "image/webp"
+      },
+      {
+        "localPath": "public/assets/media/hamlet-03-960.webp",
+        "url": "/assets/media/hamlet-03-960.webp",
+        "width": 960,
+        "height": 1442,
+        "bytes": 307330,
+        "sha256": "cc0535b250c057c2ca87a2890683f5d295415b31bae96b49b4bb8826dcd0c857",
+        "quality": 90,
+        "format": "image/webp"
+      },
+      {
+        "localPath": "public/assets/media/hamlet-03.webp",
+        "url": "/assets/media/hamlet-03.webp",
+        "width": 1680,
+        "height": 2524,
+        "bytes": 746614,
+        "sha256": "f7fb94a8aff340926727fea058e6882fc4e11caa42871a1cdeb4b32f22d486ed",
+        "quality": 90,
+        "format": "image/webp"
+      }
+    ],
+    "sourceProvenance": {
+      "checkedDate": "2026-11-04",
+      "originalUrlUnmodified": true,
+      "fetchedFinalUrl": "https://static.tildacdn.com/tild3436-3962-4565-a661-353465346464/BoykoS_Oct_16_2024_5.jpg",
+      "officialSourceUrlFound": true,
+      "officialHtmlEvidence": "docs/evidence/byro-team-2026-11-04.html",
+      "mappingEvidence": "docs/evidence/gallery-context.json gallery 0",
+      "authenticity": "Same original published on official BYRO site; project/founder mapping inherited from verified source context",
+      "rights": "Published source verified; no unrestricted licence inferred"
+    },
+    "deliveryNotes": "Responsive derivatives require srcset/sizes integration; filename alone does not select mobile payload. Original source width is a hard resolution limit."
+  },
+  {
+    "id": "auction-02",
+    "originalUrl": "https://static.tildacdn.com/tild3466-3034-4466-b632-323766386164/BoykoS_2005-06-25.jpg",
+    "sourcePage": "https://byro.team/",
+    "localPath": "public/assets/media/auction-02.webp",
+    "mediaType": "image/webp",
+    "project": "art-auction",
+    "verificationStatus": "source-url-confirmed; gallery-layout-mapped",
+    "evidence": "docs/evidence/gallery-context.json gallery 6",
+    "dimensions": [
+      1680,
+      2519
+    ],
+    "bytes": 261228,
+    "derivative": "Full frame; WebP quality90 method6 from verified original; source aspect ratio retained; no upscale, generative change, retouching or sharpening",
+    "credits": null,
+    "rights": "Not established; official site states permission and attribution required",
+    "useLocations": [
+      "en/projects/art-auction/index.html",
+      "ru/projects/art-auction/index.html"
+    ],
+    "sha256": "5c291010b763031af3ae7a0a0582cfff3c5d17a1b3d3990fc95c28537ac5e77c",
+    "originalDimensions": [
+      1680,
+      2519
+    ],
+    "originalBytes": 318716,
+    "originalSha256": "fe53dd9acc7456296029212648da75fdf1a0c7c5e2636c240ec6224185258cf6",
+    "derivatives": [
+      {
+        "localPath": "public/assets/media/auction-02-640.webp",
+        "url": "/assets/media/auction-02-640.webp",
+        "width": 640,
+        "height": 960,
+        "bytes": 53354,
+        "sha256": "d9a98737f8c1e6d7afd8cfc6426c0aeb4ebccfeaae1c457c96d444b6a255dd79",
+        "quality": 90,
+        "format": "image/webp"
+      },
+      {
+        "localPath": "public/assets/media/auction-02-960.webp",
+        "url": "/assets/media/auction-02-960.webp",
+        "width": 960,
+        "height": 1439,
+        "bytes": 102492,
+        "sha256": "2706db9d3ba607a9536b4dc9c38ac836c5885b45e6d767e1572044a950e5b519",
+        "quality": 90,
+        "format": "image/webp"
+      },
+      {
+        "localPath": "public/assets/media/auction-02.webp",
+        "url": "/assets/media/auction-02.webp",
+        "width": 1680,
+        "height": 2519,
+        "bytes": 261228,
+        "sha256": "5c291010b763031af3ae7a0a0582cfff3c5d17a1b3d3990fc95c28537ac5e77c",
+        "quality": 90,
+        "format": "image/webp"
+      }
+    ],
+    "sourceProvenance": {
+      "checkedDate": "2026-11-04",
+      "originalUrlUnmodified": true,
+      "fetchedFinalUrl": "https://static.tildacdn.com/tild3466-3034-4466-b632-323766386164/BoykoS_2005-06-25.jpg",
+      "officialSourceUrlFound": true,
+      "officialHtmlEvidence": "docs/evidence/byro-team-2026-11-04.html",
+      "mappingEvidence": "docs/evidence/gallery-context.json gallery 6",
+      "authenticity": "Same original published on official BYRO site; project/founder mapping inherited from verified source context",
+      "rights": "Published source verified; no unrestricted licence inferred"
+    },
+    "deliveryNotes": "Responsive derivatives require srcset/sizes integration; filename alone does not select mobile payload. Original source width is a hard resolution limit."
+  },
+  {
+    "id": "sminex-03",
+    "originalUrl": "https://static.tildacdn.com/tild3731-3038-4862-b535-323835626638/image.png",
+    "sourcePage": "https://byro.team/",
+    "localPath": "public/assets/media/sminex-03.webp",
+    "mediaType": "image/webp",
+    "project": "sminex",
+    "verificationStatus": "source-url-confirmed; gallery-layout-mapped",
+    "evidence": "docs/evidence/gallery-context.json gallery 5",
+    "dimensions": [
+      1048,
+      747
+    ],
+    "bytes": 94882,
+    "derivative": "Full frame; WebP quality90 method6 from verified original; source aspect ratio retained; no upscale, generative change, retouching or sharpening",
+    "credits": null,
+    "rights": "Not established; official site states permission and attribution required",
+    "useLocations": [
+      "en/projects/sminex/index.html",
+      "ru/projects/sminex/index.html"
+    ],
+    "sha256": "387a52437c7b4791375b98a47daeeb27ad7867725519842b9d1a89cc0dc23cf4",
+    "originalDimensions": [
+      1048,
+      747
+    ],
+    "originalBytes": 1022239,
+    "originalSha256": "ab51e8647d81c97f726e659c24b3498a5b99cd384c41237e4a85e6c1703ba788",
+    "derivatives": [
+      {
+        "localPath": "public/assets/media/sminex-03-640.webp",
+        "url": "/assets/media/sminex-03-640.webp",
+        "width": 640,
+        "height": 456,
+        "bytes": 42134,
+        "sha256": "e0c1ae4c980b50bd40c26f1442baff638ba020c6c2b3b7337dd9c47f236c92f8",
+        "quality": 90,
+        "format": "image/webp"
+      },
+      {
+        "localPath": "public/assets/media/sminex-03.webp",
+        "url": "/assets/media/sminex-03.webp",
+        "width": 1048,
+        "height": 747,
+        "bytes": 94882,
+        "sha256": "387a52437c7b4791375b98a47daeeb27ad7867725519842b9d1a89cc0dc23cf4",
+        "quality": 90,
+        "format": "image/webp"
+      }
+    ],
+    "sourceProvenance": {
+      "checkedDate": "2026-11-04",
+      "originalUrlUnmodified": true,
+      "fetchedFinalUrl": "https://static.tildacdn.com/tild3731-3038-4862-b535-323835626638/image.png",
+      "officialSourceUrlFound": true,
+      "officialHtmlEvidence": "docs/evidence/byro-team-2026-11-04.html",
+      "mappingEvidence": "docs/evidence/gallery-context.json gallery 5",
+      "authenticity": "Same original published on official BYRO site; project/founder mapping inherited from verified source context",
+      "rights": "Published source verified; no unrestricted licence inferred"
+    },
+    "deliveryNotes": "Responsive derivatives require srcset/sizes integration; filename alone does not select mobile payload. Original source width is a hard resolution limit."
+  },
+  {
+    "id": "sminex-02",
+    "originalUrl": "https://static.tildacdn.com/tild3333-6162-4364-b663-333431626165/image-1.png",
+    "sourcePage": "https://byro.team/",
+    "localPath": "public/assets/media/sminex-02.webp",
+    "mediaType": "image/webp",
+    "project": "sminex",
+    "verificationStatus": "source-url-confirmed; gallery-layout-mapped",
+    "evidence": "docs/evidence/gallery-context.json gallery 5",
+    "dimensions": [
+      1048,
+      747
+    ],
+    "bytes": 131762,
+    "derivative": "Full frame; WebP quality90 method6 from verified original; source aspect ratio retained; no upscale, generative change, retouching or sharpening",
+    "credits": null,
+    "rights": "Not established; official site states permission and attribution required",
+    "useLocations": [
+      "en/projects/sminex/index.html",
+      "ru/projects/sminex/index.html"
+    ],
+    "sha256": "0cf9504bce57889ff4e8ee284db78a3becc6d6e7b6d0c86b92d7d602b634b315",
+    "originalDimensions": [
+      1048,
+      747
+    ],
+    "originalBytes": 1222778,
+    "originalSha256": "575d53ff2c2d15f3fef629fcb76815967ed8d551134c4cf9af4694827a5f1c57",
+    "derivatives": [
+      {
+        "localPath": "public/assets/media/sminex-02-640.webp",
+        "url": "/assets/media/sminex-02-640.webp",
+        "width": 640,
+        "height": 456,
+        "bytes": 45264,
+        "sha256": "4613e6e6061cb38c9b157dc59fb942a39c05f7e85ffc8a4a3dc7ad83d1af034a",
+        "quality": 90,
+        "format": "image/webp"
+      },
+      {
+        "localPath": "public/assets/media/sminex-02.webp",
+        "url": "/assets/media/sminex-02.webp",
+        "width": 1048,
+        "height": 747,
+        "bytes": 131762,
+        "sha256": "0cf9504bce57889ff4e8ee284db78a3becc6d6e7b6d0c86b92d7d602b634b315",
+        "quality": 90,
+        "format": "image/webp"
+      }
+    ],
+    "sourceProvenance": {
+      "checkedDate": "2026-11-04",
+      "originalUrlUnmodified": true,
+      "fetchedFinalUrl": "https://static.tildacdn.com/tild3333-6162-4364-b663-333431626165/image-1.png",
+      "officialSourceUrlFound": true,
+      "officialHtmlEvidence": "docs/evidence/byro-team-2026-11-04.html",
+      "mappingEvidence": "docs/evidence/gallery-context.json gallery 5",
+      "authenticity": "Same original published on official BYRO site; project/founder mapping inherited from verified source context",
+      "rights": "Published source verified; no unrestricted licence inferred"
+    },
+    "deliveryNotes": "Responsive derivatives require srcset/sizes integration; filename alone does not select mobile payload. Original source width is a hard resolution limit."
+  },
+  {
+    "id": "sminex-01",
+    "originalUrl": "https://static.tildacdn.com/tild6465-3766-4636-a439-383263323839/image.png",
+    "sourcePage": "https://byro.team/",
+    "localPath": "public/assets/media/sminex-01.webp",
+    "mediaType": "image/webp",
+    "project": "sminex",
+    "verificationStatus": "source-url-confirmed; gallery-layout-mapped",
+    "evidence": "docs/evidence/gallery-context.json gallery 5",
+    "dimensions": [
+      1680,
+      961
+    ],
+    "bytes": 127880,
+    "derivative": "Full frame; WebP quality90 method6 from verified original; source aspect ratio retained; no upscale, generative change, retouching or sharpening",
+    "credits": null,
+    "rights": "Not established; official site states permission and attribution required",
+    "useLocations": [
+      "en/index.html",
+      "ru/index.html",
+      "en/projects/index.html",
+      "en/services/index.html",
+      "en/projects/hamlet/index.html",
+      "en/projects/sminex/index.html",
+      "ru/projects/index.html",
+      "ru/services/index.html",
+      "ru/projects/hamlet/index.html",
+      "ru/projects/sminex/index.html"
+    ],
+    "sha256": "7a11d7558398c7fbb937d0e1298f0d93cfc1578b75cff84fc8a04e333eee2afc",
+    "originalDimensions": [
+      1680,
+      961
+    ],
+    "originalBytes": 1672055,
+    "originalSha256": "91318f3aae921abf84a04ee85bcc482002a0b330ef2c787f4683a7b8d514be6b",
+    "derivatives": [
+      {
+        "localPath": "public/assets/media/sminex-01-640.webp",
+        "url": "/assets/media/sminex-01-640.webp",
+        "width": 640,
+        "height": 366,
+        "bytes": 23482,
+        "sha256": "4ab7ede2fdf7993778c9aae6f3d83e1a5e5fd39a5f548e3d47f31f3531175694",
+        "quality": 90,
+        "format": "image/webp"
+      },
+      {
+        "localPath": "public/assets/media/sminex-01-960.webp",
+        "url": "/assets/media/sminex-01-960.webp",
+        "width": 960,
+        "height": 549,
+        "bytes": 48160,
+        "sha256": "7d4a85e3389eb0901cc7a580ff515d1058832156d0533fcfca2172977616c885",
+        "quality": 90,
+        "format": "image/webp"
+      },
+      {
+        "localPath": "public/assets/media/sminex-01-1440.webp",
+        "url": "/assets/media/sminex-01-1440.webp",
+        "width": 1440,
+        "height": 824,
+        "bytes": 101462,
+        "sha256": "0c770788921a8c720b1e6bcb6360709961421f0b5b81629266cbc6b593429515",
+        "quality": 90,
+        "format": "image/webp"
+      },
+      {
+        "localPath": "public/assets/media/sminex-01.webp",
+        "url": "/assets/media/sminex-01.webp",
+        "width": 1680,
+        "height": 961,
+        "bytes": 127880,
+        "sha256": "7a11d7558398c7fbb937d0e1298f0d93cfc1578b75cff84fc8a04e333eee2afc",
+        "quality": 90,
+        "format": "image/webp"
+      }
+    ],
+    "sourceProvenance": {
+      "checkedDate": "2026-11-04",
+      "originalUrlUnmodified": true,
+      "fetchedFinalUrl": "https://static.tildacdn.com/tild6465-3766-4636-a439-383263323839/image.png",
+      "officialSourceUrlFound": true,
+      "officialHtmlEvidence": "docs/evidence/byro-team-2026-11-04.html",
+      "mappingEvidence": "docs/evidence/gallery-context.json gallery 5",
+      "authenticity": "Same original published on official BYRO site; project/founder mapping inherited from verified source context",
+      "rights": "Published source verified; no unrestricted licence inferred"
+    },
+    "deliveryNotes": "Responsive derivatives require srcset/sizes integration; filename alone does not select mobile payload. Original source width is a hard resolution limit."
+  },
+  {
+    "id": "auction-03",
+    "originalUrl": "https://static.tildacdn.com/tild6237-6465-4035-b232-336238613062/BoykoS_0193_Jun_05.jpg",
+    "sourcePage": "https://byro.team/",
+    "localPath": "public/assets/media/auction-03.webp",
+    "mediaType": "image/webp",
+    "project": "art-auction",
+    "verificationStatus": "source-url-confirmed; gallery-layout-mapped",
+    "evidence": "docs/evidence/gallery-context.json gallery 6",
+    "dimensions": [
+      1680,
+      2519
+    ],
+    "bytes": 383076,
+    "derivative": "Full frame; WebP quality90 method6 from verified original; source aspect ratio retained; no upscale, generative change, retouching or sharpening",
+    "credits": null,
+    "rights": "Not established; official site states permission and attribution required",
+    "useLocations": [
+      "en/projects/art-auction/index.html",
+      "ru/projects/art-auction/index.html"
+    ],
+    "sha256": "1c32d3d3d705f6cb36b72c5211c9f1da08d2bafb2bee6583597dadc4338c0394",
+    "originalDimensions": [
+      1680,
+      2519
+    ],
+    "originalBytes": 444445,
+    "originalSha256": "8824e48af0752b9050a362fdf7171de6366e5f21ad7a89b1f05dd994bf523710",
+    "derivatives": [
+      {
+        "localPath": "public/assets/media/auction-03-640.webp",
+        "url": "/assets/media/auction-03-640.webp",
+        "width": 640,
+        "height": 960,
+        "bytes": 95802,
+        "sha256": "aeb9753c74536103fb91a21f754bd19075d3e0fdbcd2e27fbae3485d02d5fda9",
+        "quality": 90,
+        "format": "image/webp"
+      },
+      {
+        "localPath": "public/assets/media/auction-03-960.webp",
+        "url": "/assets/media/auction-03-960.webp",
+        "width": 960,
+        "height": 1439,
+        "bytes": 175366,
+        "sha256": "f183fdadc924d7dd764adf3debc2541fbf0e948fc806b42c73b47fcc686f6a6d",
+        "quality": 90,
+        "format": "image/webp"
+      },
+      {
+        "localPath": "public/assets/media/auction-03.webp",
+        "url": "/assets/media/auction-03.webp",
+        "width": 1680,
+        "height": 2519,
+        "bytes": 383076,
+        "sha256": "1c32d3d3d705f6cb36b72c5211c9f1da08d2bafb2bee6583597dadc4338c0394",
+        "quality": 90,
+        "format": "image/webp"
+      }
+    ],
+    "sourceProvenance": {
+      "checkedDate": "2026-11-04",
+      "originalUrlUnmodified": true,
+      "fetchedFinalUrl": "https://static.tildacdn.com/tild6237-6465-4035-b232-336238613062/BoykoS_0193_Jun_05.jpg",
+      "officialSourceUrlFound": true,
+      "officialHtmlEvidence": "docs/evidence/byro-team-2026-11-04.html",
+      "mappingEvidence": "docs/evidence/gallery-context.json gallery 6",
+      "authenticity": "Same original published on official BYRO site; project/founder mapping inherited from verified source context",
+      "rights": "Published source verified; no unrestricted licence inferred"
+    },
+    "deliveryNotes": "Responsive derivatives require srcset/sizes integration; filename alone does not select mobile payload. Original source width is a hard resolution limit."
+  },
+  {
+    "id": "auction-01",
+    "originalUrl": "https://static.tildacdn.com/tild6662-6432-4263-a232-616263613634/Grebennikov_Project_.png",
+    "sourcePage": "https://byro.team/",
+    "localPath": "public/assets/media/auction-01.webp",
+    "mediaType": "image/webp",
+    "project": "art-auction",
+    "verificationStatus": "source-url-confirmed; gallery-layout-mapped",
+    "evidence": "docs/evidence/gallery-context.json gallery 6",
+    "dimensions": [
+      2560,
+      1685
+    ],
+    "bytes": 820338,
+    "derivative": "Full frame; WebP quality90 method6 from verified original; source aspect ratio retained; no upscale, generative change, retouching or sharpening",
+    "credits": null,
+    "rights": "Not established; official site states permission and attribution required",
+    "useLocations": [
+      "en/index.html",
+      "ru/index.html",
+      "en/projects/index.html",
+      "en/projects/art-auction/index.html",
+      "en/projects/sminex/index.html",
+      "ru/projects/index.html",
+      "ru/projects/art-auction/index.html",
+      "ru/projects/sminex/index.html"
+    ],
+    "sha256": "31f269fec32c7e3877ecbc66144a6549627a2f18852334f17a622203e0159fdc",
+    "originalDimensions": [
+      2645,
+      1741
+    ],
+    "originalBytes": 2471954,
+    "originalSha256": "7c51d3e28986bc1fcf61dc816b6d204f88f595ce01c51127e7e02429f0e0d2ca",
+    "derivatives": [
+      {
+        "localPath": "public/assets/media/auction-01-640.webp",
+        "url": "/assets/media/auction-01-640.webp",
+        "width": 640,
+        "height": 421,
+        "bytes": 61272,
+        "sha256": "8e3fe078b0179bd9d01400993710d6ba37e91b9b8954ba2ef71e4ef1c17a068f",
+        "quality": 90,
+        "format": "image/webp"
+      },
+      {
+        "localPath": "public/assets/media/auction-01-960.webp",
+        "url": "/assets/media/auction-01-960.webp",
+        "width": 960,
+        "height": 632,
+        "bytes": 119260,
+        "sha256": "24478e644b790a81e578eac8ee223096d51522a1d54358b063fa4a090b22938c",
+        "quality": 90,
+        "format": "image/webp"
+      },
+      {
+        "localPath": "public/assets/media/auction-01-1440.webp",
+        "url": "/assets/media/auction-01-1440.webp",
+        "width": 1440,
+        "height": 948,
+        "bytes": 252762,
+        "sha256": "f0068da2f645b61e28facec0c3f1404373fbe0693abfeb9524287bb614d2ac9d",
+        "quality": 90,
+        "format": "image/webp"
+      },
+      {
+        "localPath": "public/assets/media/auction-01-1920.webp",
+        "url": "/assets/media/auction-01-1920.webp",
+        "width": 1920,
+        "height": 1264,
+        "bytes": 451622,
+        "sha256": "7054b4d14fd8a470bd91abf7ec24fc6fc22b405e7b4fe15e11127aa8d025a03c",
+        "quality": 90,
+        "format": "image/webp"
+      },
+      {
+        "localPath": "public/assets/media/auction-01.webp",
+        "url": "/assets/media/auction-01.webp",
+        "width": 2560,
+        "height": 1685,
+        "bytes": 820338,
+        "sha256": "31f269fec32c7e3877ecbc66144a6549627a2f18852334f17a622203e0159fdc",
+        "quality": 90,
+        "format": "image/webp"
+      }
+    ],
+    "sourceProvenance": {
+      "checkedDate": "2026-11-04",
+      "originalUrlUnmodified": true,
+      "fetchedFinalUrl": "https://static.tildacdn.com/tild6662-6432-4263-a232-616263613634/Grebennikov_Project_.png",
+      "officialSourceUrlFound": true,
+      "officialHtmlEvidence": "docs/evidence/byro-team-2026-11-04.html",
+      "mappingEvidence": "docs/evidence/gallery-context.json gallery 6",
+      "authenticity": "Same original published on official BYRO site; project/founder mapping inherited from verified source context",
+      "rights": "Published source verified; no unrestricted licence inferred"
+    },
+    "deliveryNotes": "Responsive derivatives require srcset/sizes integration; filename alone does not select mobile payload. Original source width is a hard resolution limit."
+  },
+  {
+    "id": "circus-02",
+    "originalUrl": "https://static.tildacdn.com/tild6661-3836-4837-b939-373362646566/Image_from_Yandex_3.jpg",
+    "sourcePage": "https://byro.team/",
+    "localPath": "public/assets/media/circus-02.webp",
+    "mediaType": "image/webp",
+    "project": "circus",
+    "verificationStatus": "source-url-confirmed; gallery-layout-mapped",
+    "evidence": "docs/evidence/gallery-context.json gallery 4",
+    "dimensions": [
+      1680,
+      1120
+    ],
+    "bytes": 241972,
+    "derivative": "Full frame; WebP quality90 method6 from verified original; source aspect ratio retained; no upscale, generative change, retouching or sharpening",
+    "credits": null,
+    "rights": "Not established; official site states permission and attribution required",
+    "useLocations": [
+      "en/projects/circus/index.html",
+      "ru/projects/circus/index.html"
+    ],
+    "sha256": "4dbdf970b025c6260385caac11be9e7bb4cddea8f1585c67962f328f720dae20",
+    "originalDimensions": [
+      1680,
+      1120
+    ],
+    "originalBytes": 310951,
+    "originalSha256": "bc9004b013c00b77309a66fd90334a5c210be62497da0dcb9066288ee234fc5b",
+    "derivatives": [
+      {
+        "localPath": "public/assets/media/circus-02-640.webp",
+        "url": "/assets/media/circus-02-640.webp",
+        "width": 640,
+        "height": 427,
+        "bytes": 58082,
+        "sha256": "64b87a9f5b3698dccf06359b4b48856d2f0343ea8209b9bb2cc21034a56f4513",
+        "quality": 90,
+        "format": "image/webp"
+      },
+      {
+        "localPath": "public/assets/media/circus-02-960.webp",
+        "url": "/assets/media/circus-02-960.webp",
+        "width": 960,
+        "height": 640,
+        "bytes": 104506,
+        "sha256": "095b11398332a94a5260fc4e5eaeb8187fc4a499cf3c5dcee35e723ca5c5b59c",
+        "quality": 90,
+        "format": "image/webp"
+      },
+      {
+        "localPath": "public/assets/media/circus-02-1440.webp",
+        "url": "/assets/media/circus-02-1440.webp",
+        "width": 1440,
+        "height": 960,
+        "bytes": 187538,
+        "sha256": "b3612ec0178eae6b05a491f45b109a20d014211b6c27ca484380c6aa0f03266e",
+        "quality": 90,
+        "format": "image/webp"
+      },
+      {
+        "localPath": "public/assets/media/circus-02.webp",
+        "url": "/assets/media/circus-02.webp",
+        "width": 1680,
+        "height": 1120,
+        "bytes": 241972,
+        "sha256": "4dbdf970b025c6260385caac11be9e7bb4cddea8f1585c67962f328f720dae20",
+        "quality": 90,
+        "format": "image/webp"
+      }
+    ],
+    "sourceProvenance": {
+      "checkedDate": "2026-11-04",
+      "originalUrlUnmodified": true,
+      "fetchedFinalUrl": "https://static.tildacdn.com/tild6661-3836-4837-b939-373362646566/Image_from_Yandex_3.jpg",
+      "officialSourceUrlFound": true,
+      "officialHtmlEvidence": "docs/evidence/byro-team-2026-11-04.html",
+      "mappingEvidence": "docs/evidence/gallery-context.json gallery 4",
+      "authenticity": "Same original published on official BYRO site; project/founder mapping inherited from verified source context",
+      "rights": "Published source verified; no unrestricted licence inferred"
+    },
+    "deliveryNotes": "Responsive derivatives require srcset/sizes integration; filename alone does not select mobile payload. Original source width is a hard resolution limit."
+  },
+  {
+    "id": "luce-01",
+    "originalUrl": "https://static.tildacdn.com/tild6539-3036-4337-a136-373066633966/LUCE_049_1.png",
+    "sourcePage": "https://byro.team/",
+    "localPath": "public/assets/media/luce-01.webp",
+    "mediaType": "image/webp",
+    "project": null,
+    "verificationStatus": "project-mapping-unverified; exclude from new compositions",
+    "evidence": "docs/evidence/gallery-context.json gallery 8",
+    "dimensions": [
+      1048,
+      747
+    ],
+    "bytes": 193462,
+    "derivative": "existing WebP; original source retained by URL",
+    "credits": null,
+    "rights": "Not established; official site states permission and attribution required",
+    "useLocations": [],
+    "sha256": "50bcd130596bca81303cca6257a82ca886dc5e517f56024bcaaecf33479560ca"
+  },
+  {
+    "id": "winter-02",
+    "originalUrl": "https://static.tildacdn.com/tild3162-3466-4432-a134-376634323837/Inst_Yanowski_0235.jpg",
+    "sourcePage": "https://byro.team/",
+    "localPath": "public/assets/media/winter-02.webp",
+    "mediaType": "image/webp",
+    "project": "winter-moscow",
+    "verificationStatus": "source-url-confirmed; gallery-layout-mapped",
+    "evidence": "docs/evidence/gallery-context.json gallery 7",
+    "dimensions": [
+      1680,
+      2519
+    ],
+    "bytes": 381848,
+    "derivative": "Full frame; WebP quality90 method6 from verified original; source aspect ratio retained; no upscale, generative change, retouching or sharpening",
+    "credits": null,
+    "rights": "Not established; official site states permission and attribution required",
+    "useLocations": [
+      "en/projects/winter-moscow/index.html",
+      "ru/projects/winter-moscow/index.html"
+    ],
+    "sha256": "90f59edbdf2245faaebffb6b1b1c29e63da3b16067aca1a73c7d717ffb8d7b9e",
+    "originalDimensions": [
+      1680,
+      2519
+    ],
+    "originalBytes": 420967,
+    "originalSha256": "a0f6e4b3b3592e36026d4de98f8dce2d22032f5dca052ab13de987b351465ef7",
+    "derivatives": [
+      {
+        "localPath": "public/assets/media/winter-02-640.webp",
+        "url": "/assets/media/winter-02-640.webp",
+        "width": 640,
+        "height": 960,
+        "bytes": 101358,
+        "sha256": "1f775fd4700dcec54946b89b00ea75769cbd467ed788b41c0b3ec870c9f4b32c",
+        "quality": 90,
+        "format": "image/webp"
+      },
+      {
+        "localPath": "public/assets/media/winter-02-960.webp",
+        "url": "/assets/media/winter-02-960.webp",
+        "width": 960,
+        "height": 1439,
+        "bytes": 176536,
+        "sha256": "ea364ee412f86407ae7b7f4d36ea676250fd5ee5ce7fe81b37871294bee7502c",
+        "quality": 90,
+        "format": "image/webp"
+      },
+      {
+        "localPath": "public/assets/media/winter-02.webp",
+        "url": "/assets/media/winter-02.webp",
+        "width": 1680,
+        "height": 2519,
+        "bytes": 381848,
+        "sha256": "90f59edbdf2245faaebffb6b1b1c29e63da3b16067aca1a73c7d717ffb8d7b9e",
+        "quality": 90,
+        "format": "image/webp"
+      }
+    ],
+    "sourceProvenance": {
+      "checkedDate": "2026-11-04",
+      "originalUrlUnmodified": true,
+      "fetchedFinalUrl": "https://static.tildacdn.com/tild3162-3466-4432-a134-376634323837/Inst_Yanowski_0235.jpg",
+      "officialSourceUrlFound": true,
+      "officialHtmlEvidence": "docs/evidence/byro-team-2026-11-04.html",
+      "mappingEvidence": "docs/evidence/gallery-context.json gallery 7",
+      "authenticity": "Same original published on official BYRO site; project/founder mapping inherited from verified source context",
+      "rights": "Published source verified; no unrestricted licence inferred"
+    },
+    "deliveryNotes": "Responsive derivatives require srcset/sizes integration; filename alone does not select mobile payload. Original source width is a hard resolution limit."
+  },
+  {
+    "id": "circus-01",
+    "originalUrl": "https://static.tildacdn.com/tild6261-3362-4333-b961-626332343133/image-1.png",
+    "sourcePage": "https://byro.team/",
+    "localPath": "public/assets/media/circus-01.webp",
+    "mediaType": "image/webp",
+    "project": "circus",
+    "verificationStatus": "source-url-confirmed; gallery-layout-mapped",
+    "evidence": "docs/evidence/gallery-context.json gallery 4",
+    "dimensions": [
+      1680,
+      958
+    ],
+    "bytes": 114876,
+    "derivative": "Full frame; WebP quality90 method6 from verified original; source aspect ratio retained; no upscale, generative change, retouching or sharpening",
+    "credits": null,
+    "rights": "Not established; official site states permission and attribution required",
+    "useLocations": [
+      "en/projects/index.html",
+      "en/projects/art-auction/index.html",
+      "en/projects/circus/index.html",
+      "ru/projects/index.html",
+      "ru/projects/art-auction/index.html",
+      "ru/projects/circus/index.html"
+    ],
+    "sha256": "994dd6993e0c813c1c5d47b5ad4730519fe01a40473f5741000bffa91a0e746b",
+    "originalDimensions": [
+      1680,
+      958
+    ],
+    "originalBytes": 835597,
+    "originalSha256": "c2149dd57152819884c46adeb2ef70e011c2e1362fa481158ec52a4cb65a4ed3",
+    "derivatives": [
+      {
+        "localPath": "public/assets/media/circus-01-640.webp",
+        "url": "/assets/media/circus-01-640.webp",
+        "width": 640,
+        "height": 365,
+        "bytes": 35912,
+        "sha256": "627f7aba0c0c53f456262a18f6f090e5a251f2b7c63d996cf2b507d31b5a7732",
+        "quality": 90,
+        "format": "image/webp"
+      },
+      {
+        "localPath": "public/assets/media/circus-01-960.webp",
+        "url": "/assets/media/circus-01-960.webp",
+        "width": 960,
+        "height": 547,
+        "bytes": 61336,
+        "sha256": "b347aa8b27fb77ee7c05804df5b8bdf71ccadd1e2e1c0fd93a4cfe5622a01e9e",
+        "quality": 90,
+        "format": "image/webp"
+      },
+      {
+        "localPath": "public/assets/media/circus-01-1440.webp",
+        "url": "/assets/media/circus-01-1440.webp",
+        "width": 1440,
+        "height": 821,
+        "bytes": 98804,
+        "sha256": "365e1f11c9714805473dca3e30f91aa4a154094f1f30c2bbd11d900ab4ffe39c",
+        "quality": 90,
+        "format": "image/webp"
+      },
+      {
+        "localPath": "public/assets/media/circus-01.webp",
+        "url": "/assets/media/circus-01.webp",
+        "width": 1680,
+        "height": 958,
+        "bytes": 114876,
+        "sha256": "994dd6993e0c813c1c5d47b5ad4730519fe01a40473f5741000bffa91a0e746b",
+        "quality": 90,
+        "format": "image/webp"
+      }
+    ],
+    "sourceProvenance": {
+      "checkedDate": "2026-11-04",
+      "originalUrlUnmodified": true,
+      "fetchedFinalUrl": "https://static.tildacdn.com/tild6261-3362-4333-b961-626332343133/image-1.png",
+      "officialSourceUrlFound": true,
+      "officialHtmlEvidence": "docs/evidence/byro-team-2026-11-04.html",
+      "mappingEvidence": "docs/evidence/gallery-context.json gallery 4",
+      "authenticity": "Same original published on official BYRO site; project/founder mapping inherited from verified source context",
+      "rights": "Published source verified; no unrestricted licence inferred"
+    },
+    "deliveryNotes": "Responsive derivatives require srcset/sizes integration; filename alone does not select mobile payload. Original source width is a hard resolution limit."
+  },
+  {
+    "id": "luce-02",
+    "originalUrl": "https://static.tildacdn.com/tild3335-3131-4565-b130-663438626139/LUCE_014_1.png",
+    "sourcePage": "https://byro.team/",
+    "localPath": "public/assets/media/luce-02.webp",
+    "mediaType": "image/webp",
+    "project": null,
+    "verificationStatus": "project-mapping-unverified; exclude from new compositions",
+    "evidence": "docs/evidence/gallery-context.json gallery 8",
+    "dimensions": [
+      1680,
+      958
+    ],
+    "bytes": 59408,
+    "derivative": "existing WebP; original source retained by URL",
+    "credits": null,
+    "rights": "Not established; official site states permission and attribution required",
+    "useLocations": [],
+    "sha256": "1eded9d2c95637f6ec56495d28d225643d44af909f609b2adfa9f65e67f95008"
+  },
+  {
+    "id": "winter-01",
+    "originalUrl": "https://static.tildacdn.com/tild3237-6531-4262-b335-663739653136/SV_2024_12_25_0138.png",
+    "sourcePage": "https://byro.team/",
+    "localPath": "public/assets/media/winter-01.webp",
+    "mediaType": "image/webp",
+    "project": "winter-moscow",
+    "verificationStatus": "source-url-confirmed; gallery-layout-mapped",
+    "evidence": "docs/evidence/gallery-context.json gallery 7",
+    "dimensions": [
+      1680,
+      958
+    ],
+    "bytes": 265452,
+    "derivative": "Full frame; WebP quality90 method6 from verified original; source aspect ratio retained; no upscale, generative change, retouching or sharpening",
+    "credits": null,
+    "rights": "Not established; official site states permission and attribution required",
+    "useLocations": [
+      "en/projects/index.html",
+      "en/projects/blazar/index.html",
+      "en/projects/winter-moscow/index.html",
+      "ru/projects/index.html",
+      "ru/projects/blazar/index.html",
+      "ru/projects/winter-moscow/index.html"
+    ],
+    "sha256": "bba94c719c271d9de872351e8135e05ebe9599fc071815015bf7f54a7fe694fa",
+    "originalDimensions": [
+      1680,
+      958
+    ],
+    "originalBytes": 875926,
+    "originalSha256": "2eeda823c3cc99fa3cb616f5305e7e07b5be8941a32d0468decf60614e596b4b",
+    "derivatives": [
+      {
+        "localPath": "public/assets/media/winter-01-640.webp",
+        "url": "/assets/media/winter-01-640.webp",
+        "width": 640,
+        "height": 365,
+        "bytes": 61400,
+        "sha256": "530f7e7a5f96620f77857e01456619a96855fcb0ca14671a74635b69c64c2e65",
+        "quality": 90,
+        "format": "image/webp"
+      },
+      {
+        "localPath": "public/assets/media/winter-01-960.webp",
+        "url": "/assets/media/winter-01-960.webp",
+        "width": 960,
+        "height": 547,
+        "bytes": 116296,
+        "sha256": "a460132ae3002de5c8f14a3187ac233264f09b663166d46b47f938b6dcc7ac74",
+        "quality": 90,
+        "format": "image/webp"
+      },
+      {
+        "localPath": "public/assets/media/winter-01-1440.webp",
+        "url": "/assets/media/winter-01-1440.webp",
+        "width": 1440,
+        "height": 821,
+        "bytes": 211582,
+        "sha256": "eb2f54449eab18821bf6dbf2d5be531ef1bb4617f556d3009d654af966788893",
+        "quality": 90,
+        "format": "image/webp"
+      },
+      {
+        "localPath": "public/assets/media/winter-01.webp",
+        "url": "/assets/media/winter-01.webp",
+        "width": 1680,
+        "height": 958,
+        "bytes": 265452,
+        "sha256": "bba94c719c271d9de872351e8135e05ebe9599fc071815015bf7f54a7fe694fa",
+        "quality": 90,
+        "format": "image/webp"
+      }
+    ],
+    "sourceProvenance": {
+      "checkedDate": "2026-11-04",
+      "originalUrlUnmodified": true,
+      "fetchedFinalUrl": "https://static.tildacdn.com/tild3237-6531-4262-b335-663739653136/SV_2024_12_25_0138.png",
+      "officialSourceUrlFound": true,
+      "officialHtmlEvidence": "docs/evidence/byro-team-2026-11-04.html",
+      "mappingEvidence": "docs/evidence/gallery-context.json gallery 7",
+      "authenticity": "Same original published on official BYRO site; project/founder mapping inherited from verified source context",
+      "rights": "Published source verified; no unrestricted licence inferred"
+    },
+    "deliveryNotes": "Responsive derivatives require srcset/sizes integration; filename alone does not select mobile payload. Original source width is a hard resolution limit."
+  },
+  {
+    "id": "exhibition-01",
+    "originalUrl": "https://static.tildacdn.com/tild3933-6231-4564-b931-643430616238/__-124_5.png",
+    "sourcePage": "https://byro.team/",
+    "localPath": "public/assets/media/exhibition-01.webp",
+    "mediaType": "image/webp",
+    "project": null,
+    "verificationStatus": "project-mapping-unverified; exclude from new compositions",
+    "evidence": "docs/evidence/gallery-context.json gallery 11",
+    "dimensions": [
+      1680,
+      958
+    ],
+    "bytes": 106772,
+    "derivative": "existing WebP; original source retained by URL",
+    "credits": null,
+    "rights": "Not established; official site states permission and attribution required",
+    "useLocations": [],
+    "sha256": "89d09528c66e595b315c0147464572073af98a49a9cb8be402abeb5a95fac3c4"
+  },
+  {
+    "id": "estate-01",
+    "originalUrl": "https://static.tildacdn.com/tild6132-3564-4336-a166-373333616530/DSC02992.jpg",
+    "sourcePage": "https://byro.team/",
+    "localPath": "public/assets/media/estate-01.webp",
+    "mediaType": "image/webp",
+    "project": null,
+    "verificationStatus": "project-mapping-unverified; exclude from new compositions",
+    "evidence": "docs/evidence/gallery-context.json gallery 14",
+    "dimensions": [
+      895,
+      1440
+    ],
+    "bytes": 48432,
+    "derivative": "existing WebP; original source retained by URL",
+    "credits": null,
+    "rights": "Not established; official site states permission and attribution required",
+    "useLocations": [],
+    "sha256": "bb48167ff699f5ed8fedc18ed630adb4ab312f9bc04e93ec8373ab984ed019af"
+  },
+  {
+    "id": "set-01",
+    "originalUrl": "https://static.tildacdn.com/tild6566-3239-4562-b836-306331623362/SET_031_1.png",
+    "sourcePage": "https://byro.team/",
+    "localPath": "public/assets/media/set-01.webp",
+    "mediaType": "image/webp",
+    "project": null,
+    "verificationStatus": "project-mapping-unverified; exclude from new compositions",
+    "evidence": "docs/evidence/gallery-context.json gallery 10",
+    "dimensions": [
+      1030,
+      747
+    ],
+    "bytes": 110540,
+    "derivative": "existing WebP; original source retained by URL",
+    "credits": null,
+    "rights": "Not established; official site states permission and attribution required",
+    "useLocations": [],
+    "sha256": "6012c16175ad0258de55ecda62659b42820ecbd0fe8685e63d2bd884fe89f4c4"
+  },
+  {
+    "id": "activation-01",
+    "originalUrl": "https://static.tildacdn.com/tild6238-6135-4637-b439-333437633537/__-124_7.png",
+    "sourcePage": "https://byro.team/",
+    "localPath": "public/assets/media/activation-01.webp",
+    "mediaType": "image/webp",
+    "project": null,
+    "verificationStatus": "project-mapping-unverified; exclude from new compositions",
+    "evidence": "docs/evidence/gallery-context.json gallery 9",
+    "dimensions": [
+      1680,
+      958
+    ],
+    "bytes": 127210,
+    "derivative": "existing WebP; original source retained by URL",
+    "credits": null,
+    "rights": "Not established; official site states permission and attribution required",
+    "useLocations": [],
+    "sha256": "21f17f75bb630e73a63e92c8cfa5dd6be0f05f35779367245b37c90757311677"
+  },
+  {
+    "id": "print-01",
+    "originalUrl": "https://static.tildacdn.com/tild3932-6336-4935-a232-656266306662/DSC09506.jpg",
+    "sourcePage": "https://byro.team/",
+    "localPath": "public/assets/media/print-01.webp",
+    "mediaType": "image/webp",
+    "project": null,
+    "verificationStatus": "project-mapping-unverified; exclude from new compositions",
+    "evidence": "docs/evidence/gallery-context.json gallery 15",
+    "dimensions": [
+      960,
+      1440
+    ],
+    "bytes": 231690,
+    "derivative": "existing WebP; original source retained by URL",
+    "credits": null,
+    "rights": "Not established; official site states permission and attribution required",
+    "useLocations": [],
+    "sha256": "3fc48f39f63bb83b9c270a9664b8a0e8ac0463ddb31d835d1ebe072a0f3b8934"
+  },
+  {
+    "id": "installation-01",
+    "originalUrl": "https://static.tildacdn.com/tild6334-6432-4530-a364-663637396461/__-124_2.png",
+    "sourcePage": "https://byro.team/",
+    "localPath": "public/assets/media/installation-01.webp",
+    "mediaType": "image/webp",
+    "project": null,
+    "verificationStatus": "project-mapping-unverified; exclude from new compositions",
+    "evidence": "docs/evidence/gallery-context.json gallery 12",
+    "dimensions": [
+      1680,
+      958
+    ],
+    "bytes": 54590,
+    "derivative": "existing WebP; original source retained by URL",
+    "credits": null,
+    "rights": "Not established; official site states permission and attribution required",
+    "useLocations": [],
+    "sha256": "5d50a6a750663f20d15fc72f34b36282cc73c9c0028f22ecbefc2c5bc7de1820"
+  },
+  {
+    "id": "founder-oxana",
+    "originalUrl": "https://static.tildacdn.com/tild3833-3930-4063-a666-653066363436/072A2243_2.png",
+    "sourcePage": "https://byro.team/",
+    "localPath": "public/assets/media/founder-oxana.webp",
+    "mediaType": "image/webp",
+    "project": null,
+    "subject": "founder-oxana",
+    "verificationStatus": "official founder block spatial mapping; left portrait at x=1 adjacent Oksana x=252; right portrait x=669 adjacent Ravshana x=931",
+    "dimensions": [
+      1400,
+      2286
+    ],
+    "bytes": 96244,
+    "credits": null,
+    "rights": "Not established; official attribution retained",
+    "derivative": "Full frame; WebP quality90 method6 from verified original; source aspect ratio retained; no upscale, generative change, retouching or sharpening",
+    "useLocations": [
+      "en/studio/index.html",
+      "ru/studio/index.html"
+    ],
+    "sha256": "50ed2d0297324170a0b77bb5c6af437237eed7b2e10b9e0d42612e1317feaa9b",
+    "originalDimensions": [
+      1400,
+      2286
+    ],
+    "originalBytes": 521265,
+    "originalSha256": "81fca207417b861692f57bca1cc3fb4a082c06487ae277401d0014b145e1cb89",
+    "derivatives": [
+      {
+        "localPath": "public/assets/media/founder-oxana-640.webp",
+        "url": "/assets/media/founder-oxana-640.webp",
+        "width": 640,
+        "height": 1045,
+        "bytes": 35760,
+        "sha256": "fcf52e91dcd8015e74a8a9e894cb5f7e9186d13310a83eff696101c419eecf11",
+        "quality": 90,
+        "format": "image/webp"
+      },
+      {
+        "localPath": "public/assets/media/founder-oxana-960.webp",
+        "url": "/assets/media/founder-oxana-960.webp",
+        "width": 960,
+        "height": 1568,
+        "bytes": 60784,
+        "sha256": "e762c5afb9942f722db7c6a9cdd6973f7987707f382f3c019218d5eef50ef2f5",
+        "quality": 90,
+        "format": "image/webp"
+      },
+      {
+        "localPath": "public/assets/media/founder-oxana.webp",
+        "url": "/assets/media/founder-oxana.webp",
+        "width": 1400,
+        "height": 2286,
+        "bytes": 96244,
+        "sha256": "50ed2d0297324170a0b77bb5c6af437237eed7b2e10b9e0d42612e1317feaa9b",
+        "quality": 90,
+        "format": "image/webp"
+      }
+    ],
+    "sourceProvenance": {
+      "checkedDate": "2026-11-04",
+      "originalUrlUnmodified": true,
+      "fetchedFinalUrl": "https://static.tildacdn.com/tild3833-3930-4063-a666-653066363436/072A2243_2.png",
+      "officialSourceUrlFound": true,
+      "officialHtmlEvidence": "docs/evidence/byro-team-2026-11-04.html",
+      "mappingEvidence": "Founder block spatial mapping preserved from the source audit",
+      "authenticity": "Same original published on official BYRO site; project/founder mapping inherited from verified source context",
+      "rights": "Published source verified; no unrestricted licence inferred"
+    },
+    "deliveryNotes": "Responsive derivatives require srcset/sizes integration; filename alone does not select mobile payload. Original source width is a hard resolution limit."
+  },
+  {
+    "id": "founder-ravshana",
+    "originalUrl": "https://static.tildacdn.com/tild3938-3863-4430-b038-376362386464/16102024_shumovphoto.png",
+    "sourcePage": "https://byro.team/",
+    "localPath": "public/assets/media/founder-ravshana.webp",
+    "mediaType": "image/webp",
+    "project": null,
+    "subject": "founder-ravshana",
+    "verificationStatus": "official founder block spatial mapping; left portrait at x=1 adjacent Oksana x=252; right portrait x=669 adjacent Ravshana x=931",
+    "dimensions": [
+      1464,
+      2284
+    ],
+    "bytes": 487340,
+    "credits": null,
+    "rights": "Not established; official attribution retained",
+    "derivative": "Full frame; WebP quality90 method6 from verified original; source aspect ratio retained; no upscale, generative change, retouching or sharpening",
+    "useLocations": [
+      "en/studio/index.html",
+      "ru/studio/index.html"
+    ],
+    "sha256": "06600e1c829e8719075e217049fcbf33eb9667d7cef9095afc84d482e3ceea4d",
+    "originalDimensions": [
+      1464,
+      2284
+    ],
+    "originalBytes": 1772158,
+    "originalSha256": "29729f577122798be9f36d1d65b7f36caa66a85604c087cb3f0a58363ed218fc",
+    "derivatives": [
+      {
+        "localPath": "public/assets/media/founder-ravshana-640.webp",
+        "url": "/assets/media/founder-ravshana-640.webp",
+        "width": 640,
+        "height": 998,
+        "bytes": 82612,
+        "sha256": "fbaea5d287ab0da5b36ff54531fde168b4be989e7943bd77c9e6fdc2ebb4fae3",
+        "quality": 90,
+        "format": "image/webp"
+      },
+      {
+        "localPath": "public/assets/media/founder-ravshana-960.webp",
+        "url": "/assets/media/founder-ravshana-960.webp",
+        "width": 960,
+        "height": 1498,
+        "bytes": 195302,
+        "sha256": "44ae97f8ddc941fb1e8f5d92e6bb1d261f23bbf5f807ca0eb9b517d88ffa2226",
+        "quality": 90,
+        "format": "image/webp"
+      },
+      {
+        "localPath": "public/assets/media/founder-ravshana.webp",
+        "url": "/assets/media/founder-ravshana.webp",
+        "width": 1464,
+        "height": 2284,
+        "bytes": 487340,
+        "sha256": "06600e1c829e8719075e217049fcbf33eb9667d7cef9095afc84d482e3ceea4d",
+        "quality": 90,
+        "format": "image/webp"
+      }
+    ],
+    "sourceProvenance": {
+      "checkedDate": "2026-11-04",
+      "originalUrlUnmodified": true,
+      "fetchedFinalUrl": "https://static.tildacdn.com/tild3938-3863-4430-b038-376362386464/16102024_shumovphoto.png",
+      "officialSourceUrlFound": true,
+      "officialHtmlEvidence": "docs/evidence/byro-team-2026-11-04.html",
+      "mappingEvidence": "Founder block spatial mapping preserved from the source audit",
+      "authenticity": "Same original published on official BYRO site; project/founder mapping inherited from verified source context",
+      "rights": "Published source verified; no unrestricted licence inferred"
+    },
+    "deliveryNotes": "Responsive derivatives require srcset/sizes integration; filename alone does not select mobile payload. Original source width is a hard resolution limit."
+  },
+  {
+    "id": "zarina-motion",
+    "originalUrl": "https://t.me/byro_team/127",
+    "sourcePage": "https://t.me/s/byro_team?before=143",
+    "localPath": "public/assets/media/zarina-motion.mp4",
+    "mediaType": "video/mp4",
+    "project": "zarina-rogov",
+    "verificationStatus": "official-post-mapped; MP4-payload-probed; five-spaced-frames-inspected",
+    "evidence": "docs/company-research.md; video source post127 and project context posts200/209/225",
+    "dimensions": [
+      540,
+      960
+    ],
+    "bytes": 1945686,
+    "sha256": "443ecbdb7af5722176c98eb1047ca48a101b90bcac8ccdfff04a44ac13c93dcf",
+    "derivative": "540x960 H.264 CRF25 no audio, faststart",
+    "credits": "Published by BYRO; individual videographer not named",
+    "rights": "Authentic public BYRO publication; no unrestricted licence inferred",
+    "useLocations": [
+      "home material scene",
+      "ZARINA case"
+    ],
+    "notes": "Stable source URL retained; expiring public CDN delivery query not packaged. Audio removed: no sound control is presented.",
+    "revisionV8Use": "v8: original silent540x960 film fills allocated plane with intentional desktop cover framing and9:16 full-width phone display; no replacement/upsampling of source file."
+  },
+  {
+    "id": "zarina-motion-poster",
+    "originalUrl": "https://t.me/byro_team/127",
+    "sourcePage": "https://t.me/s/byro_team?before=143",
+    "localPath": "public/assets/media/zarina-motion-poster.webp",
+    "mediaType": "image/webp",
+    "project": "zarina-rogov",
+    "verificationStatus": "official-post-mapped; MP4-payload-probed; five-spaced-frames-inspected",
+    "evidence": "docs/company-research.md; video source post127 and project context posts200/209/225",
+    "dimensions": [
+      720,
+      1280
+    ],
+    "bytes": 110228,
+    "sha256": "f4086bbe4934fcb3d61bc0835b9459cfebe57e00dd69397eb497b546f71a69ac",
+    "derivative": "frame at3 seconds, WebP",
+    "credits": "Published by BYRO; individual videographer not named",
+    "rights": "Authentic public BYRO publication; no unrestricted licence inferred",
+    "useLocations": [
+      "home material scene",
+      "ZARINA case"
+    ],
+    "notes": "Stable source URL retained; expiring public CDN delivery query not packaged. Audio removed: no sound control is presented."
+  },
+  {
+    "id": "pushkin-hero-portrait",
+    "originalUrl": "https://static.tildacdn.com/tild3665-6263-4433-b332-663030396463/____.png",
+    "sourcePage": "https://byro.team/",
+    "localPath": "public/assets/media/pushkin-hero-portrait.webp",
+    "mediaType": "image/webp",
+    "project": "pushkin-museum",
+    "verificationStatus": "source-url-confirmed; gallery-layout-mapped",
+    "evidence": "Same source and mapping as pushkin-01; cropped to reduce phone critical transfer",
+    "dimensions": [
+      540,
+      960
+    ],
+    "bytes": 55862,
+    "derivative": "existing WebP; original source retained by URL",
+    "credits": null,
+    "rights": "Not established; official site states permission and attribution required",
+    "useLocations": [
+      "Retained historical crop; not selected by the current hero"
+    ],
+    "sha256": "736c7fa8a688826f7bdc23f2fdb1c3052864a8b319d4df0b178dde3a548445f9",
+    "derivatives": "Central9:16 crop of verified pushkin-01,540x960 WebP; no invented/added content"
+  },
+  {
+    "id": "architectural-lines",
+    "originalUrl": null,
+    "sourcePage": null,
+    "localPath": "public/assets/architectural-lines.svg",
+    "mediaType": "image/svg+xml",
+    "project": null,
+    "verificationStatus": "authored vector",
+    "evidence": "Abstract arch contours authored as code for quiet architectural movement and an internal mark texture; not an event photograph or the company logo.",
+    "dimensions": [
+      1600,
+      1000
+    ],
+    "bytes": 406,
+    "sha256": "214a728f00a75e234517a0fb1a3ae90a08163b4d4a81a70e0ea1402002f91ef8",
+    "credits": "Website implementation",
+    "rights": "Authored vector, retained with project source",
+    "useLocations": [
+      "Hero mark interior",
+      "Quiet section backgrounds",
+      "Text-only project archive covers"
+    ]
+  }
+]

@@ -1,0 +1,93 @@
+[
+  {
+    "before": {
+      "color": "rgb(28, 27, 24)",
+      "transform": "none"
+    },
+    "cleared": true,
+    "during": {
+      "color": "rgb(28, 27, 24)",
+      "pressed": true,
+      "transform": "none"
+    },
+    "selector": ".hero-base .action"
+  },
+  {
+    "before": {
+      "color": "rgb(28, 27, 24)",
+      "transform": "none"
+    },
+    "cleared": true,
+    "during": {
+      "color": "rgb(28, 27, 24)",
+      "pressed": true,
+      "transform": "none"
+    },
+    "selector": ".event-evidence .action"
+  },
+  {
+    "before": {
+      "color": "rgb(28, 27, 24)",
+      "transform": "none"
+    },
+    "cleared": true,
+    "during": {
+      "color": "rgb(28, 27, 24)",
+      "pressed": true,
+      "transform": "none"
+    },
+    "selector": ".approach-source"
+  },
+  {
+    "before": {
+      "color": "rgb(28, 27, 24)",
+      "transform": "none"
+    },
+    "cleared": true,
+    "during": {
+      "color": "rgb(28, 27, 24)",
+      "pressed": true,
+      "transform": "none"
+    },
+    "selector": ".material-copy .action"
+  },
+  {
+    "before": {
+      "color": "rgb(28, 27, 24)",
+      "transform": "none"
+    },
+    "cleared": true,
+    "during": {
+      "color": "rgb(28, 27, 24)",
+      "pressed": true,
+      "transform": "none"
+    },
+    "selector": "[data-studio] .action"
+  },
+  {
+    "before": {
+      "color": "rgb(28, 27, 24)",
+      "transform": "none"
+    },
+    "cleared": true,
+    "during": {
+      "color": "rgb(28, 27, 24)",
+      "pressed": true,
+      "transform": "none"
+    },
+    "selector": ".contact-summary .action"
+  },
+  {
+    "before": {
+      "color": "rgb(240, 237, 228)",
+      "transform": "none"
+    },
+    "cleared": true,
+    "during": {
+      "color": "rgb(240, 237, 228)",
+      "pressed": true,
+      "transform": "none"
+    },
+    "selector": ".contact-summary .action:nth-child(2)"
+  }
+]

@@ -1,0 +1,114 @@
+[
+  {
+    "name": "desktop",
+    "viewport": {
+      "height": 720,
+      "width": 1280,
+      "y": 0
+    }
+  },
+  {
+    "name": "desktop-approach",
+    "viewport": {
+      "height": 720,
+      "width": 1280,
+      "y": 1526.666748046875
+    }
+  },
+  {
+    "name": "desktop-approach-light",
+    "viewport": {
+      "height": 720,
+      "width": 1280,
+      "y": 2131.111083984375
+    }
+  },
+  {
+    "name": "desktop-approach-gather",
+    "viewport": {
+      "height": 720,
+      "width": 1280,
+      "y": 2764.444580078125
+    }
+  },
+  {
+    "name": "desktop-work",
+    "viewport": {
+      "height": 720,
+      "width": 1280,
+      "y": 4431.111328125
+    }
+  },
+  {
+    "name": "desktop-material",
+    "viewport": {
+      "height": 720,
+      "width": 1280,
+      "y": 5721.111328125
+    }
+  },
+  {
+    "name": "desktop-menu",
+    "viewport": {
+      "height": 720,
+      "width": 1280,
+      "y": 5721.111328125
+    }
+  },
+  {
+    "name": "mobile",
+    "viewport": {
+      "height": 620,
+      "width": 390,
+      "y": 0
+    }
+  },
+  {
+    "name": "mobile-approach",
+    "viewport": {
+      "height": 620,
+      "width": 390,
+      "y": 1248.888916015625
+    }
+  },
+  {
+    "name": "mobile-approach-light",
+    "viewport": {
+      "height": 620,
+      "width": 390,
+      "y": 1743.3333740234375
+    }
+  },
+  {
+    "name": "mobile-approach-gather",
+    "viewport": {
+      "height": 620,
+      "width": 390,
+      "y": 2262.22216796875
+    }
+  },
+  {
+    "name": "mobile-work",
+    "viewport": {
+      "height": 620,
+      "width": 390,
+      "y": 3571.111083984375
+    }
+  },
+  {
+    "name": "mobile-material",
+    "viewport": {
+      "height": 620,
+      "width": 390,
+      "y": 6361.111328125
+    }
+  },
+  {
+    "name": "mobile-menu",
+    "viewport": {
+      "height": 620,
+      "width": 390,
+      "y": 6324.44482421875
+    }
+  }
+]

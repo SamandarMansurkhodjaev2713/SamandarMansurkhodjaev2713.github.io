@@ -1,0 +1,152 @@
+{
+  "grid": {
+    "bodyFont": "Onest, Arial, sans-serif",
+    "clippedText": [],
+    "displayFont": "Oranienbaum, Georgia, serif",
+    "imageTitleCollisions": [],
+    "lang": "ru",
+    "overflow": 0,
+    "smallKeyTargets": [],
+    "textOutside": [],
+    "url": "/ru/projects/?view=grid",
+    "viewport": {
+      "contentWidth": 384,
+      "height": 842,
+      "width": 390
+    }
+  },
+  "index": {
+    "bodyFont": "Onest, Arial, sans-serif",
+    "clippedText": [],
+    "displayFont": "Oranienbaum, Georgia, serif",
+    "imageTitleCollisions": [],
+    "lang": "ru",
+    "overflow": 0,
+    "smallKeyTargets": [],
+    "textOutside": [],
+    "url": "/ru/projects/?view=index&filter=all",
+    "viewport": {
+      "contentWidth": 384,
+      "height": 842,
+      "width": 390
+    }
+  },
+  "filter": {
+    "count": "Проектов: 2",
+    "visible": 2
+  },
+  "cases": [
+    {
+      "url": "http://localhost:4173/ru/projects/pushkin-museum/",
+      "overflow": 0,
+      "clips": 0,
+      "out": 0,
+      "back": true
+    },
+    {
+      "url": "http://localhost:4173/ru/projects/cathedral/",
+      "overflow": 0,
+      "clips": 0,
+      "out": 0,
+      "back": true
+    },
+    {
+      "url": "http://localhost:4173/ru/projects/zarina-rogov/",
+      "overflow": 0,
+      "clips": 0,
+      "out": 0,
+      "back": true
+    },
+    {
+      "url": "http://localhost:4173/ru/projects/hamlet/",
+      "overflow": 0,
+      "clips": 0,
+      "out": 0,
+      "back": true
+    },
+    {
+      "url": "http://localhost:4173/ru/projects/sminex/",
+      "overflow": 0,
+      "clips": 0,
+      "out": 0,
+      "back": true
+    },
+    {
+      "url": "http://localhost:4173/ru/projects/art-auction/",
+      "overflow": 0,
+      "clips": 0,
+      "out": 0,
+      "back": true
+    },
+    {
+      "url": "http://localhost:4173/ru/projects/circus/",
+      "overflow": 0,
+      "clips": 0,
+      "out": 0,
+      "back": true
+    },
+    {
+      "url": "http://localhost:4173/ru/projects/winter-moscow/",
+      "overflow": 0,
+      "clips": 0,
+      "out": 0,
+      "back": true
+    },
+    {
+      "url": "http://localhost:4173/ru/projects/blazar/",
+      "overflow": 0,
+      "clips": 0,
+      "out": 0,
+      "back": true
+    },
+    {
+      "url": "http://localhost:4173/ru/projects/alfa-bank/",
+      "overflow": 0,
+      "clips": 0,
+      "out": 0,
+      "back": true
+    },
+    {
+      "url": "http://localhost:4173/ru/projects/product-launch/",
+      "overflow": 0,
+      "clips": 0,
+      "out": 0,
+      "back": true
+    },
+    {
+      "url": "http://localhost:4173/ru/projects/mr-group/",
+      "overflow": 0,
+      "clips": 0,
+      "out": 0,
+      "back": true
+    },
+    {
+      "url": "http://localhost:4173/ru/projects/symphony/",
+      "overflow": 0,
+      "clips": 0,
+      "out": 0,
+      "back": true
+    },
+    {
+      "url": "http://localhost:4173/ru/projects/estate/",
+      "overflow": 0,
+      "clips": 0,
+      "out": 0,
+      "back": true
+    },
+    {
+      "url": "http://localhost:4173/ru/projects/print/",
+      "overflow": 0,
+      "clips": 0,
+      "out": 0,
+      "back": true
+    },
+    {
+      "url": "http://localhost:4173/ru/projects/graphic/",
+      "overflow": 0,
+      "clips": 0,
+      "out": 0,
+      "back": true
+    }
+  ]
+}

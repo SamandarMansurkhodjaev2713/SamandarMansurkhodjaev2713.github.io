@@ -1,0 +1,14 @@
+{
+  "cpu": 4,
+  "endY": 950,
+  "expected": 950.4,
+  "focus": true,
+  "intervals": 183,
+  "max": 34.80000000000001,
+  "over34": 2,
+  "p95": 21,
+  "viewport": [
+    1440,
+    800
+  ]
+}

@@ -1,0 +1,370 @@
+[
+  {
+    "lang": "ru",
+    "width": 360,
+    "page": "archive",
+    "audit": {
+      "bodyFont": "Onest, Arial, sans-serif",
+      "clippedText": [],
+      "displayFont": "Commissioner, Arial, sans-serif",
+      "imageTitleCollisions": [],
+      "lang": "ru",
+      "overflow": 0,
+      "smallKeyTargets": [],
+      "textOutside": [],
+      "url": "/ru/projects/?view=index",
+      "viewport": {
+        "contentWidth": 353,
+        "height": 620,
+        "width": 360
+      }
+    }
+  },
+  {
+    "lang": "ru",
+    "width": 360,
+    "page": "menu",
+    "audit": {
+      "bodyFont": "Onest, Arial, sans-serif",
+      "clippedText": [],
+      "displayFont": "Commissioner, Arial, sans-serif",
+      "imageTitleCollisions": [],
+      "lang": "ru",
+      "overflow": 0,
+      "smallKeyTargets": [],
+      "textOutside": [],
+      "url": "/ru/projects/?view=index",
+      "viewport": {
+        "contentWidth": 360,
+        "height": 620,
+        "width": 360
+      }
+    },
+    "fit": {
+      "h": 620,
+      "scroll": 620
+    }
+  },
+  {
+    "lang": "ru",
+    "width": 390,
+    "page": "archive",
+    "audit": {
+      "bodyFont": "Onest, Arial, sans-serif",
+      "clippedText": [],
+      "displayFont": "Commissioner, Arial, sans-serif",
+      "imageTitleCollisions": [],
+      "lang": "ru",
+      "overflow": 0,
+      "smallKeyTargets": [],
+      "textOutside": [],
+      "url": "/ru/projects/?view=index",
+      "viewport": {
+        "contentWidth": 383,
+        "height": 620,
+        "width": 390
+      }
+    }
+  },
+  {
+    "lang": "ru",
+    "width": 390,
+    "page": "menu",
+    "audit": {
+      "bodyFont": "Onest, Arial, sans-serif",
+      "clippedText": [],
+      "displayFont": "Commissioner, Arial, sans-serif",
+      "imageTitleCollisions": [],
+      "lang": "ru",
+      "overflow": 0,
+      "smallKeyTargets": [],
+      "textOutside": [],
+      "url": "/ru/projects/?view=index",
+      "viewport": {
+        "contentWidth": 390,
+        "height": 620,
+        "width": 390
+      }
+    },
+    "fit": {
+      "h": 620,
+      "scroll": 620
+    }
+  },
+  {
+    "lang": "ru",
+    "width": 1024,
+    "page": "archive",
+    "audit": {
+      "bodyFont": "Onest, Arial, sans-serif",
+      "clippedText": [],
+      "displayFont": "Commissioner, Arial, sans-serif",
+      "imageTitleCollisions": [],
+      "lang": "ru",
+      "overflow": 0,
+      "smallKeyTargets": [],
+      "textOutside": [],
+      "url": "/ru/projects/?view=index",
+      "viewport": {
+        "contentWidth": 1017,
+        "height": 620,
+        "width": 1024
+      }
+    }
+  },
+  {
+    "lang": "ru",
+    "width": 1024,
+    "page": "menu",
+    "audit": {
+      "bodyFont": "Onest, Arial, sans-serif",
+      "clippedText": [],
+      "displayFont": "Commissioner, Arial, sans-serif",
+      "imageTitleCollisions": [],
+      "lang": "ru",
+      "overflow": 0,
+      "smallKeyTargets": [],
+      "textOutside": [],
+      "url": "/ru/projects/?view=index",
+      "viewport": {
+        "contentWidth": 1024,
+        "height": 620,
+        "width": 1024
+      }
+    },
+    "fit": {
+      "h": 620,
+      "scroll": 620
+    }
+  },
+  {
+    "lang": "ru",
+    "width": 1280,
+    "page": "archive",
+    "audit": {
+      "bodyFont": "Onest, Arial, sans-serif",
+      "clippedText": [],
+      "displayFont": "Commissioner, Arial, sans-serif",
+      "imageTitleCollisions": [],
+      "lang": "ru",
+      "overflow": 0,
+      "smallKeyTargets": [],
+      "textOutside": [],
+      "url": "/ru/projects/?view=index",
+      "viewport": {
+        "contentWidth": 1273,
+        "height": 620,
+        "width": 1280
+      }
+    }
+  },
+  {
+    "lang": "ru",
+    "width": 1280,
+    "page": "menu",
+    "audit": {
+      "bodyFont": "Onest, Arial, sans-serif",
+      "clippedText": [],
+      "displayFont": "Commissioner, Arial, sans-serif",
+      "imageTitleCollisions": [],
+      "lang": "ru",
+      "overflow": 0,
+      "smallKeyTargets": [],
+      "textOutside": [],
+      "url": "/ru/projects/?view=index",
+      "viewport": {
+        "contentWidth": 1280,
+        "height": 620,
+        "width": 1280
+      }
+    },
+    "fit": {
+      "h": 620,
+      "scroll": 620
+    }
+  },
+  {
+    "lang": "en",
+    "width": 360,
+    "page": "archive",
+    "audit": {
+      "bodyFont": "Onest, Arial, sans-serif",
+      "clippedText": [],
+      "displayFont": "Commissioner, Arial, sans-serif",
+      "imageTitleCollisions": [],
+      "lang": "en",
+      "overflow": 0,
+      "smallKeyTargets": [],
+      "textOutside": [],
+      "url": "/en/projects/?view=index",
+      "viewport": {
+        "contentWidth": 353,
+        "height": 620,
+        "width": 360
+      }
+    }
+  },
+  {
+    "lang": "en",
+    "width": 360,
+    "page": "menu",
+    "audit": {
+      "bodyFont": "Onest, Arial, sans-serif",
+      "clippedText": [],
+      "displayFont": "Commissioner, Arial, sans-serif",
+      "imageTitleCollisions": [],
+      "lang": "en",
+      "overflow": 0,
+      "smallKeyTargets": [],
+      "textOutside": [],
+      "url": "/en/projects/?view=index",
+      "viewport": {
+        "contentWidth": 360,
+        "height": 620,
+        "width": 360
+      }
+    },
+    "fit": {
+      "h": 620,
+      "scroll": 620
+    }
+  },
+  {
+    "lang": "en",
+    "width": 390,
+    "page": "archive",
+    "audit": {
+      "bodyFont": "Onest, Arial, sans-serif",
+      "clippedText": [],
+      "displayFont": "Commissioner, Arial, sans-serif",
+      "imageTitleCollisions": [],
+      "lang": "en",
+      "overflow": 0,
+      "smallKeyTargets": [],
+      "textOutside": [],
+      "url": "/en/projects/?view=index",
+      "viewport": {
+        "contentWidth": 383,
+        "height": 620,
+        "width": 390
+      }
+    }
+  },
+  {
+    "lang": "en",
+    "width": 390,
+    "page": "menu",
+    "audit": {
+      "bodyFont": "Onest, Arial, sans-serif",
+      "clippedText": [],
+      "displayFont": "Commissioner, Arial, sans-serif",
+      "imageTitleCollisions": [],
+      "lang": "en",
+      "overflow": 0,
+      "smallKeyTargets": [],
+      "textOutside": [],
+      "url": "/en/projects/?view=index",
+      "viewport": {
+        "contentWidth": 390,
+        "height": 620,
+        "width": 390
+      }
+    },
+    "fit": {
+      "h": 620,
+      "scroll": 620
+    }
+  },
+  {
+    "lang": "en",
+    "width": 1024,
+    "page": "archive",
+    "audit": {
+      "bodyFont": "Onest, Arial, sans-serif",
+      "clippedText": [],
+      "displayFont": "Commissioner, Arial, sans-serif",
+      "imageTitleCollisions": [],
+      "lang": "en",
+      "overflow": 0,
+      "smallKeyTargets": [],
+      "textOutside": [],
+      "url": "/en/projects/?view=index",
+      "viewport": {
+        "contentWidth": 1017,
+        "height": 620,
+        "width": 1024
+      }
+    }
+  },
+  {
+    "lang": "en",
+    "width": 1024,
+    "page": "menu",
+    "audit": {
+      "bodyFont": "Onest, Arial, sans-serif",
+      "clippedText": [],
+      "displayFont": "Commissioner, Arial, sans-serif",
+      "imageTitleCollisions": [],
+      "lang": "en",
+      "overflow": 0,
+      "smallKeyTargets": [],
+      "textOutside": [],
+      "url": "/en/projects/?view=index",
+      "viewport": {
+        "contentWidth": 1024,
+        "height": 620,
+        "width": 1024
+      }
+    },
+    "fit": {
+      "h": 620,
+      "scroll": 620
+    }
+  },
+  {
+    "lang": "en",
+    "width": 1280,
+    "page": "archive",
+    "audit": {
+      "bodyFont": "Onest, Arial, sans-serif",
+      "clippedText": [],
+      "displayFont": "Commissioner, Arial, sans-serif",
+      "imageTitleCollisions": [],
+      "lang": "en",
+      "overflow": 0,
+      "smallKeyTargets": [],
+      "textOutside": [],
+      "url": "/en/projects/?view=index",
+      "viewport": {
+        "contentWidth": 1273,
+        "height": 620,
+        "width": 1280
+      }
+    }
+  },
+  {
+    "lang": "en",
+    "width": 1280,
+    "page": "menu",
+    "audit": {
+      "bodyFont": "Onest, Arial, sans-serif",
+      "clippedText": [],
+      "displayFont": "Commissioner, Arial, sans-serif",
+      "imageTitleCollisions": [],
+      "lang": "en",
+      "overflow": 0,
+      "smallKeyTargets": [],
+      "textOutside": [],
+      "url": "/en/projects/?view=index",
+      "viewport": {
+        "contentWidth": 1280,
+        "height": 620,
+        "width": 1280
+      }
+    },
+    "fit": {
+      "h": 620,
+      "scroll": 620
+    }
+  }
+]

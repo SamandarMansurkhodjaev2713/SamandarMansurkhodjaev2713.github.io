@@ -1,0 +1,57 @@
+{
+  "conditions": "CPU4x; rAF intervals, lab compositor proxy, not physical device or field FPS",
+  "runs": [
+    {
+      "scene": "phone autonomous light",
+      "viewport": {
+        "height": 843,
+        "width": 390
+      },
+      "result": {
+        "max": 7.100000000005821,
+        "mean": 6.943352601156053,
+        "over34": 0,
+        "p95": 7.100000000005821,
+        "samples": 346
+      }
+    },
+    {
+      "scene": "phone opening",
+      "result": {
+        "max": 27.80000000000291,
+        "mean": 10.3103004291845,
+        "over34": 0,
+        "p95": 20.89999999999418,
+        "samples": 233
+      },
+      "end": {
+        "reveal": "1",
+        "y": 1113.75
+      }
+    },
+    {
+      "scene": "phone montage",
+      "result": {
+        "max": 13.89999999999418,
+        "mean": 7.129080118694362,
+        "over34": 0,
+        "p95": 7.100000000005821,
+        "samples": 337
+      }
+    },
+    {
+      "scene": "desktop opening",
+      "viewport": {
+        "height": 900,
+        "width": 1440
+      },
+      "result": {
+        "max": 34.70000000001164,
+        "mean": 12.01199999999997,
+        "over34": 3,
+        "p95": 27.80000000000291,
+        "samples": 200
+      }
+    }
+  ]
+}

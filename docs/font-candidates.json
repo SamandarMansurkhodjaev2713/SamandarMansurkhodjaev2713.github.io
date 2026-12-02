@@ -1,0 +1,99 @@
+[
+  {
+    "family": "Bodoni Moda",
+    "style": "italic",
+    "weight": 400,
+    "file": "bodoni-moda-italic-400.woff2",
+    "sourceUrl": "https://fonts.gstatic.com/s/bodonimoda/v28/aFT07PxzY382XsXX63LUYJSPUqb0pL6OQqxrZLklbfZedvJtj-V7tIaZKMN4sQ.ttf",
+    "sourcePage": "https://github.com/google/fonts/tree/main/ofl/bodonimoda",
+    "bytes": 19592,
+    "sha256": "6090689886f9dc4a7bce3cfe1408ecc118cde4b0fa1daf4a87b41103a563b4d9",
+    "glyphCheck": "Latin complete; used only on English pages",
+    "hhea": {
+      "ascent": 1.125,
+      "descent": 0.4,
+      "lineGap": 0.0
+    },
+    "selected": false
+  },
+  {
+    "family": "Bodoni Moda",
+    "style": "normal",
+    "weight": 400,
+    "file": "bodoni-moda-normal-400.woff2",
+    "sourceUrl": "https://fonts.gstatic.com/s/bodonimoda/v28/aFT67PxzY382XsXX63LUYL6GYFcan6NJrKp-pPvfJMShrpsGFUt8oU7awIA.ttf",
+    "sourcePage": "https://github.com/google/fonts/tree/main/ofl/bodonimoda",
+    "bytes": 17288,
+    "sha256": "994cce077b9a8d5fdc8bf4effeb269ef0ce7c166236b08598ed5dd8b7f34f481",
+    "glyphCheck": "Latin complete; used only on English pages",
+    "hhea": {
+      "ascent": 1.125,
+      "descent": 0.4,
+      "lineGap": 0.0
+    },
+    "selected": false
+  },
+  {
+    "family": "Literata",
+    "style": "italic",
+    "weight": 400,
+    "file": "literata-italic-400.woff2",
+    "sourceUrl": "https://fonts.gstatic.com/s/literata/v40/or3NQ6P12-iJxAIgLYT1PLs1Zd0nfUwAbeFlKYRYzNiCp1OUedn8_7XWSQ.ttf",
+    "sourcePage": "https://github.com/google/fonts/tree/main/ofl/literata",
+    "bytes": 48360,
+    "sha256": "e3026fa1e74542f86e55b930046442b82a7f13a15c988fb20577bc40267382a8",
+    "glyphCheck": "Latin complete; Cyrillic complete",
+    "hhea": {
+      "ascent": 1.177,
+      "descent": 0.308,
+      "lineGap": 0.0
+    },
+    "selected": false
+  },
+  {
+    "family": "Literata",
+    "style": "normal",
+    "weight": 400,
+    "file": "literata-normal-400.woff2",
+    "sourceUrl": "https://fonts.gstatic.com/s/literata/v40/or3PQ6P12-iJxAIgLa78DkrbXsDgk0oV_aPPYLanFLHpPf2TbBG_F_Y.ttf",
+    "sourcePage": "https://github.com/google/fonts/tree/main/ofl/literata",
+    "bytes": 47052,
+    "sha256": "f20098f2fec256c04dc6223331f8d610d9174201d917db04b17210c9c7a00ada",
+    "glyphCheck": "Latin complete; Cyrillic complete",
+    "hhea": {
+      "ascent": 1.177,
+      "descent": 0.308,
+      "lineGap": 0.0
+    },
+    "selected": false
+  },
+  {
+    "family": "Literata",
+    "style": "normal",
+    "weight": 500,
+    "file": "literata-normal-500.woff2",
+    "sourceUrl": "https://fonts.gstatic.com/s/literata/v40/or3PQ6P12-iJxAIgLa78DkrbXsDgk0oV_aPPYLanFLHpPf2TbCO_F_Y.ttf",
+    "sourcePage": "https://github.com/google/fonts/tree/main/ofl/literata",
+    "bytes": 52540,
+    "sha256": "4d9eecc1c3187d67e91f5fdab1375b9af58b9be09f02e9a16f68bbf2546229d9",
+    "glyphCheck": "Latin complete; Cyrillic complete",
+    "hhea": {
+      "ascent": 1.177,
+      "descent": 0.308,
+      "lineGap": 0.0
+    },
+    "selected": false
+  },
+  {
+    "family": "Prata",
+    "style": "normal",
+    "weight": 400,
+    "file": "prata-normal-400.woff2",
+    "sourceUrl": "https://fonts.gstatic.com/s/prata/v22/6xKhdSpbNNCT-vWI.ttf",
+    "licenseUrl": "https://raw.githubusercontent.com/google/fonts/main/ofl/prata/OFL.txt",
+    "bytes": 34456,
+    "sha256": "4312af777000619a2d8ce0ead5901c2b3568c38e26b03d60426f19737ced1b4a",
+    "glyphCheck": "Complete Russian alphabet, Ё/Й and Latin verified",
+    "selected": false
+  }
+]

@@ -1,0 +1,146 @@
+[
+  {
+    "build": "BEFORE",
+    "device": "mobile",
+    "region": "approach",
+    "startSize": [
+      390,
+      844
+    ],
+    "endSize": [
+      300,
+      650
+    ],
+    "p95": 13.9,
+    "max": 27.9,
+    "over34": 0,
+    "drift": 0,
+    "scriptMs": 963.9
+  },
+  {
+    "build": "BEFORE",
+    "device": "mobile",
+    "region": "montage",
+    "startSize": [
+      300,
+      650
+    ],
+    "endSize": [
+      300,
+      650
+    ],
+    "p95": 14.0,
+    "max": 20.9,
+    "over34": 0,
+    "drift": 0,
+    "scriptMs": 560.8
+  },
+  {
+    "build": "BEFORE",
+    "device": "desktop",
+    "region": "approach",
+    "startSize": [
+      1440,
+      900
+    ],
+    "endSize": [
+      1440,
+      900
+    ],
+    "p95": 48.4,
+    "max": 145.8,
+    "over34": 20,
+    "drift": 0,
+    "scriptMs": 1124.4
+  },
+  {
+    "build": "BEFORE",
+    "device": "desktop",
+    "region": "montage",
+    "startSize": [
+      1440,
+      900
+    ],
+    "endSize": [
+      1440,
+      900
+    ],
+    "p95": 62.4,
+    "max": 69.4,
+    "over34": 15,
+    "drift": 0,
+    "scriptMs": 723.8
+  },
+  {
+    "build": "AFTER",
+    "device": "mobile",
+    "region": "approach",
+    "startSize": [
+      390,
+      843
+    ],
+    "endSize": [
+      390,
+      843
+    ],
+    "p95": 13.9,
+    "max": 20.9,
+    "over34": 0,
+    "drift": 0,
+    "scriptMs": 964.5
+  },
+  {
+    "build": "AFTER",
+    "device": "mobile",
+    "region": "montage",
+    "startSize": [
+      390,
+      843
+    ],
+    "endSize": [
+      390,
+      843
+    ],
+    "p95": 13.9,
+    "max": 14.0,
+    "over34": 0,
+    "drift": 0,
+    "scriptMs": 511.1
+  },
+  {
+    "build": "AFTER",
+    "device": "desktop",
+    "region": "approach",
+    "startSize": [
+      1440,
+      900
+    ],
+    "endSize": [
+      1440,
+      900
+    ],
+    "p95": 20.9,
+    "max": 1013.6,
+    "over34": 4,
+    "drift": 0,
+    "scriptMs": 578.4
+  },
+  {
+    "build": "AFTER",
+    "device": "desktop",
+    "region": "montage",
+    "startSize": [
+      1440,
+      900
+    ],
+    "endSize": [
+      1440,
+      900
+    ],
+    "p95": 14.0,
+    "max": 41.8,
+    "over34": 1,
+    "drift": 0,
+    "scriptMs": 616.0
+  }
+]

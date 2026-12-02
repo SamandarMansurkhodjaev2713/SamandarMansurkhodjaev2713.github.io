@@ -1,0 +1,21 @@
+{
+  "fieldNative": {
+    "cursor": "text",
+    "native": true
+  },
+  "keyboardNative": true,
+  "modal": {
+    "inside": true,
+    "mode": "menu"
+  },
+  "teamDisclosure": true,
+  "video": {
+    "mode": "play",
+    "muted": true,
+    "paused": false
+  },
+  "builds": [
+    "37db1735cbb6",
+    "e393afe270bc"
+  ]
+}

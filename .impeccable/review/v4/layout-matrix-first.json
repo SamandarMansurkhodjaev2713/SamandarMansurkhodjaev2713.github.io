@@ -1,0 +1,1313 @@
+[
+  {
+    "bodyFont": "Onest, Arial, sans-serif",
+    "clippedText": [],
+    "displayFont": "Oranienbaum, Georgia, serif",
+    "imageTitleCollisions": [],
+    "lang": "ru",
+    "overflow": 0,
+    "smallKeyTargets": [],
+    "textOutside": [],
+    "url": "/ru/#top",
+    "viewport": {
+      "contentWidth": 353,
+      "height": 620,
+      "width": 360
+    }
+  },
+  {
+    "bodyFont": "Onest, Arial, sans-serif",
+    "clippedText": [],
+    "displayFont": "Oranienbaum, Georgia, serif",
+    "imageTitleCollisions": [],
+    "lang": "ru",
+    "overflow": 0,
+    "smallKeyTargets": [],
+    "textOutside": [],
+    "url": "/ru/projects/",
+    "viewport": {
+      "contentWidth": 353,
+      "height": 620,
+      "width": 360
+    }
+  },
+  {
+    "bodyFont": "Onest, Arial, sans-serif",
+    "clippedText": [],
+    "displayFont": "Oranienbaum, Georgia, serif",
+    "imageTitleCollisions": [],
+    "lang": "ru",
+    "overflow": 2,
+    "smallKeyTargets": [],
+    "textOutside": [
+      {
+        "cls": "",
+        "left": 48.33333587646485,
+        "right": 355.4687728881836,
+        "tag": "H2",
+        "text": "Коммерческие интеграции",
+        "width": 353
+      }
+    ],
+    "url": "/ru/services/",
+    "viewport": {
+      "contentWidth": 353,
+      "height": 620,
+      "width": 360
+    }
+  },
+  {
+    "bodyFont": "Onest, Arial, sans-serif",
+    "clippedText": [],
+    "displayFont": "Oranienbaum, Georgia, serif",
+    "imageTitleCollisions": [],
+    "lang": "ru",
+    "overflow": 0,
+    "smallKeyTargets": [],
+    "textOutside": [],
+    "url": "/ru/studio/",
+    "viewport": {
+      "contentWidth": 353,
+      "height": 620,
+      "width": 360
+    }
+  },
+  {
+    "bodyFont": "Onest, Arial, sans-serif",
+    "clippedText": [],
+    "displayFont": "Oranienbaum, Georgia, serif",
+    "imageTitleCollisions": [],
+    "lang": "ru",
+    "overflow": 0,
+    "smallKeyTargets": [],
+    "textOutside": [],
+    "url": "/ru/contact/",
+    "viewport": {
+      "contentWidth": 353,
+      "height": 620,
+      "width": 360
+    }
+  },
+  {
+    "bodyFont": "Onest, Arial, sans-serif",
+    "clippedText": [],
+    "displayFont": "Oranienbaum, Georgia, serif",
+    "imageTitleCollisions": [],
+    "lang": "ru",
+    "overflow": 0,
+    "smallKeyTargets": [],
+    "textOutside": [],
+    "url": "/ru/projects/pushkin-museum/",
+    "viewport": {
+      "contentWidth": 353,
+      "height": 620,
+      "width": 360
+    }
+  },
+  {
+    "bodyFont": "Onest, Arial, sans-serif",
+    "clippedText": [],
+    "displayFont": "\"Bodoni Moda\", Didot, Georgia, serif",
+    "imageTitleCollisions": [],
+    "lang": "en",
+    "overflow": 0,
+    "smallKeyTargets": [],
+    "textOutside": [],
+    "url": "/en/#top",
+    "viewport": {
+      "contentWidth": 353,
+      "height": 620,
+      "width": 360
+    }
+  },
+  {
+    "bodyFont": "Onest, Arial, sans-serif",
+    "clippedText": [],
+    "displayFont": "\"Bodoni Moda\", Didot, Georgia, serif",
+    "imageTitleCollisions": [],
+    "lang": "en",
+    "overflow": 0,
+    "smallKeyTargets": [],
+    "textOutside": [],
+    "url": "/en/projects/",
+    "viewport": {
+      "contentWidth": 353,
+      "height": 620,
+      "width": 360
+    }
+  },
+  {
+    "bodyFont": "Onest, Arial, sans-serif",
+    "clippedText": [],
+    "displayFont": "\"Bodoni Moda\", Didot, Georgia, serif",
+    "imageTitleCollisions": [],
+    "lang": "en",
+    "overflow": 37,
+    "smallKeyTargets": [],
+    "textOutside": [
+      {
+        "cls": "",
+        "left": 48.33333587646485,
+        "right": 389.6180648803711,
+        "tag": "H2",
+        "text": "Brand integrations",
+        "width": 353
+      }
+    ],
+    "url": "/en/services/",
+    "viewport": {
+      "contentWidth": 353,
+      "height": 620,
+      "width": 360
+    }
+  },
+  {
+    "bodyFont": "Onest, Arial, sans-serif",
+    "clippedText": [],
+    "displayFont": "\"Bodoni Moda\", Didot, Georgia, serif",
+    "imageTitleCollisions": [],
+    "lang": "en",
+    "overflow": 0,
+    "smallKeyTargets": [],
+    "textOutside": [],
+    "url": "/en/studio/",
+    "viewport": {
+      "contentWidth": 353,
+      "height": 620,
+      "width": 360
+    }
+  },
+  {
+    "bodyFont": "Onest, Arial, sans-serif",
+    "clippedText": [],
+    "displayFont": "\"Bodoni Moda\", Didot, Georgia, serif",
+    "imageTitleCollisions": [],
+    "lang": "en",
+    "overflow": 0,
+    "smallKeyTargets": [],
+    "textOutside": [],
+    "url": "/en/contact/",
+    "viewport": {
+      "contentWidth": 353,
+      "height": 620,
+      "width": 360
+    }
+  },
+  {
+    "bodyFont": "Onest, Arial, sans-serif",
+    "clippedText": [],
+    "displayFont": "\"Bodoni Moda\", Didot, Georgia, serif",
+    "imageTitleCollisions": [],
+    "lang": "en",
+    "overflow": 0,
+    "smallKeyTargets": [],
+    "textOutside": [],
+    "url": "/en/projects/pushkin-museum/",
+    "viewport": {
+      "contentWidth": 353,
+      "height": 620,
+      "width": 360
+    }
+  },
+  {
+    "bodyFont": "Onest, Arial, sans-serif",
+    "clippedText": [],
+    "displayFont": "Oranienbaum, Georgia, serif",
+    "imageTitleCollisions": [],
+    "lang": "ru",
+    "overflow": 0,
+    "smallKeyTargets": [],
+    "textOutside": [],
+    "url": "/ru/#top",
+    "viewport": {
+      "contentWidth": 383,
+      "height": 620,
+      "width": 390
+    }
+  },
+  {
+    "bodyFont": "Onest, Arial, sans-serif",
+    "clippedText": [],
+    "displayFont": "Oranienbaum, Georgia, serif",
+    "imageTitleCollisions": [],
+    "lang": "ru",
+    "overflow": 0,
+    "smallKeyTargets": [],
+    "textOutside": [],
+    "url": "/ru/projects/",
+    "viewport": {
+      "contentWidth": 383,
+      "height": 620,
+      "width": 390
+    }
+  },
+  {
+    "bodyFont": "Onest, Arial, sans-serif",
+    "clippedText": [],
+    "displayFont": "Oranienbaum, Georgia, serif",
+    "imageTitleCollisions": [],
+    "lang": "ru",
+    "overflow": 0,
+    "smallKeyTargets": [],
+    "textOutside": [],
+    "url": "/ru/services/",
+    "viewport": {
+      "contentWidth": 383,
+      "height": 620,
+      "width": 390
+    }
+  },
+  {
+    "bodyFont": "Onest, Arial, sans-serif",
+    "clippedText": [],
+    "displayFont": "Oranienbaum, Georgia, serif",
+    "imageTitleCollisions": [],
+    "lang": "ru",
+    "overflow": 0,
+    "smallKeyTargets": [],
+    "textOutside": [],
+    "url": "/ru/studio/",
+    "viewport": {
+      "contentWidth": 383,
+      "height": 620,
+      "width": 390
+    }
+  },
+  {
+    "bodyFont": "Onest, Arial, sans-serif",
+    "clippedText": [],
+    "displayFont": "Oranienbaum, Georgia, serif",
+    "imageTitleCollisions": [],
+    "lang": "ru",
+    "overflow": 0,
+    "smallKeyTargets": [],
+    "textOutside": [],
+    "url": "/ru/contact/",
+    "viewport": {
+      "contentWidth": 383,
+      "height": 620,
+      "width": 390
+    }
+  },
+  {
+    "bodyFont": "Onest, Arial, sans-serif",
+    "clippedText": [],
+    "displayFont": "Oranienbaum, Georgia, serif",
+    "imageTitleCollisions": [],
+    "lang": "ru",
+    "overflow": 0,
+    "smallKeyTargets": [],
+    "textOutside": [],
+    "url": "/ru/projects/pushkin-museum/",
+    "viewport": {
+      "contentWidth": 383,
+      "height": 620,
+      "width": 390
+    }
+  },
+  {
+    "bodyFont": "Onest, Arial, sans-serif",
+    "clippedText": [],
+    "displayFont": "\"Bodoni Moda\", Didot, Georgia, serif",
+    "imageTitleCollisions": [],
+    "lang": "en",
+    "overflow": 0,
+    "smallKeyTargets": [],
+    "textOutside": [],
+    "url": "/en/#top",
+    "viewport": {
+      "contentWidth": 383,
+      "height": 620,
+      "width": 390
+    }
+  },
+  {
+    "bodyFont": "Onest, Arial, sans-serif",
+    "clippedText": [],
+    "displayFont": "\"Bodoni Moda\", Didot, Georgia, serif",
+    "imageTitleCollisions": [],
+    "lang": "en",
+    "overflow": 0,
+    "smallKeyTargets": [],
+    "textOutside": [],
+    "url": "/en/projects/",
+    "viewport": {
+      "contentWidth": 383,
+      "height": 620,
+      "width": 390
+    }
+  },
+  {
+    "bodyFont": "Onest, Arial, sans-serif",
+    "clippedText": [],
+    "displayFont": "\"Bodoni Moda\", Didot, Georgia, serif",
+    "imageTitleCollisions": [],
+    "lang": "en",
+    "overflow": 10,
+    "smallKeyTargets": [],
+    "textOutside": [
+      {
+        "cls": "",
+        "left": 52.326393127441406,
+        "right": 393.6111526489258,
+        "tag": "H2",
+        "text": "Brand integrations",
+        "width": 383
+      }
+    ],
+    "url": "/en/services/",
+    "viewport": {
+      "contentWidth": 383,
+      "height": 620,
+      "width": 390
+    }
+  },
+  {
+    "bodyFont": "Onest, Arial, sans-serif",
+    "clippedText": [],
+    "displayFont": "\"Bodoni Moda\", Didot, Georgia, serif",
+    "imageTitleCollisions": [],
+    "lang": "en",
+    "overflow": 0,
+    "smallKeyTargets": [],
+    "textOutside": [],
+    "url": "/en/studio/",
+    "viewport": {
+      "contentWidth": 383,
+      "height": 620,
+      "width": 390
+    }
+  },
+  {
+    "bodyFont": "Onest, Arial, sans-serif",
+    "clippedText": [],
+    "displayFont": "\"Bodoni Moda\", Didot, Georgia, serif",
+    "imageTitleCollisions": [],
+    "lang": "en",
+    "overflow": 0,
+    "smallKeyTargets": [],
+    "textOutside": [],
+    "url": "/en/contact/",
+    "viewport": {
+      "contentWidth": 383,
+      "height": 620,
+      "width": 390
+    }
+  },
+  {
+    "bodyFont": "Onest, Arial, sans-serif",
+    "clippedText": [],
+    "displayFont": "\"Bodoni Moda\", Didot, Georgia, serif",
+    "imageTitleCollisions": [],
+    "lang": "en",
+    "overflow": 0,
+    "smallKeyTargets": [],
+    "textOutside": [],
+    "url": "/en/projects/pushkin-museum/",
+    "viewport": {
+      "contentWidth": 383,
+      "height": 620,
+      "width": 390
+    }
+  },
+  {
+    "bodyFont": "Onest, Arial, sans-serif",
+    "clippedText": [],
+    "displayFont": "Oranienbaum, Georgia, serif",
+    "imageTitleCollisions": [],
+    "lang": "ru",
+    "overflow": 0,
+    "smallKeyTargets": [],
+    "textOutside": [],
+    "url": "/ru/#top",
+    "viewport": {
+      "contentWidth": 761,
+      "height": 720,
+      "width": 767
+    }
+  },
+  {
+    "bodyFont": "Onest, Arial, sans-serif",
+    "clippedText": [],
+    "displayFont": "Oranienbaum, Georgia, serif",
+    "imageTitleCollisions": [],
+    "lang": "ru",
+    "overflow": 0,
+    "smallKeyTargets": [],
+    "textOutside": [],
+    "url": "/ru/projects/",
+    "viewport": {
+      "contentWidth": 761,
+      "height": 720,
+      "width": 767
+    }
+  },
+  {
+    "bodyFont": "Onest, Arial, sans-serif",
+    "clippedText": [],
+    "displayFont": "Oranienbaum, Georgia, serif",
+    "imageTitleCollisions": [],
+    "lang": "ru",
+    "overflow": 0,
+    "smallKeyTargets": [],
+    "textOutside": [],
+    "url": "/ru/services/",
+    "viewport": {
+      "contentWidth": 761,
+      "height": 720,
+      "width": 767
+    }
+  },
+  {
+    "bodyFont": "Onest, Arial, sans-serif",
+    "clippedText": [],
+    "displayFont": "Oranienbaum, Georgia, serif",
+    "imageTitleCollisions": [],
+    "lang": "ru",
+    "overflow": 0,
+    "smallKeyTargets": [],
+    "textOutside": [],
+    "url": "/ru/studio/",
+    "viewport": {
+      "contentWidth": 761,
+      "height": 720,
+      "width": 767
+    }
+  },
+  {
+    "bodyFont": "Onest, Arial, sans-serif",
+    "clippedText": [],
+    "displayFont": "Oranienbaum, Georgia, serif",
+    "imageTitleCollisions": [],
+    "lang": "ru",
+    "overflow": 0,
+    "smallKeyTargets": [],
+    "textOutside": [],
+    "url": "/ru/contact/",
+    "viewport": {
+      "contentWidth": 761,
+      "height": 720,
+      "width": 767
+    }
+  },
+  {
+    "bodyFont": "Onest, Arial, sans-serif",
+    "clippedText": [],
+    "displayFont": "Oranienbaum, Georgia, serif",
+    "imageTitleCollisions": [],
+    "lang": "ru",
+    "overflow": 0,
+    "smallKeyTargets": [],
+    "textOutside": [],
+    "url": "/ru/projects/pushkin-museum/",
+    "viewport": {
+      "contentWidth": 761,
+      "height": 720,
+      "width": 767
+    }
+  },
+  {
+    "bodyFont": "Onest, Arial, sans-serif",
+    "clippedText": [],
+    "displayFont": "\"Bodoni Moda\", Didot, Georgia, serif",
+    "imageTitleCollisions": [],
+    "lang": "en",
+    "overflow": 0,
+    "smallKeyTargets": [],
+    "textOutside": [],
+    "url": "/en/#top",
+    "viewport": {
+      "contentWidth": 761,
+      "height": 720,
+      "width": 767
+    }
+  },
+  {
+    "bodyFont": "Onest, Arial, sans-serif",
+    "clippedText": [],
+    "displayFont": "\"Bodoni Moda\", Didot, Georgia, serif",
+    "imageTitleCollisions": [],
+    "lang": "en",
+    "overflow": 0,
+    "smallKeyTargets": [],
+    "textOutside": [],
+    "url": "/en/projects/",
+    "viewport": {
+      "contentWidth": 761,
+      "height": 720,
+      "width": 767
+    }
+  },
+  {
+    "bodyFont": "Onest, Arial, sans-serif",
+    "clippedText": [],
+    "displayFont": "\"Bodoni Moda\", Didot, Georgia, serif",
+    "imageTitleCollisions": [],
+    "lang": "en",
+    "overflow": 0,
+    "smallKeyTargets": [],
+    "textOutside": [],
+    "url": "/en/services/",
+    "viewport": {
+      "contentWidth": 761,
+      "height": 720,
+      "width": 767
+    }
+  },
+  {
+    "bodyFont": "Onest, Arial, sans-serif",
+    "clippedText": [],
+    "displayFont": "\"Bodoni Moda\", Didot, Georgia, serif",
+    "imageTitleCollisions": [],
+    "lang": "en",
+    "overflow": 0,
+    "smallKeyTargets": [],
+    "textOutside": [],
+    "url": "/en/studio/",
+    "viewport": {
+      "contentWidth": 761,
+      "height": 720,
+      "width": 767
+    }
+  },
+  {
+    "bodyFont": "Onest, Arial, sans-serif",
+    "clippedText": [],
+    "displayFont": "\"Bodoni Moda\", Didot, Georgia, serif",
+    "imageTitleCollisions": [],
+    "lang": "en",
+    "overflow": 0,
+    "smallKeyTargets": [],
+    "textOutside": [],
+    "url": "/en/contact/",
+    "viewport": {
+      "contentWidth": 761,
+      "height": 720,
+      "width": 767
+    }
+  },
+  {
+    "bodyFont": "Onest, Arial, sans-serif",
+    "clippedText": [],
+    "displayFont": "\"Bodoni Moda\", Didot, Georgia, serif",
+    "imageTitleCollisions": [],
+    "lang": "en",
+    "overflow": 0,
+    "smallKeyTargets": [],
+    "textOutside": [],
+    "url": "/en/projects/pushkin-museum/",
+    "viewport": {
+      "contentWidth": 761,
+      "height": 720,
+      "width": 767
+    }
+  },
+  {
+    "bodyFont": "Onest, Arial, sans-serif",
+    "clippedText": [],
+    "displayFont": "Oranienbaum, Georgia, serif",
+    "imageTitleCollisions": [],
+    "lang": "ru",
+    "overflow": 0,
+    "smallKeyTargets": [],
+    "textOutside": [],
+    "url": "/ru/#top",
+    "viewport": {
+      "contentWidth": 1017,
+      "height": 720,
+      "width": 1024
+    }
+  },
+  {
+    "bodyFont": "Onest, Arial, sans-serif",
+    "clippedText": [],
+    "displayFont": "Oranienbaum, Georgia, serif",
+    "imageTitleCollisions": [],
+    "lang": "ru",
+    "overflow": 0,
+    "smallKeyTargets": [],
+    "textOutside": [],
+    "url": "/ru/projects/",
+    "viewport": {
+      "contentWidth": 1017,
+      "height": 720,
+      "width": 1024
+    }
+  },
+  {
+    "bodyFont": "Onest, Arial, sans-serif",
+    "clippedText": [],
+    "displayFont": "Oranienbaum, Georgia, serif",
+    "imageTitleCollisions": [],
+    "lang": "ru",
+    "overflow": 0,
+    "smallKeyTargets": [],
+    "textOutside": [],
+    "url": "/ru/services/",
+    "viewport": {
+      "contentWidth": 1017,
+      "height": 720,
+      "width": 1024
+    }
+  },
+  {
+    "bodyFont": "Onest, Arial, sans-serif",
+    "clippedText": [],
+    "displayFont": "Oranienbaum, Georgia, serif",
+    "imageTitleCollisions": [],
+    "lang": "ru",
+    "overflow": 0,
+    "smallKeyTargets": [],
+    "textOutside": [],
+    "url": "/ru/studio/",
+    "viewport": {
+      "contentWidth": 1017,
+      "height": 720,
+      "width": 1024
+    }
+  },
+  {
+    "bodyFont": "Onest, Arial, sans-serif",
+    "clippedText": [],
+    "displayFont": "Oranienbaum, Georgia, serif",
+    "imageTitleCollisions": [],
+    "lang": "ru",
+    "overflow": 0,
+    "smallKeyTargets": [],
+    "textOutside": [],
+    "url": "/ru/contact/",
+    "viewport": {
+      "contentWidth": 1017,
+      "height": 720,
+      "width": 1024
+    }
+  },
+  {
+    "bodyFont": "Onest, Arial, sans-serif",
+    "clippedText": [],
+    "displayFont": "Oranienbaum, Georgia, serif",
+    "imageTitleCollisions": [],
+    "lang": "ru",
+    "overflow": 0,
+    "smallKeyTargets": [],
+    "textOutside": [],
+    "url": "/ru/projects/pushkin-museum/",
+    "viewport": {
+      "contentWidth": 1017,
+      "height": 720,
+      "width": 1024
+    }
+  },
+  {
+    "bodyFont": "Onest, Arial, sans-serif",
+    "clippedText": [],
+    "displayFont": "\"Bodoni Moda\", Didot, Georgia, serif",
+    "imageTitleCollisions": [],
+    "lang": "en",
+    "overflow": 0,
+    "smallKeyTargets": [],
+    "textOutside": [],
+    "url": "/en/#top",
+    "viewport": {
+      "contentWidth": 1017,
+      "height": 720,
+      "width": 1024
+    }
+  },
+  {
+    "bodyFont": "Onest, Arial, sans-serif",
+    "clippedText": [],
+    "displayFont": "\"Bodoni Moda\", Didot, Georgia, serif",
+    "imageTitleCollisions": [],
+    "lang": "en",
+    "overflow": 0,
+    "smallKeyTargets": [],
+    "textOutside": [],
+    "url": "/en/projects/",
+    "viewport": {
+      "contentWidth": 1017,
+      "height": 720,
+      "width": 1024
+    }
+  },
+  {
+    "bodyFont": "Onest, Arial, sans-serif",
+    "clippedText": [],
+    "displayFont": "\"Bodoni Moda\", Didot, Georgia, serif",
+    "imageTitleCollisions": [],
+    "lang": "en",
+    "overflow": 0,
+    "smallKeyTargets": [],
+    "textOutside": [],
+    "url": "/en/services/",
+    "viewport": {
+      "contentWidth": 1017,
+      "height": 720,
+      "width": 1024
+    }
+  },
+  {
+    "bodyFont": "Onest, Arial, sans-serif",
+    "clippedText": [],
+    "displayFont": "\"Bodoni Moda\", Didot, Georgia, serif",
+    "imageTitleCollisions": [],
+    "lang": "en",
+    "overflow": 0,
+    "smallKeyTargets": [],
+    "textOutside": [],
+    "url": "/en/studio/",
+    "viewport": {
+      "contentWidth": 1017,
+      "height": 720,
+      "width": 1024
+    }
+  },
+  {
+    "bodyFont": "Onest, Arial, sans-serif",
+    "clippedText": [],
+    "displayFont": "\"Bodoni Moda\", Didot, Georgia, serif",
+    "imageTitleCollisions": [],
+    "lang": "en",
+    "overflow": 0,
+    "smallKeyTargets": [],
+    "textOutside": [],
+    "url": "/en/contact/",
+    "viewport": {
+      "contentWidth": 1017,
+      "height": 720,
+      "width": 1024
+    }
+  },
+  {
+    "bodyFont": "Onest, Arial, sans-serif",
+    "clippedText": [],
+    "displayFont": "\"Bodoni Moda\", Didot, Georgia, serif",
+    "imageTitleCollisions": [],
+    "lang": "en",
+    "overflow": 0,
+    "smallKeyTargets": [],
+    "textOutside": [],
+    "url": "/en/projects/pushkin-museum/",
+    "viewport": {
+      "contentWidth": 1017,
+      "height": 720,
+      "width": 1024
+    }
+  },
+  {
+    "bodyFont": "Onest, Arial, sans-serif",
+    "clippedText": [],
+    "displayFont": "Oranienbaum, Georgia, serif",
+    "imageTitleCollisions": [],
+    "lang": "ru",
+    "overflow": 0,
+    "smallKeyTargets": [],
+    "textOutside": [],
+    "url": "/ru/#top",
+    "viewport": {
+      "contentWidth": 1433,
+      "height": 720,
+      "width": 1440
+    }
+  },
+  {
+    "bodyFont": "Onest, Arial, sans-serif",
+    "clippedText": [],
+    "displayFont": "Oranienbaum, Georgia, serif",
+    "imageTitleCollisions": [],
+    "lang": "ru",
+    "overflow": 0,
+    "smallKeyTargets": [],
+    "textOutside": [],
+    "url": "/ru/projects/",
+    "viewport": {
+      "contentWidth": 1433,
+      "height": 720,
+      "width": 1440
+    }
+  },
+  {
+    "bodyFont": "Onest, Arial, sans-serif",
+    "clippedText": [],
+    "displayFont": "Oranienbaum, Georgia, serif",
+    "imageTitleCollisions": [],
+    "lang": "ru",
+    "overflow": 0,
+    "smallKeyTargets": [],
+    "textOutside": [],
+    "url": "/ru/services/",
+    "viewport": {
+      "contentWidth": 1433,
+      "height": 720,
+      "width": 1440
+    }
+  },
+  {
+    "bodyFont": "Onest, Arial, sans-serif",
+    "clippedText": [],
+    "displayFont": "Oranienbaum, Georgia, serif",
+    "imageTitleCollisions": [],
+    "lang": "ru",
+    "overflow": 0,
+    "smallKeyTargets": [],
+    "textOutside": [],
+    "url": "/ru/studio/",
+    "viewport": {
+      "contentWidth": 1433,
+      "height": 720,
+      "width": 1440
+    }
+  },
+  {
+    "bodyFont": "Onest, Arial, sans-serif",
+    "clippedText": [],
+    "displayFont": "Oranienbaum, Georgia, serif",
+    "imageTitleCollisions": [],
+    "lang": "ru",
+    "overflow": 0,
+    "smallKeyTargets": [],
+    "textOutside": [],
+    "url": "/ru/contact/",
+    "viewport": {
+      "contentWidth": 1433,
+      "height": 720,
+      "width": 1440
+    }
+  },
+  {
+    "bodyFont": "Onest, Arial, sans-serif",
+    "clippedText": [],
+    "displayFont": "Oranienbaum, Georgia, serif",
+    "imageTitleCollisions": [],
+    "lang": "ru",
+    "overflow": 0,
+    "smallKeyTargets": [],
+    "textOutside": [],
+    "url": "/ru/projects/pushkin-museum/",
+    "viewport": {
+      "contentWidth": 1433,
+      "height": 720,
+      "width": 1440
+    }
+  },
+  {
+    "bodyFont": "Onest, Arial, sans-serif",
+    "clippedText": [],
+    "displayFont": "\"Bodoni Moda\", Didot, Georgia, serif",
+    "imageTitleCollisions": [],
+    "lang": "en",
+    "overflow": 0,
+    "smallKeyTargets": [],
+    "textOutside": [],
+    "url": "/en/#top",
+    "viewport": {
+      "contentWidth": 1433,
+      "height": 720,
+      "width": 1440
+    }
+  },
+  {
+    "bodyFont": "Onest, Arial, sans-serif",
+    "clippedText": [],
+    "displayFont": "\"Bodoni Moda\", Didot, Georgia, serif",
+    "imageTitleCollisions": [],
+    "lang": "en",
+    "overflow": 0,
+    "smallKeyTargets": [],
+    "textOutside": [],
+    "url": "/en/projects/",
+    "viewport": {
+      "contentWidth": 1433,
+      "height": 720,
+      "width": 1440
+    }
+  },
+  {
+    "bodyFont": "Onest, Arial, sans-serif",
+    "clippedText": [],
+    "displayFont": "\"Bodoni Moda\", Didot, Georgia, serif",
+    "imageTitleCollisions": [],
+    "lang": "en",
+    "overflow": 0,
+    "smallKeyTargets": [],
+    "textOutside": [],
+    "url": "/en/services/",
+    "viewport": {
+      "contentWidth": 1433,
+      "height": 720,
+      "width": 1440
+    }
+  },
+  {
+    "bodyFont": "Onest, Arial, sans-serif",
+    "clippedText": [],
+    "displayFont": "\"Bodoni Moda\", Didot, Georgia, serif",
+    "imageTitleCollisions": [],
+    "lang": "en",
+    "overflow": 0,
+    "smallKeyTargets": [],
+    "textOutside": [],
+    "url": "/en/studio/",
+    "viewport": {
+      "contentWidth": 1433,
+      "height": 720,
+      "width": 1440
+    }
+  },
+  {
+    "bodyFont": "Onest, Arial, sans-serif",
+    "clippedText": [],
+    "displayFont": "\"Bodoni Moda\", Didot, Georgia, serif",
+    "imageTitleCollisions": [],
+    "lang": "en",
+    "overflow": 0,
+    "smallKeyTargets": [],
+    "textOutside": [],
+    "url": "/en/contact/",
+    "viewport": {
+      "contentWidth": 1433,
+      "height": 720,
+      "width": 1440
+    }
+  },
+  {
+    "bodyFont": "Onest, Arial, sans-serif",
+    "clippedText": [],
+    "displayFont": "\"Bodoni Moda\", Didot, Georgia, serif",
+    "imageTitleCollisions": [],
+    "lang": "en",
+    "overflow": 0,
+    "smallKeyTargets": [],
+    "textOutside": [],
+    "url": "/en/projects/pushkin-museum/",
+    "viewport": {
+      "contentWidth": 1433,
+      "height": 720,
+      "width": 1440
+    }
+  },
+  {
+    "bodyFont": "Onest, Arial, sans-serif",
+    "clippedText": [],
+    "displayFont": "Oranienbaum, Georgia, serif",
+    "imageTitleCollisions": [],
+    "lang": "ru",
+    "overflow": 0,
+    "smallKeyTargets": [],
+    "textOutside": [],
+    "url": "/ru/#top",
+    "viewport": {
+      "contentWidth": 1913,
+      "height": 720,
+      "width": 1920
+    }
+  },
+  {
+    "bodyFont": "Onest, Arial, sans-serif",
+    "clippedText": [],
+    "displayFont": "Oranienbaum, Georgia, serif",
+    "imageTitleCollisions": [],
+    "lang": "ru",
+    "overflow": 0,
+    "smallKeyTargets": [],
+    "textOutside": [],
+    "url": "/ru/projects/",
+    "viewport": {
+      "contentWidth": 1913,
+      "height": 720,
+      "width": 1920
+    }
+  },
+  {
+    "bodyFont": "Onest, Arial, sans-serif",
+    "clippedText": [],
+    "displayFont": "Oranienbaum, Georgia, serif",
+    "imageTitleCollisions": [],
+    "lang": "ru",
+    "overflow": 0,
+    "smallKeyTargets": [],
+    "textOutside": [],
+    "url": "/ru/services/",
+    "viewport": {
+      "contentWidth": 1913,
+      "height": 720,
+      "width": 1920
+    }
+  },
+  {
+    "bodyFont": "Onest, Arial, sans-serif",
+    "clippedText": [],
+    "displayFont": "Oranienbaum, Georgia, serif",
+    "imageTitleCollisions": [],
+    "lang": "ru",
+    "overflow": 0,
+    "smallKeyTargets": [],
+    "textOutside": [],
+    "url": "/ru/studio/",
+    "viewport": {
+      "contentWidth": 1913,
+      "height": 720,
+      "width": 1920
+    }
+  },
+  {
+    "bodyFont": "Onest, Arial, sans-serif",
+    "clippedText": [],
+    "displayFont": "Oranienbaum, Georgia, serif",
+    "imageTitleCollisions": [],
+    "lang": "ru",
+    "overflow": 0,
+    "smallKeyTargets": [],
+    "textOutside": [],
+    "url": "/ru/contact/",
+    "viewport": {
+      "contentWidth": 1913,
+      "height": 720,
+      "width": 1920
+    }
+  },
+  {
+    "bodyFont": "Onest, Arial, sans-serif",
+    "clippedText": [],
+    "displayFont": "Oranienbaum, Georgia, serif",
+    "imageTitleCollisions": [],
+    "lang": "ru",
+    "overflow": 0,
+    "smallKeyTargets": [],
+    "textOutside": [],
+    "url": "/ru/projects/pushkin-museum/",
+    "viewport": {
+      "contentWidth": 1913,
+      "height": 720,
+      "width": 1920
+    }
+  },
+  {
+    "bodyFont": "Onest, Arial, sans-serif",
+    "clippedText": [
+      {
+        "ancestor": "contact-scene",
+        "clipRect": {
+          "bottom": 14295.434631347656,
+          "left": 0,
+          "right": 1913.3333740234375,
+          "top": 13495.4345703125
+        },
+        "text": "What do you have",
+        "textRect": {
+          "bottom": 13760.486328125,
+          "left": 534.4271240234375,
+          "right": 1378.9063720703125,
+          "top": 13476.0419921875
+        }
+      },
+      {
+        "ancestor": "contact-scene",
+        "clipRect": {
+          "bottom": 14295.434631347656,
+          "left": 0,
+          "right": 1913.3333740234375,
+          "top": 13495.4345703125
+        },
+        "text": "info@byro.team",
+        "textRect": {
+          "bottom": 14320.50390625,
+          "left": 876.7882080078125,
+          "right": 1036.52783203125,
+          "top": 14292.7265625
+        }
+      }
+    ],
+    "displayFont": "\"Bodoni Moda\", Didot, Georgia, serif",
+    "imageTitleCollisions": [],
+    "lang": "en",
+    "overflow": 0,
+    "smallKeyTargets": [],
+    "textOutside": [],
+    "url": "/en/#top",
+    "viewport": {
+      "contentWidth": 1913,
+      "height": 720,
+      "width": 1920
+    }
+  },
+  {
+    "bodyFont": "Onest, Arial, sans-serif",
+    "clippedText": [
+      {
+        "ancestor": "contact-scene",
+        "clipRect": {
+          "bottom": 4903.125061035156,
+          "left": 0,
+          "right": 1913.3333740234375,
+          "top": 4103.125
+        },
+        "text": "What do you have",
+        "textRect": {
+          "bottom": 4368.17724609375,
+          "left": 534.4271240234375,
+          "right": 1378.9063720703125,
+          "top": 4083.73291015625
+        }
+      },
+      {
+        "ancestor": "contact-scene",
+        "clipRect": {
+          "bottom": 4903.125061035156,
+          "left": 0,
+          "right": 1913.3333740234375,
+          "top": 4103.125
+        },
+        "text": "info@byro.team",
+        "textRect": {
+          "bottom": 4928.19482421875,
+          "left": 876.7882080078125,
+          "right": 1036.52783203125,
+          "top": 4900.4169921875
+        }
+      }
+    ],
+    "displayFont": "\"Bodoni Moda\", Didot, Georgia, serif",
+    "imageTitleCollisions": [],
+    "lang": "en",
+    "overflow": 0,
+    "smallKeyTargets": [],
+    "textOutside": [],
+    "url": "/en/projects/",
+    "viewport": {
+      "contentWidth": 1913,
+      "height": 720,
+      "width": 1920
+    }
+  },
+  {
+    "bodyFont": "Onest, Arial, sans-serif",
+    "clippedText": [
+      {
+        "ancestor": "contact-scene",
+        "clipRect": {
+          "bottom": 4336.163391113281,
+          "left": 0,
+          "right": 1913.3333740234375,
+          "top": 3536.163330078125
+        },
+        "text": "What do you have",
+        "textRect": {
+          "bottom": 3801.215576171875,
+          "left": 534.4271240234375,
+          "right": 1378.9063720703125,
+          "top": 3516.77099609375
+        }
+      },
+      {
+        "ancestor": "contact-scene",
+        "clipRect": {
+          "bottom": 4336.163391113281,
+          "left": 0,
+          "right": 1913.3333740234375,
+          "top": 3536.163330078125
+        },
+        "text": "info@byro.team",
+        "textRect": {
+          "bottom": 4361.23291015625,
+          "left": 876.7882080078125,
+          "right": 1036.52783203125,
+          "top": 4333.455078125
+        }
+      }
+    ],
+    "displayFont": "\"Bodoni Moda\", Didot, Georgia, serif",
+    "imageTitleCollisions": [],
+    "lang": "en",
+    "overflow": 0,
+    "smallKeyTargets": [],
+    "textOutside": [],
+    "url": "/en/services/",
+    "viewport": {
+      "contentWidth": 1913,
+      "height": 720,
+      "width": 1920
+    }
+  },
+  {
+    "bodyFont": "Onest, Arial, sans-serif",
+    "clippedText": [
+      {
+        "ancestor": "contact-scene",
+        "clipRect": {
+          "bottom": 4460.833557128906,
+          "left": 0,
+          "right": 1913.3333740234375,
+          "top": 3660.83349609375
+        },
+        "text": "What do you have",
+        "textRect": {
+          "bottom": 3925.885498046875,
+          "left": 534.4271240234375,
+          "right": 1378.9063720703125,
+          "top": 3641.441162109375
+        }
+      },
+      {
+        "ancestor": "contact-scene",
+        "clipRect": {
+          "bottom": 4460.833557128906,
+          "left": 0,
+          "right": 1913.3333740234375,
+          "top": 3660.83349609375
+        },
+        "text": "info@byro.team",
+        "textRect": {
+          "bottom": 4485.90283203125,
+          "left": 876.7882080078125,
+          "right": 1036.52783203125,
+          "top": 4458.125
+        }
+      }
+    ],
+    "displayFont": "\"Bodoni Moda\", Didot, Georgia, serif",
+    "imageTitleCollisions": [],
+    "lang": "en",
+    "overflow": 0,
+    "smallKeyTargets": [],
+    "textOutside": [],
+    "url": "/en/studio/",
+    "viewport": {
+      "contentWidth": 1913,
+      "height": 720,
+      "width": 1920
+    }
+  },
+  {
+    "bodyFont": "Onest, Arial, sans-serif",
+    "clippedText": [],
+    "displayFont": "\"Bodoni Moda\", Didot, Georgia, serif",
+    "imageTitleCollisions": [],
+    "lang": "en",
+    "overflow": 0,
+    "smallKeyTargets": [],
+    "textOutside": [],
+    "url": "/en/contact/",
+    "viewport": {
+      "contentWidth": 1913,
+      "height": 720,
+      "width": 1920
+    }
+  },
+  {
+    "bodyFont": "Onest, Arial, sans-serif",
+    "clippedText": [],
+    "displayFont": "\"Bodoni Moda\", Didot, Georgia, serif",
+    "imageTitleCollisions": [],
+    "lang": "en",
+    "overflow": 0,
+    "smallKeyTargets": [],
+    "textOutside": [],
+    "url": "/en/projects/pushkin-museum/",
+    "viewport": {
+      "contentWidth": 1913,
+      "height": 720,
+      "width": 1920
+    }
+  }
+]

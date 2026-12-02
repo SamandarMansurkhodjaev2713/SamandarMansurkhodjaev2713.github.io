@@ -1,0 +1,100 @@
+{
+  "walk": [
+    {
+      "chapter": 2456,
+      "notes": [
+        {
+          "active": "false",
+          "alpha": "1"
+        },
+        {
+          "active": "true",
+          "alpha": "0"
+        },
+        {
+          "active": "true",
+          "alpha": "0"
+        }
+      ],
+      "y": 881
+    },
+    {
+      "chapter": 1976,
+      "notes": [
+        {
+          "active": "false",
+          "alpha": "1"
+        },
+        {
+          "active": "true",
+          "alpha": "0"
+        },
+        {
+          "active": "true",
+          "alpha": "0"
+        }
+      ],
+      "y": 1361
+    },
+    {
+      "chapter": 1443,
+      "notes": [
+        {
+          "active": "true",
+          "alpha": "0"
+        },
+        {
+          "active": "false",
+          "alpha": "1"
+        },
+        {
+          "active": "true",
+          "alpha": "0"
+        }
+      ],
+      "y": 1895
+    },
+    {
+      "chapter": 909,
+      "notes": [
+        {
+          "active": "true",
+          "alpha": "0"
+        },
+        {
+          "active": "true",
+          "alpha": "0"
+        },
+        {
+          "active": "false",
+          "alpha": "1"
+        }
+      ],
+      "y": 2429
+    },
+    {
+      "chapter": 0,
+      "notes": [
+        {
+          "active": "true",
+          "alpha": "0"
+        },
+        {
+          "active": "true",
+          "alpha": "0"
+        },
+        {
+          "active": "false",
+          "alpha": "1"
+        }
+      ],
+      "y": 3338
+    }
+  ],
+  "frames": {
+    "max": 20.900000000001455,
+    "over34": 0,
+    "p95": 7.2000000000116415,
+    "samples": 1099
+  }
+}

@@ -1,0 +1,36 @@
+# BYRO: scene flow, 4–5 November 2026
+
+The primary references remain Villa Eugénie (event-led plasticity), Bureau Betak (decisive entrance), and Sturdy (specific, attributable cases). This is refinement of the approved BYRO world. Existing deep observations: reference-motion-deep.md and immersive-research.md. No fresh reference visit is claimed for this revision.
+
+## Thesis and budget
+
+One camera passage opens an actual occasion. Text develops that occasion, then another authentic BYRO world broadens the portfolio. An O-like exposure belongs to project selection; quiet reading belongs to case context. Exact SVG mark, Oranienbaum/Onest and resting exposure0.14 remain unchanged. Optional motion runs only near its scene. No new runtime library, WebGL, fabricated film, generated event or audio was added.
+
+## Scroll contract
+
+- Exactly one cancellable rAF owner handles episode advances and deliberate navigation anchors. Scroll events only paint; they never select a destination.
+- Only the opening and Light/Space/People montage intercept forward gestures. Ordinary sections, archive, case pages, forms and footer use native scrolling. The former global near-section handoff was removed.
+- Opening stops: optical range×.33, .51, .71, .91, then the end of the chapter. First passage1450ms; subsequent steps900ms. Montage stops×.39, .76, then exit;1000ms. Explicit navigation anchors950ms. Cubic acceleration/deceleration is bounded; no spring, queued destinations or momentum-driven chain.
+- Wheel packets accumulate to18px. Smaller packets are held inside a pinned scene rather than moving the page a little first. A260ms quiet boundary rearms the gesture after a120ms settling guard. The momentum tail belongs to its original gesture. Reverse input cancels at the current position and suppresses immediate forward rebound for240ms.
+- A one-finger vertical displacement24px advances; the initial5px intent region suppresses native forward drift only when a scene stop exists. Horizontal gestures, multiple fingers, form fields, links, controls and dialog scrolling are preserved. Reversal8px from the gesture turn cancels. Touch cancellation clears the pending gesture. No touch cursor.
+- Scene progress uses the actual sticky stage height, not the changing window height. Height-only coarse-pointer resize preserves a running passage; width/orientation changes cancel. Below480px viewport height, readable natural flow replaces pinned choreography. Reduced motion/data saving/low-memory paths remain readable.
+- Stable root scrollbar gutter prevents text reflow while the menu locks background scrolling. Opening/closing a dialog does not fix/reposition the body or reset scrollY. Browser Back retains its native position ownership.
+
+## Scene specifications
+
+| Scene | States / continuity | Trigger and timing | Mobile / interruption / fallback |
+|---|---|---|---|
+| Prologue | Three real museum photographs; aligned authentic brand mark; clear Skip | Decoded cuts1150/1150/1300ms,700ms exit; safety release6500ms | Full photographic frames with existing ambient treatment; no claim of video. Skip/Escape restore visible content and focus. Skipped on reduced/capability-light paths. |
+| HERO | Aligned photograph in exact mark; a small geometric foreground column from that same architectural image; directed bounded light | Entry fill1800ms; live pointer response105ms, automatic mobile light while visible; O boundary retained until phase.24 and gone by.29 | Poster composition separates mark/headline/action; no font or exposure change. The architectural crop is code-native, not a generated person/organic matte. Hidden in light mode. Entry fill yields ownership to passage. |
+| Occasion | Actual museum interior rises from below behind the enlarged O; programme and meaningful word receive separate text roles | Direct owned transforms/opacity; settled at.33; programme800ms+90ms/line; rare word texture1600ms | Protected factual copy, large action; ordinary readable scene in light mode. The actual frame must decode before exposure. |
+| Approach | Same room for first two thoughts; text replaces upward; third real programme scene arrives from below | Stops.51/.71/.91; thought arrival850ms | Headline and notes have independent safe areas; source action stays reachable. All three notes visible in natural reduced flow. |
+| Next world | ZARINA×ROGOV replaces a second redundant museum chapter; landscape public-talk photograph and concise factual text | Chapter frame/type share upward arrival; native scroll | Full-width3:2 photograph on phone; edge-to-edge right image on desktop. No duplicate portrait inside a landscape frame. |
+| Featured / archive | One project-colour exposure opens from entry position, then a brief light sweep; press has shorter feedback | Bounded ellipse750ms; sweep900ms, press450ms; preview intent95ms; decoded change950ms | Active in-flow previews on phones, one tap opens case. Pointer previews stay in reserved lanes; year/title never underneath. Keyboard focus immediate; rapid leave invalidates pending preview. |
+| Material | Authentic540×960 film fills allocated plane; stable control and true poster | Warm nearby, play≥45% visible; pause offscreen; manual pause retained | Portrait9:16 full-width phone block. Desktop60/40 spread with deliberate cover framing; section fits standard900px viewport below header. Control is actual play/pause, no fake sound toggle. Original resolution is a limitation, not enhanced footage. |
+| Montage | Light/Space/People are three factual photographic episodes with distinct title scales | Two bounded1000ms advances, no universal page snap | Decoded responsive imagery, protected context, no thick frames or fake playback. Natural full-content sequence in light mode. |
+| Services | Actual service/project mapping; coloured light exposure supports monumental title and padded description | Same exposure family, distinct scene plane; photograph remains steady | Internal24px text padding minimum on phone; no difference-blend body copy; native service-page scrolling. |
+| Case / studio | Project title receives authored locale line breaks; actual galleries retain natural ratios; biographies preserved | Semantic line arrival and one-shot1000ms image aperture; contextual note800ms | Natural case/studio scrolling. No mobile gallery stagger/blank spacer. Desktop gallery offset is intentional. Failed JS leaves actual content and contacts. |
+| Menu / locale | Opens with actual currently viewed image; selection carries word/image/light into navigation | Open850ms; nav ready900ms; close700ms; selection700ms | Full-quality touch menu; Escape/Tab/focus return. Current scene restored on close; locale preserves chapter fraction and open brief/draft fields. Locale state removed after restoration. |
+| Contact | Neutral monumental type, clear contacts, a short brief unfolds in place | Brief650ms on opening, immediate semantic expanded state | Email composer only, no invented submission. Native readable form and explicit draft action. Locale preserves fields locally for handoff and consumes the transient state. |
+
+Measurements and limitations are in qa-v8.md. A focused IAB sample is not physical-device or field performance.

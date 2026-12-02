@@ -1,0 +1,9 @@
+{
+  "provenance": "Transcribed from the current turn's browser Performance.getMetrics and requestAnimationFrame responses before browser tool removal",
+  "viewport": [1440, 900],
+  "cpuSlowdown": 4,
+  "scenario": "Approach .51 to .71",
+  "beforePromotion": {"p95Ms":55.8,"maxMs":118.1,"intervalsOver34Ms":15,"layoutCount":0,"recalcStyleSeconds":0.325688,"scriptSeconds":0.308029,"taskSeconds":1.425763},
+  "experimentalPromotion": {"p95Ms":13.9,"maxMs":27.9,"intervalsOver34Ms":0,"layoutCount":0,"recalcStyleSeconds":0.262185,"scriptSeconds":0.314169,"taskSeconds":1.003122},
+  "finalScopedSourceReload": "unverified: browser tool removed"
+}

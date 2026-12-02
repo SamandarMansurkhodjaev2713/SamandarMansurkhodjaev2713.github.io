@@ -1,0 +1,73 @@
+{
+  "walk": [
+    {
+      "shots": [
+        {
+          "alpha": "1",
+          "loaded": true
+        },
+        {
+          "alpha": "1",
+          "loaded": true
+        },
+        {
+          "alpha": "0",
+          "loaded": true
+        }
+      ],
+      "words": [
+        {
+          "alpha": "0",
+          "text": "Свет."
+        },
+        {
+          "alpha": "1",
+          "text": "Пространство."
+        },
+        {
+          "alpha": "0",
+          "text": "Человек."
+        }
+      ],
+      "y": 8536.25
+    },
+    {
+      "shots": [
+        {
+          "alpha": "1",
+          "loaded": true
+        },
+        {
+          "alpha": "1",
+          "loaded": true
+        },
+        {
+          "alpha": "1",
+          "loaded": true
+        }
+      ],
+      "words": [
+        {
+          "alpha": "0",
+          "text": "Свет."
+        },
+        {
+          "alpha": "0",
+          "text": "Пространство."
+        },
+        {
+          "alpha": "1",
+          "text": "Человек."
+        }
+      ],
+      "y": 8981.25
+    }
+  ],
+  "reverse": {
+    "max": 14.10000000000582,
+    "over34": 0,
+    "p95": 7.100000000005821,
+    "samples": 513,
+    "y": 8731.25
+  }
+}

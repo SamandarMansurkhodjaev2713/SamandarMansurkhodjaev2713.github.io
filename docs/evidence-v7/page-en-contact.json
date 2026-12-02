@@ -1,0 +1,22 @@
+{
+  "bodyFont": "Onest, Arial, sans-serif",
+  "clippedText": [],
+  "displayFont": "Oranienbaum, Georgia, serif",
+  "imageTitleCollisions": [],
+  "lang": "en",
+  "overflow": 0,
+  "smallKeyTargets": [],
+  "textOutside": [],
+  "url": "/en/contact/",
+  "viewport": {
+    "contentWidth": 353,
+    "height": 667,
+    "width": 360
+  },
+  "captureMode": "finite CSS animations finished for end-state geometry; gesture performance tested separately",
+  "build": {
+    "css": "8fa945945515",
+    "js": "1a5a3e1b961b",
+    "ready": true
+  }
+}

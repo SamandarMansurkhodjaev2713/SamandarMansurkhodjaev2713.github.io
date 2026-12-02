@@ -1,0 +1,22 @@
+{
+  "pressed": "Свет",
+  "title": "Свет.",
+  "size": [
+    390,
+    843
+  ],
+  "key": "Пространство",
+  "reduced": {
+    "controls": "none",
+    "shots": [
+      "visible",
+      "visible",
+      "visible"
+    ],
+    "approach": [
+      "visible",
+      "visible",
+      "visible"
+    ]
+  }
+}

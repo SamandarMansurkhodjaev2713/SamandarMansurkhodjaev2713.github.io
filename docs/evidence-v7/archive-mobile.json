@@ -1,0 +1,170 @@
+[
+  {
+    "audit": {
+      "bodyFont": "Onest, Arial, sans-serif",
+      "clippedText": [],
+      "displayFont": "Oranienbaum, Georgia, serif",
+      "imageTitleCollisions": [],
+      "lang": "en",
+      "overflow": 0,
+      "smallKeyTargets": [],
+      "textOutside": [],
+      "url": "/en/projects/?view=index&filter=all",
+      "viewport": {
+        "contentWidth": 353,
+        "height": 667,
+        "width": 360
+      }
+    },
+    "count": 16,
+    "filter": "all",
+    "view": "index"
+  },
+  {
+    "audit": {
+      "bodyFont": "Onest, Arial, sans-serif",
+      "clippedText": [],
+      "displayFont": "Oranienbaum, Georgia, serif",
+      "imageTitleCollisions": [],
+      "lang": "en",
+      "overflow": 0,
+      "smallKeyTargets": [],
+      "textOutside": [],
+      "url": "/en/projects/?view=index&filter=event",
+      "viewport": {
+        "contentWidth": 353,
+        "height": 667,
+        "width": 360
+      }
+    },
+    "count": 10,
+    "filter": "event",
+    "view": "index"
+  },
+  {
+    "audit": {
+      "bodyFont": "Onest, Arial, sans-serif",
+      "clippedText": [],
+      "displayFont": "Oranienbaum, Georgia, serif",
+      "imageTitleCollisions": [],
+      "lang": "en",
+      "overflow": 0,
+      "smallKeyTargets": [],
+      "textOutside": [],
+      "url": "/en/projects/?view=index&filter=set",
+      "viewport": {
+        "contentWidth": 353,
+        "height": 667,
+        "width": 360
+      }
+    },
+    "count": 2,
+    "filter": "set",
+    "view": "index"
+  },
+  {
+    "audit": {
+      "bodyFont": "Onest, Arial, sans-serif",
+      "clippedText": [],
+      "displayFont": "Oranienbaum, Georgia, serif",
+      "imageTitleCollisions": [],
+      "lang": "en",
+      "overflow": 0,
+      "smallKeyTargets": [],
+      "textOutside": [],
+      "url": "/en/projects/?view=index&filter=special",
+      "viewport": {
+        "contentWidth": 353,
+        "height": 667,
+        "width": 360
+      }
+    },
+    "count": 4,
+    "filter": "special",
+    "view": "index"
+  },
+  {
+    "audit": {
+      "bodyFont": "Onest, Arial, sans-serif",
+      "clippedText": [],
+      "displayFont": "Oranienbaum, Georgia, serif",
+      "imageTitleCollisions": [],
+      "lang": "en",
+      "overflow": 0,
+      "smallKeyTargets": [],
+      "textOutside": [],
+      "url": "/en/projects/?view=grid&filter=all",
+      "viewport": {
+        "contentWidth": 353,
+        "height": 667,
+        "width": 360
+      }
+    },
+    "count": 16,
+    "filter": "all",
+    "view": "grid"
+  },
+  {
+    "audit": {
+      "bodyFont": "Onest, Arial, sans-serif",
+      "clippedText": [],
+      "displayFont": "Oranienbaum, Georgia, serif",
+      "imageTitleCollisions": [],
+      "lang": "en",
+      "overflow": 0,
+      "smallKeyTargets": [],
+      "textOutside": [],
+      "url": "/en/projects/?view=grid&filter=event",
+      "viewport": {
+        "contentWidth": 353,
+        "height": 667,
+        "width": 360
+      }
+    },
+    "count": 10,
+    "filter": "event",
+    "view": "grid"
+  },
+  {
+    "audit": {
+      "bodyFont": "Onest, Arial, sans-serif",
+      "clippedText": [],
+      "displayFont": "Oranienbaum, Georgia, serif",
+      "imageTitleCollisions": [],
+      "lang": "en",
+      "overflow": 0,
+      "smallKeyTargets": [],
+      "textOutside": [],
+      "url": "/en/projects/?view=grid&filter=set",
+      "viewport": {
+        "contentWidth": 353,
+        "height": 667,
+        "width": 360
+      }
+    },
+    "count": 2,
+    "filter": "set",
+    "view": "grid"
+  },
+  {
+    "audit": {
+      "bodyFont": "Onest, Arial, sans-serif",
+      "clippedText": [],
+      "displayFont": "Oranienbaum, Georgia, serif",
+      "imageTitleCollisions": [],
+      "lang": "en",
+      "overflow": 0,
+      "smallKeyTargets": [],
+      "textOutside": [],
+      "url": "/en/projects/?view=grid&filter=special",
+      "viewport": {
+        "contentWidth": 353,
+        "height": 667,
+        "width": 360
+      }
+    },
+    "count": 4,
+    "filter": "special",
+    "view": "grid"
+  }
+]

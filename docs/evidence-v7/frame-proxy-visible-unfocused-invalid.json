@@ -1,0 +1,14 @@
+{
+  "cpu": 4,
+  "endY": 0,
+  "expected": 950.4,
+  "intervals": 2,
+  "max": 1006.7999999999992,
+  "over34": 2,
+  "p95": 1006.7999999999992,
+  "viewport": [
+    1440,
+    800
+  ],
+  "visibility": "visible"
+}

@@ -1,0 +1,667 @@
+[
+  {
+    "path": "/ru/projects/pushkin-museum/",
+    "bodyFont": "Onest, Arial, sans-serif",
+    "clippedText": [],
+    "displayFont": "Oranienbaum, Georgia, serif",
+    "imageTitleCollisions": [],
+    "lang": "ru",
+    "overflow": 0,
+    "smallKeyTargets": [],
+    "textOutside": [],
+    "url": "/ru/projects/pushkin-museum/",
+    "viewport": {
+      "contentWidth": 1433,
+      "height": 900,
+      "width": 1440
+    },
+    "cover": {
+      "decoded": true,
+      "displayRatio": 1.5933333333333333,
+      "ratio": 1.5047021943573669
+    },
+    "menuEnabled": true,
+    "ready": true,
+    "title": "ПУШКИНСКИЙ\nМУЗЕЙ"
+  },
+  {
+    "path": "/ru/projects/cathedral/",
+    "bodyFont": "Onest, Arial, sans-serif",
+    "clippedText": [],
+    "displayFont": "Oranienbaum, Georgia, serif",
+    "imageTitleCollisions": [],
+    "lang": "ru",
+    "overflow": 0,
+    "smallKeyTargets": [],
+    "textOutside": [],
+    "url": "/ru/projects/cathedral/",
+    "viewport": {
+      "contentWidth": 1433,
+      "height": 900,
+      "width": 1440
+    },
+    "cover": {
+      "decoded": true,
+      "displayRatio": 1.5933333333333333,
+      "ratio": 1.5
+    },
+    "menuEnabled": true,
+    "ready": true,
+    "title": "КАФЕДРАЛЬНЫЙ\nСОБОР"
+  },
+  {
+    "path": "/ru/projects/zarina-rogov/",
+    "bodyFont": "Onest, Arial, sans-serif",
+    "clippedText": [],
+    "displayFont": "Oranienbaum, Georgia, serif",
+    "imageTitleCollisions": [],
+    "lang": "ru",
+    "overflow": 0,
+    "smallKeyTargets": [],
+    "textOutside": [],
+    "url": "/ru/projects/zarina-rogov/",
+    "viewport": {
+      "contentWidth": 1433,
+      "height": 900,
+      "width": 1440
+    },
+    "cover": {
+      "decoded": true,
+      "displayRatio": 1.5933333333333333,
+      "ratio": 0.6666666666666666
+    },
+    "menuEnabled": true,
+    "ready": true,
+    "title": "ZARINA\n× ROGOV"
+  },
+  {
+    "path": "/ru/projects/hamlet/",
+    "bodyFont": "Onest, Arial, sans-serif",
+    "clippedText": [],
+    "displayFont": "Oranienbaum, Georgia, serif",
+    "imageTitleCollisions": [],
+    "lang": "ru",
+    "overflow": 0,
+    "smallKeyTargets": [],
+    "textOutside": [],
+    "url": "/ru/projects/hamlet/",
+    "viewport": {
+      "contentWidth": 1433,
+      "height": 900,
+      "width": 1440
+    },
+    "cover": {
+      "decoded": true,
+      "displayRatio": 1.5933333333333333,
+      "ratio": 1.5015641293013555
+    },
+    "menuEnabled": true,
+    "ready": true,
+    "title": "ГАМЛЕТ"
+  },
+  {
+    "path": "/ru/projects/sminex/",
+    "bodyFont": "Onest, Arial, sans-serif",
+    "clippedText": [],
+    "displayFont": "Oranienbaum, Georgia, serif",
+    "imageTitleCollisions": [],
+    "lang": "ru",
+    "overflow": 0,
+    "smallKeyTargets": [],
+    "textOutside": [],
+    "url": "/ru/projects/sminex/",
+    "viewport": {
+      "contentWidth": 1433,
+      "height": 900,
+      "width": 1440
+    },
+    "cover": {
+      "decoded": true,
+      "displayRatio": 1.5933333333333333,
+      "ratio": 1.7475728155339805
+    },
+    "menuEnabled": true,
+    "ready": true,
+    "title": "SMINEX"
+  },
+  {
+    "path": "/ru/projects/art-auction/",
+    "bodyFont": "Onest, Arial, sans-serif",
+    "clippedText": [],
+    "displayFont": "Oranienbaum, Georgia, serif",
+    "imageTitleCollisions": [],
+    "lang": "ru",
+    "overflow": 0,
+    "smallKeyTargets": [],
+    "textOutside": [],
+    "url": "/ru/projects/art-auction/",
+    "viewport": {
+      "contentWidth": 1433,
+      "height": 900,
+      "width": 1440
+    },
+    "menuEnabled": true,
+    "ready": true,
+    "title": "АУКЦИОН\nИСКУССТВА"
+  },
+  {
+    "path": "/ru/projects/circus/",
+    "bodyFont": "Onest, Arial, sans-serif",
+    "clippedText": [],
+    "displayFont": "Oranienbaum, Georgia, serif",
+    "imageTitleCollisions": [],
+    "lang": "ru",
+    "overflow": 0,
+    "smallKeyTargets": [],
+    "textOutside": [],
+    "url": "/ru/projects/circus/",
+    "viewport": {
+      "contentWidth": 1433,
+      "height": 900,
+      "width": 1440
+    },
+    "menuEnabled": true,
+    "ready": true,
+    "title": "СТАРЫЙ ЦИРК"
+  },
+  {
+    "path": "/ru/projects/blazar/",
+    "bodyFont": "Onest, Arial, sans-serif",
+    "clippedText": [],
+    "displayFont": "Oranienbaum, Georgia, serif",
+    "imageTitleCollisions": [],
+    "lang": "ru",
+    "overflow": 0,
+    "smallKeyTargets": [],
+    "textOutside": [],
+    "url": "/ru/projects/blazar/",
+    "viewport": {
+      "contentWidth": 1433,
+      "height": 900,
+      "width": 1440
+    },
+    "menuEnabled": true,
+    "ready": true,
+    "title": "BLAZAR"
+  },
+  {
+    "path": "/ru/projects/winter-moscow/",
+    "bodyFont": "Onest, Arial, sans-serif",
+    "clippedText": [],
+    "displayFont": "Oranienbaum, Georgia, serif",
+    "imageTitleCollisions": [],
+    "lang": "ru",
+    "overflow": 0,
+    "smallKeyTargets": [],
+    "textOutside": [],
+    "url": "/ru/projects/winter-moscow/",
+    "viewport": {
+      "contentWidth": 1433,
+      "height": 900,
+      "width": 1440
+    },
+    "menuEnabled": true,
+    "ready": true,
+    "title": "ЗИМА В МОСКВЕ"
+  },
+  {
+    "path": "/ru/projects/alfa-bank/",
+    "bodyFont": "Onest, Arial, sans-serif",
+    "clippedText": [],
+    "displayFont": "Oranienbaum, Georgia, serif",
+    "imageTitleCollisions": [],
+    "lang": "ru",
+    "overflow": 0,
+    "smallKeyTargets": [],
+    "textOutside": [],
+    "url": "/ru/projects/alfa-bank/",
+    "viewport": {
+      "contentWidth": 1433,
+      "height": 900,
+      "width": 1440
+    },
+    "menuEnabled": true,
+    "ready": true,
+    "title": "АЛЬФА-БАНК"
+  },
+  {
+    "path": "/ru/projects/product-launch/",
+    "bodyFont": "Onest, Arial, sans-serif",
+    "clippedText": [],
+    "displayFont": "Oranienbaum, Georgia, serif",
+    "imageTitleCollisions": [],
+    "lang": "ru",
+    "overflow": 0,
+    "smallKeyTargets": [],
+    "textOutside": [],
+    "url": "/ru/projects/product-launch/",
+    "viewport": {
+      "contentWidth": 1433,
+      "height": 900,
+      "width": 1440
+    },
+    "menuEnabled": true,
+    "ready": true,
+    "title": "ПРЕЗЕНТАЦИЯ ПРОДУКТА"
+  },
+  {
+    "path": "/ru/projects/mr-group/",
+    "bodyFont": "Onest, Arial, sans-serif",
+    "clippedText": [],
+    "displayFont": "Oranienbaum, Georgia, serif",
+    "imageTitleCollisions": [],
+    "lang": "ru",
+    "overflow": 0,
+    "smallKeyTargets": [],
+    "textOutside": [],
+    "url": "/ru/projects/mr-group/",
+    "viewport": {
+      "contentWidth": 1433,
+      "height": 900,
+      "width": 1440
+    },
+    "menuEnabled": true,
+    "ready": true,
+    "title": "MR GROUP"
+  },
+  {
+    "path": "/ru/projects/symphony/",
+    "bodyFont": "Onest, Arial, sans-serif",
+    "clippedText": [],
+    "displayFont": "Oranienbaum, Georgia, serif",
+    "imageTitleCollisions": [],
+    "lang": "ru",
+    "overflow": 0,
+    "smallKeyTargets": [],
+    "textOutside": [],
+    "url": "/ru/projects/symphony/",
+    "viewport": {
+      "contentWidth": 1433,
+      "height": 900,
+      "width": 1440
+    },
+    "menuEnabled": true,
+    "ready": true,
+    "title": "SYMPHONY 34"
+  },
+  {
+    "path": "/ru/projects/estate/",
+    "bodyFont": "Onest, Arial, sans-serif",
+    "clippedText": [],
+    "displayFont": "Oranienbaum, Georgia, serif",
+    "imageTitleCollisions": [],
+    "lang": "ru",
+    "overflow": 0,
+    "smallKeyTargets": [],
+    "textOutside": [],
+    "url": "/ru/projects/estate/",
+    "viewport": {
+      "contentWidth": 1433,
+      "height": 900,
+      "width": 1440
+    },
+    "menuEnabled": true,
+    "ready": true,
+    "title": "ОРЛОВО-ДАВЫДОВСКОЕ"
+  },
+  {
+    "path": "/ru/projects/print/",
+    "bodyFont": "Onest, Arial, sans-serif",
+    "clippedText": [],
+    "displayFont": "Oranienbaum, Georgia, serif",
+    "imageTitleCollisions": [],
+    "lang": "ru",
+    "overflow": 0,
+    "smallKeyTargets": [],
+    "textOutside": [],
+    "url": "/ru/projects/print/",
+    "viewport": {
+      "contentWidth": 1433,
+      "height": 900,
+      "width": 1440
+    },
+    "menuEnabled": true,
+    "ready": true,
+    "title": "ЯКОВ И ПАРТНЁРЫ"
+  },
+  {
+    "path": "/ru/projects/graphic/",
+    "bodyFont": "Onest, Arial, sans-serif",
+    "clippedText": [],
+    "displayFont": "Oranienbaum, Georgia, serif",
+    "imageTitleCollisions": [],
+    "lang": "ru",
+    "overflow": 0,
+    "smallKeyTargets": [],
+    "textOutside": [],
+    "url": "/ru/projects/graphic/",
+    "viewport": {
+      "contentWidth": 1433,
+      "height": 900,
+      "width": 1440
+    },
+    "menuEnabled": true,
+    "ready": true,
+    "title": "ПОЛИГРАФИЯ"
+  },
+  {
+    "path": "/en/projects/pushkin-museum/",
+    "bodyFont": "Onest, Arial, sans-serif",
+    "clippedText": [],
+    "displayFont": "Oranienbaum, Georgia, serif",
+    "imageTitleCollisions": [],
+    "lang": "en",
+    "overflow": 0,
+    "smallKeyTargets": [],
+    "textOutside": [],
+    "url": "/en/projects/pushkin-museum/",
+    "viewport": {
+      "contentWidth": 1433,
+      "height": 900,
+      "width": 1440
+    },
+    "menuEnabled": true,
+    "ready": true,
+    "title": "PUSHKIN\nMUSEUM"
+  },
+  {
+    "path": "/en/projects/cathedral/",
+    "bodyFont": "Onest, Arial, sans-serif",
+    "clippedText": [],
+    "displayFont": "Oranienbaum, Georgia, serif",
+    "imageTitleCollisions": [],
+    "lang": "en",
+    "overflow": 0,
+    "smallKeyTargets": [],
+    "textOutside": [],
+    "url": "/en/projects/cathedral/",
+    "viewport": {
+      "contentWidth": 1433,
+      "height": 900,
+      "width": 1440
+    },
+    "menuEnabled": true,
+    "ready": true,
+    "title": "THE\nCATHEDRAL"
+  },
+  {
+    "path": "/en/projects/zarina-rogov/",
+    "bodyFont": "Onest, Arial, sans-serif",
+    "clippedText": [],
+    "displayFont": "Oranienbaum, Georgia, serif",
+    "imageTitleCollisions": [],
+    "lang": "en",
+    "overflow": 0,
+    "smallKeyTargets": [],
+    "textOutside": [],
+    "url": "/en/projects/zarina-rogov/",
+    "viewport": {
+      "contentWidth": 1433,
+      "height": 900,
+      "width": 1440
+    },
+    "menuEnabled": true,
+    "ready": true,
+    "title": "ZARINA\n× ROGOV"
+  },
+  {
+    "path": "/en/projects/hamlet/",
+    "bodyFont": "Onest, Arial, sans-serif",
+    "clippedText": [],
+    "displayFont": "Oranienbaum, Georgia, serif",
+    "imageTitleCollisions": [],
+    "lang": "en",
+    "overflow": 0,
+    "smallKeyTargets": [],
+    "textOutside": [],
+    "url": "/en/projects/hamlet/",
+    "viewport": {
+      "contentWidth": 1433,
+      "height": 900,
+      "width": 1440
+    },
+    "menuEnabled": true,
+    "ready": true,
+    "title": "HAMLET"
+  },
+  {
+    "path": "/en/projects/sminex/",
+    "bodyFont": "Onest, Arial, sans-serif",
+    "clippedText": [],
+    "displayFont": "Oranienbaum, Georgia, serif",
+    "imageTitleCollisions": [],
+    "lang": "en",
+    "overflow": 0,
+    "smallKeyTargets": [],
+    "textOutside": [],
+    "url": "/en/projects/sminex/",
+    "viewport": {
+      "contentWidth": 1433,
+      "height": 900,
+      "width": 1440
+    },
+    "menuEnabled": true,
+    "ready": true,
+    "title": "SMINEX"
+  },
+  {
+    "path": "/en/projects/art-auction/",
+    "bodyFont": "Onest, Arial, sans-serif",
+    "clippedText": [],
+    "displayFont": "Oranienbaum, Georgia, serif",
+    "imageTitleCollisions": [],
+    "lang": "en",
+    "overflow": 0,
+    "smallKeyTargets": [],
+    "textOutside": [],
+    "url": "/en/projects/art-auction/",
+    "viewport": {
+      "contentWidth": 1433,
+      "height": 900,
+      "width": 1440
+    },
+    "menuEnabled": true,
+    "ready": true,
+    "title": "ART\nAUCTION"
+  },
+  {
+    "path": "/en/projects/circus/",
+    "bodyFont": "Onest, Arial, sans-serif",
+    "clippedText": [],
+    "displayFont": "Oranienbaum, Georgia, serif",
+    "imageTitleCollisions": [],
+    "lang": "en",
+    "overflow": 0,
+    "smallKeyTargets": [],
+    "textOutside": [],
+    "url": "/en/projects/circus/",
+    "viewport": {
+      "contentWidth": 1433,
+      "height": 900,
+      "width": 1440
+    },
+    "menuEnabled": true,
+    "ready": true,
+    "title": "OLD CIRCUS"
+  },
+  {
+    "path": "/en/projects/blazar/",
+    "bodyFont": "Onest, Arial, sans-serif",
+    "clippedText": [],
+    "displayFont": "Oranienbaum, Georgia, serif",
+    "imageTitleCollisions": [],
+    "lang": "en",
+    "overflow": 0,
+    "smallKeyTargets": [],
+    "textOutside": [],
+    "url": "/en/projects/blazar/",
+    "viewport": {
+      "contentWidth": 1433,
+      "height": 900,
+      "width": 1440
+    },
+    "menuEnabled": true,
+    "ready": true,
+    "title": "BLAZAR"
+  },
+  {
+    "path": "/en/projects/winter-moscow/",
+    "bodyFont": "Onest, Arial, sans-serif",
+    "clippedText": [],
+    "displayFont": "Oranienbaum, Georgia, serif",
+    "imageTitleCollisions": [],
+    "lang": "en",
+    "overflow": 0,
+    "smallKeyTargets": [],
+    "textOutside": [],
+    "url": "/en/projects/winter-moscow/",
+    "viewport": {
+      "contentWidth": 1433,
+      "height": 900,
+      "width": 1440
+    },
+    "menuEnabled": true,
+    "ready": true,
+    "title": "WINTER IN MOSCOW"
+  },
+  {
+    "path": "/en/projects/alfa-bank/",
+    "bodyFont": "Onest, Arial, sans-serif",
+    "clippedText": [],
+    "displayFont": "Oranienbaum, Georgia, serif",
+    "imageTitleCollisions": [],
+    "lang": "en",
+    "overflow": 0,
+    "smallKeyTargets": [],
+    "textOutside": [],
+    "url": "/en/projects/alfa-bank/",
+    "viewport": {
+      "contentWidth": 1433,
+      "height": 900,
+      "width": 1440
+    },
+    "menuEnabled": true,
+    "ready": true,
+    "title": "ALFA-BANK"
+  },
+  {
+    "path": "/en/projects/product-launch/",
+    "bodyFont": "Onest, Arial, sans-serif",
+    "clippedText": [],
+    "displayFont": "Oranienbaum, Georgia, serif",
+    "imageTitleCollisions": [],
+    "lang": "en",
+    "overflow": 0,
+    "smallKeyTargets": [],
+    "textOutside": [],
+    "url": "/en/projects/product-launch/",
+    "viewport": {
+      "contentWidth": 1433,
+      "height": 900,
+      "width": 1440
+    },
+    "menuEnabled": true,
+    "ready": true,
+    "title": "PRODUCT LAUNCH"
+  },
+  {
+    "path": "/en/projects/mr-group/",
+    "bodyFont": "Onest, Arial, sans-serif",
+    "clippedText": [],
+    "displayFont": "Oranienbaum, Georgia, serif",
+    "imageTitleCollisions": [],
+    "lang": "en",
+    "overflow": 0,
+    "smallKeyTargets": [],
+    "textOutside": [],
+    "url": "/en/projects/mr-group/",
+    "viewport": {
+      "contentWidth": 1433,
+      "height": 900,
+      "width": 1440
+    },
+    "menuEnabled": true,
+    "ready": true,
+    "title": "MR GROUP"
+  },
+  {
+    "path": "/en/projects/symphony/",
+    "bodyFont": "Onest, Arial, sans-serif",
+    "clippedText": [],
+    "displayFont": "Oranienbaum, Georgia, serif",
+    "imageTitleCollisions": [],
+    "lang": "en",
+    "overflow": 0,
+    "smallKeyTargets": [],
+    "textOutside": [],
+    "url": "/en/projects/symphony/",
+    "viewport": {
+      "contentWidth": 1433,
+      "height": 900,
+      "width": 1440
+    },
+    "menuEnabled": true,
+    "ready": true,
+    "title": "SYMPHONY 34"
+  },
+  {
+    "path": "/en/projects/estate/",
+    "bodyFont": "Onest, Arial, sans-serif",
+    "clippedText": [],
+    "displayFont": "Oranienbaum, Georgia, serif",
+    "imageTitleCollisions": [],
+    "lang": "en",
+    "overflow": 0,
+    "smallKeyTargets": [],
+    "textOutside": [],
+    "url": "/en/projects/estate/",
+    "viewport": {
+      "contentWidth": 1433,
+      "height": 900,
+      "width": 1440
+    },
+    "menuEnabled": true,
+    "ready": true,
+    "title": "ORLOVO-DAVYDOVSKOE"
+  },
+  {
+    "path": "/en/projects/print/",
+    "bodyFont": "Onest, Arial, sans-serif",
+    "clippedText": [],
+    "displayFont": "Oranienbaum, Georgia, serif",
+    "imageTitleCollisions": [],
+    "lang": "en",
+    "overflow": 0,
+    "smallKeyTargets": [],
+    "textOutside": [],
+    "url": "/en/projects/print/",
+    "viewport": {
+      "contentWidth": 1433,
+      "height": 900,
+      "width": 1440
+    },
+    "menuEnabled": true,
+    "ready": true,
+    "title": "YAKOV & PARTNERS"
+  },
+  {
+    "path": "/en/projects/graphic/",
+    "bodyFont": "Onest, Arial, sans-serif",
+    "clippedText": [],
+    "displayFont": "Oranienbaum, Georgia, serif",
+    "imageTitleCollisions": [],
+    "lang": "en",
+    "overflow": 0,
+    "smallKeyTargets": [],
+    "textOutside": [],
+    "url": "/en/projects/graphic/",
+    "viewport": {
+      "contentWidth": 1433,
+      "height": 900,
+      "width": 1440
+    },
+    "menuEnabled": true,
+    "ready": true,
+    "title": "PRINT"
+  }
+]

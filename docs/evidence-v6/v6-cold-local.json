@@ -1,0 +1,84 @@
+{
+  "nav": [
+    {
+      "bytes": 172944,
+      "load": 1983.3000000002792,
+      "ttfb": 6.300000000279397
+    }
+  ],
+  "probe": {
+    "cls": 0.003846061044758113,
+    "lcp": 2024,
+    "long": [
+      76
+    ],
+    "shifts": [
+      {
+        "s": [
+          {
+            "from": {
+              "bottom": 55.1875,
+              "height": 38.390625,
+              "left": 252.625,
+              "right": 287.8125,
+              "top": 16.796875,
+              "width": 35.1875,
+              "x": 252.625,
+              "y": 16.796875
+            },
+            "tag": "header-actions",
+            "to": {
+              "bottom": 56,
+              "height": 40,
+              "left": 153,
+              "right": 287.8125,
+              "top": 16,
+              "width": 134.8125,
+              "x": 153,
+              "y": 16
+            }
+          }
+        ],
+        "v": 0.003846061044758113
+      }
+    ]
+  },
+  "resources": [
+    {
+      "bytes": 30376,
+      "ms": 735,
+      "name": "onest-normal-400.woff2"
+    },
+    {
+      "bytes": 40112,
+      "ms": 829,
+      "name": "oranienbaum-normal-400.woff2"
+    },
+    {
+      "bytes": 3780,
+      "ms": 181,
+      "name": "byro-mark.svg"
+    },
+    {
+      "bytes": 54496,
+      "ms": 496,
+      "name": "pushkin-01-640.webp"
+    },
+    {
+      "bytes": 3780,
+      "ms": 215,
+      "name": "byro-mark.svg"
+    },
+    {
+      "bytes": 706,
+      "ms": 184,
+      "name": "architectural-lines.svg"
+    },
+    {
+      "bytes": 3780,
+      "ms": 202,
+      "name": "byro-mark.svg"
+    }
+  ],
+  "y": 0
+}

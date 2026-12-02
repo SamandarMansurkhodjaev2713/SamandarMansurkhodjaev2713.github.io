@@ -1,0 +1,16 @@
+[
+  {
+    "language": "ru",
+    "payloadOccurrences": 1,
+    "byteIdentity": true,
+    "bytes": 243678,
+    "sha256": "221463cbfbbe2540183abd0aefb4b0d981d2c5226054a53d998924c95de8b7b8"
+  },
+  {
+    "language": "en",
+    "payloadOccurrences": 1,
+    "byteIdentity": true,
+    "bytes": 243678,
+    "sha256": "221463cbfbbe2540183abd0aefb4b0d981d2c5226054a53d998924c95de8b7b8"
+  }
+]

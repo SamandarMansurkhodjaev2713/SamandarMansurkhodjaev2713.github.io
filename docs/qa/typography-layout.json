@@ -1,0 +1,428 @@
+[
+  {
+    "requested": 360,
+    "bodyFont": "Onest, Arial, sans-serif",
+    "clippedText": [],
+    "displayFont": "Oranienbaum, Georgia, serif",
+    "imageTitleCollisions": [],
+    "lang": "ru",
+    "overflow": 0,
+    "smallKeyTargets": [],
+    "textOutside": [],
+    "url": "/ru/",
+    "viewport": {
+      "contentWidth": 343,
+      "height": 720,
+      "width": 360
+    }
+  },
+  {
+    "requested": 360,
+    "bodyFont": "Onest, Arial, sans-serif",
+    "clippedText": [],
+    "displayFont": "\"Bodoni Moda\", Didot, Georgia, serif",
+    "imageTitleCollisions": [],
+    "lang": "en",
+    "overflow": 0,
+    "smallKeyTargets": [],
+    "textOutside": [],
+    "url": "/en/",
+    "viewport": {
+      "contentWidth": 343,
+      "height": 720,
+      "width": 360
+    }
+  },
+  {
+    "requested": 360,
+    "bodyFont": "Onest, Arial, sans-serif",
+    "clippedText": [],
+    "displayFont": "Oranienbaum, Georgia, serif",
+    "imageTitleCollisions": [],
+    "lang": "ru",
+    "overflow": 0,
+    "smallKeyTargets": [],
+    "textOutside": [],
+    "url": "/ru/projects/",
+    "viewport": {
+      "contentWidth": 343,
+      "height": 720,
+      "width": 360
+    }
+  },
+  {
+    "requested": 360,
+    "bodyFont": "Onest, Arial, sans-serif",
+    "clippedText": [],
+    "displayFont": "\"Bodoni Moda\", Didot, Georgia, serif",
+    "imageTitleCollisions": [],
+    "lang": "en",
+    "overflow": 0,
+    "smallKeyTargets": [],
+    "textOutside": [
+      {
+        "cls": "",
+        "left": 20,
+        "right": 364.6528015136719,
+        "tag": "EM",
+        "text": "occasions.",
+        "width": 343
+      }
+    ],
+    "url": "/en/projects/",
+    "viewport": {
+      "contentWidth": 343,
+      "height": 720,
+      "width": 360
+    }
+  },
+  {
+    "requested": 360,
+    "bodyFont": "Onest, Arial, sans-serif",
+    "clippedText": [],
+    "displayFont": "Oranienbaum, Georgia, serif",
+    "imageTitleCollisions": [],
+    "lang": "ru",
+    "overflow": 0,
+    "smallKeyTargets": [],
+    "textOutside": [],
+    "url": "/ru/services/",
+    "viewport": {
+      "contentWidth": 343,
+      "height": 720,
+      "width": 360
+    }
+  },
+  {
+    "requested": 360,
+    "bodyFont": "Onest, Arial, sans-serif",
+    "clippedText": [],
+    "displayFont": "\"Bodoni Moda\", Didot, Georgia, serif",
+    "imageTitleCollisions": [],
+    "lang": "en",
+    "overflow": 0,
+    "smallKeyTargets": [],
+    "textOutside": [],
+    "url": "/en/services/",
+    "viewport": {
+      "contentWidth": 343,
+      "height": 720,
+      "width": 360
+    }
+  },
+  {
+    "requested": 360,
+    "bodyFont": "Onest, Arial, sans-serif",
+    "clippedText": [],
+    "displayFont": "Oranienbaum, Georgia, serif",
+    "imageTitleCollisions": [],
+    "lang": "ru",
+    "overflow": 0,
+    "smallKeyTargets": [],
+    "textOutside": [],
+    "url": "/ru/studio/",
+    "viewport": {
+      "contentWidth": 343,
+      "height": 720,
+      "width": 360
+    }
+  },
+  {
+    "requested": 360,
+    "bodyFont": "Onest, Arial, sans-serif",
+    "clippedText": [],
+    "displayFont": "\"Bodoni Moda\", Didot, Georgia, serif",
+    "imageTitleCollisions": [],
+    "lang": "en",
+    "overflow": 0,
+    "smallKeyTargets": [],
+    "textOutside": [],
+    "url": "/en/studio/",
+    "viewport": {
+      "contentWidth": 343,
+      "height": 720,
+      "width": 360
+    }
+  },
+  {
+    "requested": 360,
+    "bodyFont": "Onest, Arial, sans-serif",
+    "clippedText": [],
+    "displayFont": "Oranienbaum, Georgia, serif",
+    "imageTitleCollisions": [],
+    "lang": "ru",
+    "overflow": 0,
+    "smallKeyTargets": [],
+    "textOutside": [],
+    "url": "/ru/contact/",
+    "viewport": {
+      "contentWidth": 343,
+      "height": 720,
+      "width": 360
+    }
+  },
+  {
+    "requested": 360,
+    "bodyFont": "Onest, Arial, sans-serif",
+    "clippedText": [],
+    "displayFont": "\"Bodoni Moda\", Didot, Georgia, serif",
+    "imageTitleCollisions": [],
+    "lang": "en",
+    "overflow": 0,
+    "smallKeyTargets": [],
+    "textOutside": [],
+    "url": "/en/contact/",
+    "viewport": {
+      "contentWidth": 343,
+      "height": 720,
+      "width": 360
+    }
+  },
+  {
+    "requested": 360,
+    "bodyFont": "Onest, Arial, sans-serif",
+    "clippedText": [],
+    "displayFont": "Oranienbaum, Georgia, serif",
+    "imageTitleCollisions": [],
+    "lang": "ru",
+    "overflow": 0,
+    "smallKeyTargets": [],
+    "textOutside": [],
+    "url": "/ru/projects/cathedral/",
+    "viewport": {
+      "contentWidth": 343,
+      "height": 720,
+      "width": 360
+    }
+  },
+  {
+    "requested": 360,
+    "bodyFont": "Onest, Arial, sans-serif",
+    "clippedText": [],
+    "displayFont": "\"Bodoni Moda\", Didot, Georgia, serif",
+    "imageTitleCollisions": [],
+    "lang": "en",
+    "overflow": 0,
+    "smallKeyTargets": [],
+    "textOutside": [],
+    "url": "/en/projects/zarina-rogov/",
+    "viewport": {
+      "contentWidth": 343,
+      "height": 720,
+      "width": 360
+    }
+  },
+  {
+    "requested": 390,
+    "bodyFont": "Onest, Arial, sans-serif",
+    "clippedText": [],
+    "displayFont": "Oranienbaum, Georgia, serif",
+    "imageTitleCollisions": [],
+    "lang": "ru",
+    "overflow": 0,
+    "smallKeyTargets": [],
+    "textOutside": [],
+    "url": "/ru/",
+    "viewport": {
+      "contentWidth": 373,
+      "height": 720,
+      "width": 390
+    }
+  },
+  {
+    "requested": 390,
+    "bodyFont": "Onest, Arial, sans-serif",
+    "clippedText": [],
+    "displayFont": "\"Bodoni Moda\", Didot, Georgia, serif",
+    "imageTitleCollisions": [],
+    "lang": "en",
+    "overflow": 0,
+    "smallKeyTargets": [],
+    "textOutside": [],
+    "url": "/en/",
+    "viewport": {
+      "contentWidth": 373,
+      "height": 720,
+      "width": 390
+    }
+  },
+  {
+    "requested": 390,
+    "bodyFont": "Onest, Arial, sans-serif",
+    "clippedText": [],
+    "displayFont": "Oranienbaum, Georgia, serif",
+    "imageTitleCollisions": [],
+    "lang": "ru",
+    "overflow": 0,
+    "smallKeyTargets": [],
+    "textOutside": [],
+    "url": "/ru/projects/",
+    "viewport": {
+      "contentWidth": 373,
+      "height": 720,
+      "width": 390
+    }
+  },
+  {
+    "requested": 390,
+    "bodyFont": "Onest, Arial, sans-serif",
+    "clippedText": [],
+    "displayFont": "\"Bodoni Moda\", Didot, Georgia, serif",
+    "imageTitleCollisions": [],
+    "lang": "en",
+    "overflow": 0,
+    "smallKeyTargets": [],
+    "textOutside": [
+      {
+        "cls": "",
+        "left": 20,
+        "right": 393.3854370117187,
+        "tag": "EM",
+        "text": "occasions.",
+        "width": 373
+      }
+    ],
+    "url": "/en/projects/",
+    "viewport": {
+      "contentWidth": 373,
+      "height": 720,
+      "width": 390
+    }
+  },
+  {
+    "requested": 390,
+    "bodyFont": "Onest, Arial, sans-serif",
+    "clippedText": [],
+    "displayFont": "Oranienbaum, Georgia, serif",
+    "imageTitleCollisions": [],
+    "lang": "ru",
+    "overflow": 0,
+    "smallKeyTargets": [],
+    "textOutside": [],
+    "url": "/ru/services/",
+    "viewport": {
+      "contentWidth": 373,
+      "height": 720,
+      "width": 390
+    }
+  },
+  {
+    "requested": 390,
+    "bodyFont": "Onest, Arial, sans-serif",
+    "clippedText": [],
+    "displayFont": "\"Bodoni Moda\", Didot, Georgia, serif",
+    "imageTitleCollisions": [],
+    "lang": "en",
+    "overflow": 0,
+    "smallKeyTargets": [],
+    "textOutside": [],
+    "url": "/en/services/",
+    "viewport": {
+      "contentWidth": 373,
+      "height": 720,
+      "width": 390
+    }
+  },
+  {
+    "requested": 390,
+    "bodyFont": "Onest, Arial, sans-serif",
+    "clippedText": [],
+    "displayFont": "Oranienbaum, Georgia, serif",
+    "imageTitleCollisions": [],
+    "lang": "ru",
+    "overflow": 0,
+    "smallKeyTargets": [],
+    "textOutside": [],
+    "url": "/ru/studio/",
+    "viewport": {
+      "contentWidth": 373,
+      "height": 720,
+      "width": 390
+    }
+  },
+  {
+    "requested": 390,
+    "bodyFont": "Onest, Arial, sans-serif",
+    "clippedText": [],
+    "displayFont": "\"Bodoni Moda\", Didot, Georgia, serif",
+    "imageTitleCollisions": [],
+    "lang": "en",
+    "overflow": 0,
+    "smallKeyTargets": [],
+    "textOutside": [],
+    "url": "/en/studio/",
+    "viewport": {
+      "contentWidth": 373,
+      "height": 720,
+      "width": 390
+    }
+  },
+  {
+    "requested": 390,
+    "bodyFont": "Onest, Arial, sans-serif",
+    "clippedText": [],
+    "displayFont": "Oranienbaum, Georgia, serif",
+    "imageTitleCollisions": [],
+    "lang": "ru",
+    "overflow": 0,
+    "smallKeyTargets": [],
+    "textOutside": [],
+    "url": "/ru/contact/",
+    "viewport": {
+      "contentWidth": 373,
+      "height": 720,
+      "width": 390
+    }
+  },
+  {
+    "requested": 390,
+    "bodyFont": "Onest, Arial, sans-serif",
+    "clippedText": [],
+    "displayFont": "\"Bodoni Moda\", Didot, Georgia, serif",
+    "imageTitleCollisions": [],
+    "lang": "en",
+    "overflow": 0,
+    "smallKeyTargets": [],
+    "textOutside": [],
+    "url": "/en/contact/",
+    "viewport": {
+      "contentWidth": 373,
+      "height": 720,
+      "width": 390
+    }
+  },
+  {
+    "requested": 390,
+    "bodyFont": "Onest, Arial, sans-serif",
+    "clippedText": [],
+    "displayFont": "Oranienbaum, Georgia, serif",
+    "imageTitleCollisions": [],
+    "lang": "ru",
+    "overflow": 0,
+    "smallKeyTargets": [],
+    "textOutside": [],
+    "url": "/ru/projects/cathedral/",
+    "viewport": {
+      "contentWidth": 373,
+      "height": 720,
+      "width": 390
+    }
+  },
+  {
+    "requested": 390,
+    "bodyFont": "Onest, Arial, sans-serif",
+    "clippedText": [],
+    "displayFont": "\"Bodoni Moda\", Didot, Georgia, serif",
+    "imageTitleCollisions": [],
+    "lang": "en",
+    "overflow": 0,
+    "smallKeyTargets": [],
+    "textOutside": [],
+    "url": "/en/projects/zarina-rogov/",
+    "viewport": {
+      "contentWidth": 373,
+      "height": 720,
+      "width": 390
+    }
+  }
+]

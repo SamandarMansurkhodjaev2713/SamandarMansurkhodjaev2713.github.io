@@ -1,0 +1,33 @@
+{
+  "bodyFont": "Onest, Arial, sans-serif",
+  "clippedText": [
+    {
+      "ancestor": "scene-line",
+      "clipRect": {
+        "bottom": 1218.73046875,
+        "left": 33.75,
+        "right": 374.00390625,
+        "top": 1130.21484375
+      },
+      "text": "Пушкинский",
+      "textRect": {
+        "bottom": 1216.15234375,
+        "left": 33.75,
+        "right": 382.59765625,
+        "top": 1132.40234375
+      }
+    }
+  ],
+  "displayFont": "Oranienbaum, Georgia, serif",
+  "imageTitleCollisions": [],
+  "lang": "ru",
+  "overflow": 0,
+  "smallKeyTargets": [],
+  "textOutside": [],
+  "url": "/ru/",
+  "viewport": {
+    "contentWidth": 837,
+    "height": 390,
+    "width": 843
+  }
+}

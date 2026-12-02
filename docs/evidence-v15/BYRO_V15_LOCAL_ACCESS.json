@@ -1,0 +1,27 @@
+{
+  "video": {
+    "pressed": "false",
+    "mode": "play",
+    "world": "material",
+    "error": null
+  },
+  "reduced": {
+    "native": "auto",
+    "custom": false,
+    "notes": [
+      {
+        "opacity": "1",
+        "hidden": null
+      },
+      {
+        "opacity": "1",
+        "hidden": null
+      },
+      {
+        "opacity": "1",
+        "hidden": null
+      }
+    ],
+    "paused": true
+  }
+}

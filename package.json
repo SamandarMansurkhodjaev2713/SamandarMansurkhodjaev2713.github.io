@@ -1,0 +1,13 @@
+{
+  "name": "byro-cinematic-editorial",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "BYRO: cinematic, bilingual editorial event-production website",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node scripts/validate.mjs && node --test scripts/navigation.test.mjs",
+    "preview": "node scripts/preview.mjs"
+  },
+  "engines": { "node": ">=20" }
+}

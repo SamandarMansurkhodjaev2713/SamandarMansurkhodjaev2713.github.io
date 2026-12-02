@@ -1,0 +1,59 @@
+{
+  "kind": "Local HTTP response checks; not load performance",
+  "rows": [
+    {
+      "url": "/ru/",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 35245
+    },
+    {
+      "url": "/en/projects/?view=grid",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 24706
+    },
+    {
+      "url": "/director.js",
+      "status": 200,
+      "type": "text/javascript; charset=utf-8",
+      "bytes": 34087
+    },
+    {
+      "url": "/scene-navigation.mjs",
+      "status": 200,
+      "type": "text/javascript; charset=utf-8",
+      "bytes": 1817
+    },
+    {
+      "url": "/experience.css",
+      "status": 200,
+      "type": "text/css; charset=utf-8",
+      "bytes": 31539
+    },
+    {
+      "url": "/assets/architectural-lines.svg",
+      "status": 200,
+      "type": "image/svg+xml",
+      "bytes": 406
+    },
+    {
+      "url": "/assets/fonts/oranienbaum-normal-400.woff2",
+      "status": 200,
+      "type": "font/woff2",
+      "bytes": 39812
+    },
+    {
+      "url": "/assets/media/pushkin-01-1440.webp",
+      "status": 200,
+      "type": "image/webp",
+      "bytes": 192524
+    },
+    {
+      "url": "video range",
+      "status": 206,
+      "range": "bytes 0-1023/1945686",
+      "bytes": 1024
+    }
+  ]
+}

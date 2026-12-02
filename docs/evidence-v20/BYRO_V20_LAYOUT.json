@@ -1,0 +1,72 @@
+[
+  {
+    "label": "home-ru",
+    "size": [
+      360,
+      680
+    ],
+    "overflow": 0,
+    "overlaps": [],
+    "ready": true
+  },
+  {
+    "label": "home-ru",
+    "size": [
+      390,
+      843
+    ],
+    "overflow": 0,
+    "overlaps": [],
+    "ready": true
+  },
+  {
+    "label": "home-ru",
+    "size": [
+      767,
+      1025
+    ],
+    "overflow": 0,
+    "overlaps": [],
+    "ready": true
+  },
+  {
+    "label": "home-ru",
+    "size": [
+      1025,
+      767
+    ],
+    "overflow": 0,
+    "overlaps": [],
+    "ready": true
+  },
+  {
+    "label": "home-ru",
+    "size": [
+      1439,
+      900
+    ],
+    "overflow": 0,
+    "overlaps": [],
+    "ready": true
+  },
+  {
+    "label": "home-ru",
+    "size": [
+      1919,
+      1080
+    ],
+    "overflow": 0,
+    "overlaps": [],
+    "ready": true
+  },
+  {
+    "label": "home-ru",
+    "size": [
+      843,
+      390
+    ],
+    "overflow": 0,
+    "overlaps": [],
+    "ready": true
+  }
+]

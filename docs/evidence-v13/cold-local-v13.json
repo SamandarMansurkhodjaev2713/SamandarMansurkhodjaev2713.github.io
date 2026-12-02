@@ -1,0 +1,46 @@
+{
+  "logoRequests": 0,
+  "metrics": {
+    "cls": 0,
+    "lcp": 2876,
+    "longTasks": 0
+  },
+  "nav": [
+    {
+      "duration": 3113.5999999996275,
+      "ttfb": 14.599999999627473
+    }
+  ],
+  "resources": [
+    {
+      "bytes": 192524,
+      "duration": 2484,
+      "name": "pushkin-01-1440.webp",
+      "start": 218
+    },
+    {
+      "bytes": 30076,
+      "duration": 774,
+      "name": "onest-normal-400.woff2",
+      "start": 219
+    },
+    {
+      "bytes": 39812,
+      "duration": 920,
+      "name": "oranienbaum-normal-400.woff2",
+      "start": 219
+    },
+    {
+      "bytes": 406,
+      "duration": 169,
+      "name": "architectural-lines.svg",
+      "start": 2938
+    },
+    {
+      "bytes": 178016,
+      "duration": 1091,
+      "name": "pushkin-02-1440.webp",
+      "start": 3339
+    }
+  ]
+}

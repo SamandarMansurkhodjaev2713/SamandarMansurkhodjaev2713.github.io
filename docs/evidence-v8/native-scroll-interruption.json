@@ -1,0 +1,11 @@
+{
+  "reverse": {
+    "afterReverse": 1566.25,
+    "afterWait": 1566.25
+  },
+  "ordinary": {
+    "before": 9973.75,
+    "after": 10080,
+    "later": 10080
+  }
+}

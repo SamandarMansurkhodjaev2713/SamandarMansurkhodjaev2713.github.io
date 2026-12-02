@@ -1,0 +1,12 @@
+{
+  "resize": {
+    "coarse": true,
+    "h": 820,
+    "reveal": "1",
+    "y": 1112.5
+  },
+  "reverseStart": 1261.25,
+  "reverseEnd": 1261.25,
+  "pinchPrevented": false,
+  "horizontalPrevented": false
+}

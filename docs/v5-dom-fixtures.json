@@ -1,0 +1,189 @@
+{
+  "kind": "Non-rendering DOM integration fixtures; not browser QA",
+  "pages": 42,
+  "boot": [
+    {
+      "route": "/en/contact/",
+      "boot": "pass"
+    },
+    {
+      "route": "/en/",
+      "boot": "pass"
+    },
+    {
+      "route": "/en/projects/alfa-bank/",
+      "boot": "pass"
+    },
+    {
+      "route": "/en/projects/art-auction/",
+      "boot": "pass"
+    },
+    {
+      "route": "/en/projects/blazar/",
+      "boot": "pass"
+    },
+    {
+      "route": "/en/projects/cathedral/",
+      "boot": "pass"
+    },
+    {
+      "route": "/en/projects/circus/",
+      "boot": "pass"
+    },
+    {
+      "route": "/en/projects/estate/",
+      "boot": "pass"
+    },
+    {
+      "route": "/en/projects/graphic/",
+      "boot": "pass"
+    },
+    {
+      "route": "/en/projects/hamlet/",
+      "boot": "pass"
+    },
+    {
+      "route": "/en/projects/",
+      "boot": "pass"
+    },
+    {
+      "route": "/en/projects/mr-group/",
+      "boot": "pass"
+    },
+    {
+      "route": "/en/projects/print/",
+      "boot": "pass"
+    },
+    {
+      "route": "/en/projects/product-launch/",
+      "boot": "pass"
+    },
+    {
+      "route": "/en/projects/pushkin-museum/",
+      "boot": "pass"
+    },
+    {
+      "route": "/en/projects/sminex/",
+      "boot": "pass"
+    },
+    {
+      "route": "/en/projects/symphony/",
+      "boot": "pass"
+    },
+    {
+      "route": "/en/projects/winter-moscow/",
+      "boot": "pass"
+    },
+    {
+      "route": "/en/projects/zarina-rogov/",
+      "boot": "pass"
+    },
+    {
+      "route": "/en/services/",
+      "boot": "pass"
+    },
+    {
+      "route": "/en/studio/",
+      "boot": "pass"
+    },
+    {
+      "route": "/ru/contact/",
+      "boot": "pass"
+    },
+    {
+      "route": "/ru/",
+      "boot": "pass"
+    },
+    {
+      "route": "/ru/projects/alfa-bank/",
+      "boot": "pass"
+    },
+    {
+      "route": "/ru/projects/art-auction/",
+      "boot": "pass"
+    },
+    {
+      "route": "/ru/projects/blazar/",
+      "boot": "pass"
+    },
+    {
+      "route": "/ru/projects/cathedral/",
+      "boot": "pass"
+    },
+    {
+      "route": "/ru/projects/circus/",
+      "boot": "pass"
+    },
+    {
+      "route": "/ru/projects/estate/",
+      "boot": "pass"
+    },
+    {
+      "route": "/ru/projects/graphic/",
+      "boot": "pass"
+    },
+    {
+      "route": "/ru/projects/hamlet/",
+      "boot": "pass"
+    },
+    {
+      "route": "/ru/projects/",
+      "boot": "pass"
+    },
+    {
+      "route": "/ru/projects/mr-group/",
+      "boot": "pass"
+    },
+    {
+      "route": "/ru/projects/print/",
+      "boot": "pass"
+    },
+    {
+      "route": "/ru/projects/product-launch/",
+      "boot": "pass"
+    },
+    {
+      "route": "/ru/projects/pushkin-museum/",
+      "boot": "pass"
+    },
+    {
+      "route": "/ru/projects/sminex/",
+      "boot": "pass"
+    },
+    {
+      "route": "/ru/projects/symphony/",
+      "boot": "pass"
+    },
+    {
+      "route": "/ru/projects/winter-moscow/",
+      "boot": "pass"
+    },
+    {
+      "route": "/ru/projects/zarina-rogov/",
+      "boot": "pass"
+    },
+    {
+      "route": "/ru/services/",
+      "boot": "pass"
+    },
+    {
+      "route": "/ru/studio/",
+      "boot": "pass"
+    }
+  ],
+  "interactionChecks": [
+    "two complete forward stops",
+    "wheel reverse cancellation",
+    "same-gesture touch reverse cancellation",
+    "slow reverse packets accumulate",
+    "Shift+Space not intercepted",
+    "archive grid URL state",
+    "archive set filter two results",
+    "archive uses media lane fixture bounds",
+    "archive recomputes after resize",
+    "footer locale key",
+    "light-mode locale hash",
+    "footer restore",
+    "brief handler activation"
+  ]
+}

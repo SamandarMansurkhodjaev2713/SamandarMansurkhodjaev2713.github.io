@@ -1,0 +1,43 @@
+{
+  "burst": {
+    "progress": 0.3298611111111111,
+    "y": 1068.75
+  },
+  "reverseStart": 1125,
+  "reverseEnd": 1125,
+  "shiftSpace": 521.25,
+  "menuWrap": true,
+  "menuClose": {
+    "focus": true,
+    "open": false
+  },
+  "videoInitial": {
+    "paused": false,
+    "ready": 4,
+    "src": "http://localhost:4173/assets/media/zarina-motion.mp4",
+    "time": 4.5426
+  },
+  "videoPause": {
+    "paused": true,
+    "pressed": "false"
+  },
+  "videoReturn": true,
+  "videoResume": {
+    "paused": false,
+    "ready": 4
+  },
+  "footerLocale": {
+    "bottomGap": 0.5,
+    "url": "http://localhost:4173/en/#top"
+  },
+  "invalidBrief": {
+    "focused": "name",
+    "invalid": [
+      "name",
+      "email",
+      "project"
+    ],
+    "url": "http://localhost:4173/ru/contact/#brief",
+    "valid": false
+  }
+}

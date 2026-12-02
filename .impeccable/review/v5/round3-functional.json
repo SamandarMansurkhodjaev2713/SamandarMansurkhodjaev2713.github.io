@@ -1,0 +1,32 @@
+[
+  {
+    "test": "archive-filter-locale",
+    "url": "http://localhost:4173/ru/projects/?view=grid&filter=set",
+    "count": 2,
+    "grid": true
+  },
+  {
+    "test": "archive-history",
+    "url": "http://localhost:4173/en/projects/?view=grid&filter=set",
+    "count": 2
+  },
+  {
+    "test": "home-locale-episode",
+    "url": "http://localhost:4173/en/#top",
+    "progress": 0.7101599526066351,
+    "note": "Find the light.Museum restrictions shaped the lighting. Candles, velvet and the reception details set the atmosphere for the evening.Lighting and scenography"
+  },
+  {
+    "test": "footer-before-locale",
+    "y": 15453.75,
+    "top": 160.5078125,
+    "height": 843,
+    "bottomGap": 0.25
+  },
+  {
+    "test": "footer-after-locale",
+    "url": "http://localhost:4173/ru/#top",
+    "top": 171.9921875,
+    "bottomGap": 59.5
+  }
+]

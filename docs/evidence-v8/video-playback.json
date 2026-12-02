@@ -1,0 +1,9 @@
+{
+  "manualPause": {
+    "aria": "false",
+    "paused": true
+  },
+  "staysPaused": true,
+  "resumed": true,
+  "offscreenPaused": true
+}

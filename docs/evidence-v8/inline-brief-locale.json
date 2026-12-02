@@ -1,0 +1,12 @@
+{
+  "fields": {
+    "email": "test@example.invalid",
+    "name": "Проверка",
+    "project": "Тест локального брифа"
+  },
+  "label": "Close brief",
+  "lang": "en",
+  "open": true,
+  "savedCleared": true,
+  "valid": true
+}

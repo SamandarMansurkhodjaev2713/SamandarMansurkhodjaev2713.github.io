@@ -1,0 +1,473 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-04T07:02:01.728Z",
+  "title": "Design System: BYRO",
+  "extensions": {
+    "refinementV7": {
+      "recordedDate": "2026-11-04",
+      "styleOwner": "public/choreography.css",
+      "motionSpecification": "docs/motion-v7.md",
+      "qa": "docs/qa-v7.md",
+      "review": "docs/review-v7.md",
+      "fontAssets": "Oranienbaum/Onest unchanged",
+      "heroRestExposure": 0.14,
+      "thesis": "Aligned authentic room, directed light, semantic whole-line choreography and a single cancellable scroll owner"
+    },
+    "colorMeta": {
+      "paper": {
+        "role": "neutral",
+        "displayName": "Exhibition paper",
+        "canonical": "#f0ede4",
+        "tonalRamp": [
+          "oklch(15% 0.0124 91.52)",
+          "oklch(27% 0.0124 91.52)",
+          "oklch(38% 0.0124 91.52)",
+          "oklch(50% 0.0124 91.52)",
+          "oklch(61% 0.0124 91.52)",
+          "oklch(72% 0.0124 91.52)",
+          "oklch(84% 0.0124 91.52)",
+          "oklch(95% 0.0124 91.52)"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Printed ink",
+        "canonical": "#1c1b18",
+        "tonalRamp": [
+          "oklch(15% 0.0059 91.62)",
+          "oklch(27% 0.0059 91.62)",
+          "oklch(38% 0.0059 91.62)",
+          "oklch(50% 0.0059 91.62)",
+          "oklch(61% 0.0059 91.62)",
+          "oklch(72% 0.0059 91.62)",
+          "oklch(84% 0.0059 91.62)",
+          "oklch(95% 0.0059 91.62)"
+        ]
+      },
+      "night": {
+        "role": "neutral",
+        "displayName": "Architectural night",
+        "canonical": "#10110f",
+        "tonalRamp": [
+          "oklch(15% 0.0043 128.74)",
+          "oklch(27% 0.0043 128.74)",
+          "oklch(38% 0.0043 128.74)",
+          "oklch(50% 0.0043 128.74)",
+          "oklch(61% 0.0043 128.74)",
+          "oklch(72% 0.0043 128.74)",
+          "oklch(84% 0.0043 128.74)",
+          "oklch(95% 0.0043 128.74)"
+        ]
+      },
+      "charcoal": {
+        "role": "neutral",
+        "displayName": "Active charcoal",
+        "canonical": "#242420",
+        "tonalRamp": [
+          "oklch(15% 0.0073 106.90)",
+          "oklch(27% 0.0073 106.90)",
+          "oklch(38% 0.0073 106.90)",
+          "oklch(50% 0.0073 106.90)",
+          "oklch(61% 0.0073 106.90)",
+          "oklch(72% 0.0073 106.90)",
+          "oklch(84% 0.0073 106.90)",
+          "oklch(95% 0.0073 106.90)"
+        ]
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "Stone rule",
+        "canonical": "#b8b3a6",
+        "tonalRamp": [
+          "oklch(15% 0.0190 89.39)",
+          "oklch(27% 0.0190 89.39)",
+          "oklch(38% 0.0190 89.39)",
+          "oklch(50% 0.0190 89.39)",
+          "oklch(61% 0.0190 89.39)",
+          "oklch(72% 0.0190 89.39)",
+          "oklch(84% 0.0190 89.39)",
+          "oklch(95% 0.0190 89.39)"
+        ]
+      },
+      "light-line": {
+        "role": "neutral",
+        "displayName": "Translucent paper rule",
+        "canonical": "#f0ede43a",
+        "tonalRamp": [
+          "oklch(15% 0.0124 91.52 / 0.227)",
+          "oklch(27% 0.0124 91.52 / 0.227)",
+          "oklch(38% 0.0124 91.52 / 0.227)",
+          "oklch(50% 0.0124 91.52 / 0.227)",
+          "oklch(61% 0.0124 91.52 / 0.227)",
+          "oklch(72% 0.0124 91.52 / 0.227)",
+          "oklch(84% 0.0124 91.52 / 0.227)",
+          "oklch(95% 0.0124 91.52 / 0.227)"
+        ]
+      },
+      "paper-muted": {
+        "role": "neutral",
+        "displayName": "Muted paper",
+        "canonical": "#dedbd2",
+        "tonalRamp": [
+          "oklch(15% 0.0126 91.53)",
+          "oklch(27% 0.0126 91.53)",
+          "oklch(38% 0.0126 91.53)",
+          "oklch(50% 0.0126 91.53)",
+          "oklch(61% 0.0126 91.53)",
+          "oklch(72% 0.0126 91.53)",
+          "oklch(84% 0.0126 91.53)",
+          "oklch(95% 0.0126 91.53)"
+        ]
+      },
+      "interaction-wash": {
+        "role": "neutral",
+        "displayName": "Interaction wash",
+        "canonical": "#dedbd4",
+        "tonalRamp": [
+          "oklch(15% 0.0100 87.48)",
+          "oklch(27% 0.0100 87.48)",
+          "oklch(38% 0.0100 87.48)",
+          "oklch(50% 0.0100 87.48)",
+          "oklch(61% 0.0100 87.48)",
+          "oklch(72% 0.0100 87.48)",
+          "oklch(84% 0.0100 87.48)",
+          "oklch(95% 0.0100 87.48)"
+        ]
+      },
+      "media-charcoal": {
+        "role": "neutral",
+        "displayName": "Media charcoal",
+        "canonical": "#181916",
+        "tonalRamp": [
+          "oklch(15% 0.0060 121.95)",
+          "oklch(27% 0.0060 121.95)",
+          "oklch(38% 0.0060 121.95)",
+          "oklch(50% 0.0060 121.95)",
+          "oklch(61% 0.0060 121.95)",
+          "oklch(72% 0.0060 121.95)",
+          "oklch(84% 0.0060 121.95)",
+          "oklch(95% 0.0060 121.95)"
+        ]
+      },
+      "world-stage": {
+        "role": "secondary",
+        "displayName": "Stage warmth",
+        "canonical": "#42392e",
+        "tonalRamp": [
+          "oklch(15% 0.0223 72.57)",
+          "oklch(27% 0.0223 72.57)",
+          "oklch(38% 0.0223 72.57)",
+          "oklch(50% 0.0223 72.57)",
+          "oklch(61% 0.0223 72.57)",
+          "oklch(72% 0.0223 72.57)",
+          "oklch(84% 0.0223 72.57)",
+          "oklch(95% 0.0223 72.57)"
+        ]
+      },
+      "world-architecture": {
+        "role": "secondary",
+        "displayName": "Architectural blue",
+        "canonical": "#27363e",
+        "tonalRamp": [
+          "oklch(15% 0.0244 231.74)",
+          "oklch(27% 0.0244 231.74)",
+          "oklch(38% 0.0244 231.74)",
+          "oklch(50% 0.0244 231.74)",
+          "oklch(61% 0.0244 231.74)",
+          "oklch(72% 0.0244 231.74)",
+          "oklch(84% 0.0244 231.74)",
+          "oklch(95% 0.0244 231.74)"
+        ]
+      },
+      "world-memory": {
+        "role": "secondary",
+        "displayName": "Domestic olive",
+        "canonical": "#3c4030",
+        "tonalRamp": [
+          "oklch(15% 0.0270 119.16)",
+          "oklch(27% 0.0270 119.16)",
+          "oklch(38% 0.0270 119.16)",
+          "oklch(50% 0.0270 119.16)",
+          "oklch(61% 0.0270 119.16)",
+          "oklch(72% 0.0270 119.16)",
+          "oklch(84% 0.0270 119.16)",
+          "oklch(95% 0.0270 119.16)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Russian display",
+        "purpose": "Oranienbaum400; narrow monumental heading base with scene-specific sizes and leading."
+      },
+      "display-en": {
+        "displayName": "English display",
+        "purpose": "Same Oranienbaum400 face; English h1/h2/h3 tracking differs from the Russian base."
+      },
+      "body": {
+        "displayName": "Desktop support",
+        "purpose": "Onest400 reading base; individual scene support may be larger."
+      },
+      "body-mobile": {
+        "displayName": "Phone support",
+        "purpose": "Onest400 phone base; narrative/action roles keep independent metrics."
+      },
+      "action": {
+        "displayName": "Action label",
+        "purpose": "Readable sans label with a separate arrow lane."
+      },
+      "label": {
+        "displayName": "Evidence and factual support",
+        "purpose": "Onest400 evidence links and concise metadata; numeric indices use the same family."
+      }
+    },
+    "shadows": [],
+    "motion": [
+      {
+        "name": "ease",
+        "value": "cubic-bezier(.16,1,.3,1)",
+        "purpose": "Spatial photo/type reveals and controls."
+      },
+      {
+        "name": "cut",
+        "value": "cubic-bezier(.65,0,.2,1)",
+        "purpose": "Menu and page plane cuts."
+      },
+      {
+        "name": "scroll-owner-ease",
+        "value": "p<.5 ? 4*p*p*p : 1-(-2*p+2)^3/2",
+        "purpose": "Single cancellable cubic ease-in/out scroll owner; not a CSS easing token."
+      },
+      {
+        "name": "opening-first-episode",
+        "value": "1650ms",
+        "purpose": "First deliberate opening advance; direct owner-element transform/opacity, layer primed by .portal-ready; mark capped at7x and hidden after progress.28."
+      },
+      {
+        "name": "opening-later-episode",
+        "value": "1050ms",
+        "purpose": "Later opening stops .51/.71/.91 and bounded neighbouring chapter handoffs; event stop .33."
+      },
+      {
+        "name": "montage-step",
+        "value": "1150ms",
+        "purpose": "Full photographic shots: stops .39/.76 then next chapter."
+      },
+      {
+        "name": "menu-anchor-handoff",
+        "value": "950ms",
+        "purpose": "Shared scroll owner carries same-page selection to destination and focuses on arrival."
+      },
+      {
+        "name": "menu-plane-in",
+        "value": "850ms",
+        "purpose": "Dialog plane rises; nav stays inert until the separate 900ms ready gate."
+      },
+      {
+        "name": "menu-nav-ready",
+        "value": "900ms",
+        "purpose": "Static link hitboxes become available after opening settles."
+      },
+      {
+        "name": "menu-out",
+        "value": "700ms",
+        "purpose": "Close/selection upward exit; ordinary close restores opener."
+      },
+      {
+        "name": "mark-settle",
+        "value": "1300ms",
+        "purpose": "Inner mark translates 5% to zero, scale .97 to 1; outer portal owns camera transform."
+      },
+      {
+        "name": "selected-preview-rise",
+        "value": "950ms",
+        "purpose": "Decoded incoming image rises over retained outgoing image."
+      },
+      {
+        "name": "archive-preview-rise",
+        "value": "650ms",
+        "purpose": "Decoded image arrives in the reserved media track."
+      },
+      {
+        "name": "quiet-architecture",
+        "value": "16s ease-in-out infinite alternate",
+        "purpose": "Authored SVG contours drift only in observed visible sections; disabled in light/reduced mode."
+      },
+      {
+        "name": "contact-type-arrival",
+        "value": "1150ms; second line delay 120ms",
+        "purpose": "Padded line masks reveal type from115%Y and2deg rotation. Current settled RU desktop/RU+EN phone frames reviewed; stills do not certify temporal quality."
+      },
+      {
+        "name": "footer-room-arrival",
+        "value": "2000ms",
+        "purpose": "Authentic museum photograph enters under a near-black veil; no curtain or stripe layer."
+      },
+      {
+        "name": "intro-three-shot-hold",
+        "value": "1150ms / 1150ms / 1300ms; 700ms exit",
+        "purpose": "Decoded authentic photographs; 6.5s safety ceiling, Skip/Escape, complete portrait foreground."
+      },
+      {
+        "name": "menu-phone-depth",
+        "value": "1400ms",
+        "purpose": "Authentic menu photograph moves while phone type rises with an 85ms stagger."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "embedded-previews",
+        "value": "1100px"
+      },
+      {
+        "name": "desktop-archive-keyboard-track",
+        "value": "min-width:1101px"
+      },
+      {
+        "name": "phone-composition",
+        "value": "700px"
+      },
+      {
+        "name": "narrow-phone",
+        "value": "380px"
+      },
+      {
+        "name": "short-phone",
+        "value": "max-width:700px and max-height:740px"
+      },
+      {
+        "name": "landscape",
+        "value": "max-height:550px and orientation:landscape"
+      },
+      {
+        "name": "gesture-step-min-height",
+        "value": "480px viewport height; JS gate only, not a light-mode condition"
+      }
+    ],
+    "refinementV8": {
+      "recordedDate": "2026-11-05",
+      "styleOwner": "public/choreography.css",
+      "motionSpecification": "docs/motion-v8.md",
+      "qa": "docs/qa-v8.md",
+      "review": "docs/review-v8.md",
+      "fontAssets": "Oranienbaum/Onest unchanged",
+      "heroRestExposure": 0.14,
+      "thesis": "Native reading, bounded optical episodes, intention-led project exposures and authentic scene continuity"
+    }
+  },
+  "components": [
+    {
+      "name": "Primary typographic action",
+      "kind": "button",
+      "refersTo": "action",
+      "description": "Solid type-led action with a rising near-ground tint and retained contrasting type; the light assignment serves dark scenes.",
+      "html": "<button class=\"ds-action\"><span>Discuss a project</span></button><button class=\"ds-action ds-action-light\"><span>Explore the work</span></button>",
+      "css": ".ds-action{--ground:var(--ink,#1c1b18);--type:var(--paper,#f0ede4);position:relative;isolation:isolate;background:var(--ground);color:var(--type);border:0;border-radius:0;padding:21px 26px;min-height:76px;max-width:100%;font:400 20px/1.4 var(--sans,Onest,Arial,sans-serif);text-align:left;cursor:pointer}.ds-action-light{--ground:var(--paper,#f0ede4);--type:var(--ink,#1c1b18)}.ds-action:before{content:\"\";position:absolute;inset:0;z-index:-1;background:color-mix(in srgb,var(--ground) 92%,var(--type));transform:scaleY(0);transform-origin:bottom;transition:transform .65s cubic-bezier(.16,1,.3,1)}.ds-action:after{content:\"\";position:absolute;left:26px;bottom:15px;width:32px;height:1px;background:currentColor;transition:width .65s cubic-bezier(.16,1,.3,1)}.ds-action:hover,.ds-action:focus-visible{color:var(--type)}.ds-action:hover:before,.ds-action:focus-visible:before{transform:scaleY(1)}.ds-action:hover:after,.ds-action:focus-visible:after{width:calc(100% - 52px)}.ds-action:focus-visible{outline:2px solid currentColor;outline-offset:6px}@media(max-width:700px){.ds-action{padding:20px 22px;min-height:72px;font-size:18px}}@media(prefers-reduced-motion:reduce){.ds-action:before,.ds-action:after{transition:none}}"
+    },
+    {
+      "name": "Secondary underlined action",
+      "kind": "button",
+      "refersTo": "action-secondary",
+      "description": "A readable text link with an offset rule, used for sources, return links and direct contacts.",
+      "html": "<a href=\"#project\" class=\"ds-secondary\">The project story by BYRO</a>",
+      "css": ".ds-secondary{display:inline-flex;align-items:center;min-height:48px;color:var(--ink,#1c1b18);font:400 17px/1.55 var(--sans,Onest,Arial,sans-serif);text-decoration-line:underline;text-decoration-thickness:1px;text-underline-offset:8px;transition:text-underline-offset .45s}.ds-secondary:hover,.ds-secondary:focus-visible{text-underline-offset:12px}.ds-secondary:focus-visible{outline:2px solid currentColor;outline-offset:6px}@media(prefers-reduced-motion:reduce){.ds-secondary{transition:none}}"
+    },
+    {
+      "name": "Two-rail menu trigger",
+      "kind": "button",
+      "refersTo": "menu-toggle",
+      "description": "Distinct navigation utility with authored horizontal rails and a visible text label.",
+      "html": "<button class=\"ds-menu-toggle\"><span>Menu</span><i aria-hidden=\"true\"><b></b><b></b></i></button>",
+      "css": ".ds-menu-toggle{display:inline-flex;align-items:center;gap:24px;min-width:140px;min-height:54px;padding:0 20px;border:0;border-radius:0;background:var(--ink,#1c1b18);color:var(--paper,#f0ede4);font:400 17px/1.4 var(--sans,Onest,Arial,sans-serif);cursor:pointer}.ds-menu-toggle i{position:relative;width:24px;height:18px}.ds-menu-toggle b{position:absolute;left:0;top:4px;width:24px;height:1px;background:currentColor;transition:width .45s,transform .65s}.ds-menu-toggle b:last-child{top:12px;width:15px}.ds-menu-toggle:hover b:first-child{width:15px;transform:translateY(-2px)}.ds-menu-toggle:hover b:last-child{width:24px;transform:translateY(2px)}.ds-menu-toggle:focus-visible{outline:2px solid currentColor;outline-offset:6px}@media(max-width:700px){.ds-menu-toggle{min-width:112px;min-height:50px;padding:0 14px;gap:16px}}@media(prefers-reduced-motion:reduce){.ds-menu-toggle b{transition:none}}"
+    },
+    {
+      "name": "Monumental menu link",
+      "kind": "nav",
+      "description": "A serif navigation face with clear row spacing; the native dialog and authentic photo preview remain application-owned.",
+      "html": "<nav class=\"ds-menu-nav\"><a href=\"/en/projects/\"><span>Projects</span></a></nav>",
+      "css": ".ds-menu-nav{background:var(--night,#10110f);color:var(--paper,#f0ede4);padding:24px}.ds-menu-nav a{display:flex;align-items:center;min-height:72px;padding:3px 0;color:inherit;text-decoration:none}.ds-menu-nav span{font:400 clamp(3.6rem,min(8.6vw,13vh),10rem)/1.05 var(--display,Oranienbaum,Georgia,serif);letter-spacing:-.04em;text-transform:uppercase;padding-bottom:.09em;transition:transform .6s cubic-bezier(.16,1,.3,1)}.ds-menu-nav a:hover span{transform:translateX(16px)}.ds-menu-nav a:focus-visible{outline:2px solid currentColor;outline-offset:6px}@media(max-width:700px){.ds-menu-nav a{min-height:80px;padding-block:8px}.ds-menu-nav span{font-size:clamp(3.2rem,14vw,5rem);line-height:1.1;letter-spacing:-.035em}}@media(prefers-reduced-motion:reduce){.ds-menu-nav span{transition:none}}"
+    },
+    {
+      "name": "Video rail control",
+      "kind": "button",
+      "refersTo": "video-toggle",
+      "description": "Transparent Play/Pause control below the complete silent portrait frame; no audio switch.",
+      "html": "<div class=\"ds-video-rail\"><button class=\"ds-video-toggle\" type=\"button\" aria-pressed=\"false\">Play video</button></div>",
+      "css": ".ds-video-rail{display:flex;justify-content:end;padding:12px 20px;background:var(--night,#10110f);color:var(--paper,#f0ede4)}.ds-video-toggle{display:flex;gap:12px;align-items:center;min-height:48px;padding:8px 0 8px 20px;background:transparent;color:inherit;font:400 17px/1.6 var(--sans,'Onest',Arial,sans-serif);border:0;border-bottom:1px solid var(--light-line,#f0ede43a);cursor:pointer;transition:background .3s}.ds-video-toggle:before{content:'';display:block;width:10px;height:12px;border-inline:3px solid currentColor}.ds-video-toggle[aria-pressed=false]:before{width:0;height:0;border:6px solid transparent;border-right:0;border-left:10px solid currentColor}.ds-video-toggle:hover,.ds-video-toggle:focus-visible{border-color:currentColor}.ds-video-toggle:focus-visible{outline:2px solid currentColor;outline-offset:6px}.ds-video-toggle:disabled{cursor:default}@media(max-width:700px){.ds-video-toggle{font-size:16px;padding-left:10px}}@media(prefers-reduced-motion:reduce){.ds-video-toggle{transition:none}}"
+    },
+    {
+      "name": "Archive filter or view control",
+      "kind": "chip",
+      "refersTo": "archive-control",
+      "description": "One control primitive, used in separately labelled discipline and view groups with URL-backed selection.",
+      "html": "<div class=\"ds-archive-group\" role=\"group\" aria-label=\"Discipline\"><button class=\"ds-archive-control\" type=\"button\" aria-pressed=\"true\">All projects</button><button class=\"ds-archive-control\" type=\"button\" aria-pressed=\"false\">Scenography</button></div>",
+      "css": ".ds-archive-group{display:flex;flex-wrap:wrap;gap:8px;color:var(--ink,#1c1b18)}.ds-archive-control{position:relative;isolation:isolate;min-height:52px;padding:10px 16px;border:0;border-bottom:1px solid transparent;background:none;color:inherit;font:400 18px/1.6 var(--sans,'Onest',Arial,sans-serif);cursor:pointer}.ds-archive-control:before{content:'';position:absolute;inset:0;z-index:-1;background:var(--ink,#1c1b18);transform:scaleY(0);transform-origin:bottom;transition:transform .4s cubic-bezier(.65,0,.2,1)}.ds-archive-control[aria-pressed=true]{color:var(--paper,#f0ede4)}.ds-archive-control[aria-pressed=true]:before{transform:scaleY(1)}.ds-archive-control:hover,.ds-archive-control:focus-visible{border-color:currentColor}.ds-archive-control:focus-visible{outline:2px solid currentColor;outline-offset:6px}@media(max-width:700px){.ds-archive-group{gap:5px}.ds-archive-control{font-size:16px;min-height:48px;padding:8px 11px}}@media(prefers-reduced-motion:reduce){.ds-archive-control:before{transition:none}}"
+    },
+    {
+      "name": "Brief field",
+      "kind": "input",
+      "refersTo": "brief-field",
+      "description": "Transparent square native email field in the email-draft disclosure; not a backend submission.",
+      "html": "<label class=\"ds-field\">Email<input type=\"email\" required autocomplete=\"email\"></label>",
+      "css": ".ds-field{display:flex;flex-direction:column;gap:12px;color:var(--ink,#1c1b18);font:400 1rem/1.6 var(--sans,'Onest',Arial,sans-serif)}.ds-field input{width:100%;background:transparent;color:inherit;border:0;border-bottom:1px solid var(--ink,#1c1b18);border-radius:0;padding:12px 0;font:400 1.125rem/1.6 var(--sans,'Onest',Arial,sans-serif);caret-color:var(--ink,#1c1b18)}.ds-field input:focus-visible{outline:2px solid currentColor;outline-offset:6px}@media(max-width:700px){.ds-field,.ds-field input{font-size:20px}}"
+    },
+    {
+      "name": "Expertise disclosure",
+      "kind": "custom",
+      "description": "Readable native expertise disclosure with hover/focus feedback, without a decorative action pictogram.",
+      "html": "<details class=\"ds-expertise\"><summary>Expertise</summary><p>Founder experience and published biography.</p></details>",
+      "css": ".ds-expertise{border-top:1px solid var(--line,#b8b3a6);color:var(--ink,#1c1b18);font:400 22px/1.6 var(--sans,'Onest',Arial,sans-serif)}.ds-expertise summary{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:76px;padding:15px 14px;font-size:20px;cursor:pointer;transition:background .4s}.ds-expertise summary:hover,.ds-expertise summary:focus-visible{background:#dedbd4}.ds-expertise summary:focus-visible{outline:2px solid currentColor;outline-offset:6px}.ds-expertise p{padding-top:25px;margin:0;font-size:22px;line-height:1.75;max-width:43ch}@media(max-width:700px){.ds-expertise summary{font-size:18px;min-height:72px}.ds-expertise p{font-size:20px}}@media(prefers-reduced-motion:reduce){.ds-expertise summary{transition:none}}"
+    },
+    {
+      "name": "Text-only archive identity cover",
+      "kind": "card",
+      "description": "A labelled project-archive text cover when authentic photography is unpublished; never an event image.",
+      "html": "<div class=\"ds-type-cover\" aria-label=\"Project archive: photographs not published\"><span>BYRO</span><strong>Project archive</strong><small>Project archive</small></div>",
+      "css": ".ds-type-cover{background:#dedbd4;color:var(--ink,#1c1b18);min-height:240px;padding:25px;display:flex;flex-direction:column;justify-content:space-between;gap:15px;position:relative;isolation:isolate}.ds-type-cover>span{font:400 17px/1.3 var(--sans,'Onest',Arial,sans-serif);letter-spacing:.1em}.ds-type-cover>strong{font:400 clamp(2rem,3.3vw,4.5rem)/1.05 var(--serif,'Oranienbaum',Georgia,serif);text-transform:uppercase;overflow-wrap:anywhere}.ds-type-cover>small{font:400 14px/1.4 var(--sans,'Onest',Arial,sans-serif)}@media(max-width:700px){.ds-type-cover{padding:22px}.ds-type-cover>strong{font-size:clamp(2.3rem,10vw,4rem)}}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The event behind the mark",
+    "overview": "The built world opens an authentic BYRO room through the exact brand silhouette, a bounded light window and a short letter passage. Tall, narrow, high-contrast serif lettering gives the work monumental scale. Larger sans-serif support explains direction, scenography and production. The ending is a left-aligned typographic invitation followed by a veiled museum photograph in the footer.\n\nThis v6 source record preserves the approved Oranienbaum/Onest pairing, authentic SVG mark and resting exposure. General surfaces stay ink and ivory; restrained project-specific colour belongs to selected-work and service interaction planes. Two typographic action families replace the rejected door-shaped icon system. The first-visit introduction returns to three authentic photographic shots with a longer rhythm and a separate portrait composition.\n\nThe generator combines fonts.css, pages.css, world.css and experience.css in that order, with the latter's matching declaration governing. CSS and the small module runtime are included in each HTML document to remove additional startup round trips; versioned standalone copies are also emitted. Runtime and pure navigation decisions remain separate source files. Product facts live in PRODUCT.md and the latest user choices in AGENTS.md. Review findings belong to [review-v6.md](docs/review-v6.md); publication is established by deployment receipts, not by this design record. Earlier v5 measurements remain historical.\n\nA narrow public-media Service Worker supplements hosts that ignore the requested static cache headers. It is registered after page load; its cache namespace is derived from the actual asset bytes. Only same-origin GET images, SVG marks and WOFF2 files under /assets/ are cache-first. HTML, navigation, MP4 and range requests keep their normal network path. It warms at most 12 already used image/font URLs with the browser cache, does not pre-cache the library, removes only older BYRO media namespaces and falls back to network when cache access or quota fails. This improves repeat media access after activation; it does not remove first-document latency or establish physical-device performance.",
+    "keyCharacteristics": [
+      "The authentic mark stays dominant and geometrically unchanged.",
+      "One serif display voice spans Russian and English; supporting copy and UI remain sans.",
+      "Real photographic planes, complete episodes and reserved text/media lanes make the practice intelligible.",
+      "A solid typographic action and an underlined secondary link provide a consistent action vocabulary.",
+      "Deep project-responsive washes remain local to work/services; menu, contact and general reading stay restrained."
+    ],
+    "rules": [
+      {
+        "name": "The Neutral Ground Rule",
+        "body": "General UI colour comes from ink, ivory and neutral charcoal. Deep project-responsive washes are confined to work/service interaction planes; do not spread them into contact, navigation or reading grounds, and do not restore stripes or literal stage props.",
+        "section": "colors"
+      },
+      {
+        "name": "The Frozen Exposure Rule",
+        "body": "Resting HERO exposure is approved at **0.14**, implemented by a black veil at **0.86**. Passage opens the veil through opacity; bright local detail remains available. Do not adjust resting darkness during unrelated work.",
+        "section": "colors"
+      },
+      {
+        "name": "The Lettering Rule",
+        "body": "Preserve the narrow serif character, locale-specific spacing and bottom/diacritic clearance. Do not condense text with transforms, synthesize italics, or hide readable overflow to make a title fit.",
+        "section": "typography"
+      }
+    ],
+    "dos": [
+      "Do preserve the exact mark, authentic project mapping and frozen resting exposure 0.14.",
+      "Do use Oranienbaum 400 for RU/EN display and Onest 400 for readable support, with actual locale and scene tuning.",
+      "Do reserve readable text/media lanes, preserve complete portrait/theatre framing and enter photographs from below.",
+      "Do keep one cancellable scroll owner, native navigation, visible focus, complete fallback content and bounded visible-scene work.",
+      "Do keep general grounds/actions neutral, project-responsive washes confined to work/services, contact left-aligned and archive index/grid independently laid out.",
+      "Do distinguish the current verified originals and measured lab conditions from historical evidence, and keep acceptance scoped to what was inspected."
+    ],
+    "donts": [
+      "Don't restore the rejected grotesk-led v3 world, slogan/side-image HERO, newspaper composition, widespread coloured UI grounds, stripes or literal stage props.",
+      "Don't replace the real mark with type, present the authored arch vector as event evidence, or invent a bespoke-font claim.",
+      "Don't overlap readable notes, cover title/year lanes with previews, force gallery ratios or hide text overflow to conceal a defect.",
+      "Don't invent clients, outcomes, video, audio, biography, awards or image resolution.",
+      "Don't describe source inventory as page payload, non-rendering fixtures as browser QA, or historical metrics as current performance.",
+      "Don't claim five separate rendered rounds per section, physical FPS, field INP, a clean detector pass or publication from this local evidence."
+    ]
+  }
+}

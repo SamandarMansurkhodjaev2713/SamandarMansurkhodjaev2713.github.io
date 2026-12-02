@@ -1,0 +1,110 @@
+[
+  {
+    "width": 360,
+    "l": "ru",
+    "bodyFont": "Onest, Arial, sans-serif",
+    "clippedText": [],
+    "displayFont": "Oranienbaum, Georgia, serif",
+    "imageTitleCollisions": [],
+    "lang": "ru",
+    "overflow": 0,
+    "smallKeyTargets": [],
+    "textOutside": [],
+    "url": "/ru/",
+    "viewport": {
+      "contentWidth": 343,
+      "height": 720,
+      "width": 360
+    }
+  },
+  {
+    "width": 360,
+    "l": "en",
+    "bodyFont": "Onest, Arial, sans-serif",
+    "clippedText": [],
+    "displayFont": "\"Bodoni Moda\", Didot, Georgia, serif",
+    "imageTitleCollisions": [],
+    "lang": "en",
+    "overflow": 0,
+    "smallKeyTargets": [],
+    "textOutside": [],
+    "url": "/en/",
+    "viewport": {
+      "contentWidth": 343,
+      "height": 720,
+      "width": 360
+    }
+  },
+  {
+    "width": 390,
+    "l": "ru",
+    "bodyFont": "Onest, Arial, sans-serif",
+    "clippedText": [],
+    "displayFont": "Oranienbaum, Georgia, serif",
+    "imageTitleCollisions": [],
+    "lang": "ru",
+    "overflow": 0,
+    "smallKeyTargets": [],
+    "textOutside": [],
+    "url": "/ru/",
+    "viewport": {
+      "contentWidth": 373,
+      "height": 720,
+      "width": 390
+    }
+  },
+  {
+    "width": 390,
+    "l": "en",
+    "bodyFont": "Onest, Arial, sans-serif",
+    "clippedText": [],
+    "displayFont": "\"Bodoni Moda\", Didot, Georgia, serif",
+    "imageTitleCollisions": [],
+    "lang": "en",
+    "overflow": 0,
+    "smallKeyTargets": [],
+    "textOutside": [],
+    "url": "/en/",
+    "viewport": {
+      "contentWidth": 373,
+      "height": 720,
+      "width": 390
+    }
+  },
+  {
+    "width": 1280,
+    "l": "ru",
+    "bodyFont": "Onest, Arial, sans-serif",
+    "clippedText": [],
+    "displayFont": "Oranienbaum, Georgia, serif",
+    "imageTitleCollisions": [],
+    "lang": "ru",
+    "overflow": 0,
+    "smallKeyTargets": [],
+    "textOutside": [],
+    "url": "/ru/",
+    "viewport": {
+      "contentWidth": 1263,
+      "height": 720,
+      "width": 1280
+    }
+  },
+  {
+    "width": 1280,
+    "l": "en",
+    "bodyFont": "Onest, Arial, sans-serif",
+    "clippedText": [],
+    "displayFont": "\"Bodoni Moda\", Didot, Georgia, serif",
+    "imageTitleCollisions": [],
+    "lang": "en",
+    "overflow": 0,
+    "smallKeyTargets": [],
+    "textOutside": [],
+    "url": "/en/",
+    "viewport": {
+      "contentWidth": 1263,
+      "height": 720,
+      "width": 1280
+    }
+  }
+]

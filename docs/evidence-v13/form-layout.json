@@ -1,0 +1,522 @@
+[
+  {
+    "lang": "ru",
+    "route": "",
+    "width": 360,
+    "overflow": 0,
+    "clips": [
+      {
+        "ancestor": "contact-line",
+        "clipRect": {
+          "bottom": -315.76171875,
+          "left": 20,
+          "right": 333.75,
+          "top": -374.31640625
+        },
+        "text": "Обсудим",
+        "textRect": {
+          "bottom": -311.3489074707031,
+          "left": 19.994604110717773,
+          "right": 197.11115074157715,
+          "top": -367.0671997070313
+        }
+      },
+      {
+        "ancestor": "contact-line",
+        "clipRect": {
+          "bottom": -257.20703125,
+          "left": 20,
+          "right": 333.75,
+          "top": -315.76171875
+        },
+        "text": "ваш проект.",
+        "textRect": {
+          "bottom": -244.2828369140625,
+          "left": 19.988773345947266,
+          "right": 258.29675674438477,
+          "top": -301.2913513183594
+        }
+      }
+    ],
+    "out": []
+  },
+  {
+    "lang": "ru",
+    "route": "",
+    "width": 390,
+    "overflow": 0,
+    "clips": [
+      {
+        "ancestor": "contact-line",
+        "clipRect": {
+          "bottom": -255.21484375,
+          "left": 23.984375,
+          "right": 359.765625,
+          "top": -316.11328125
+        },
+        "text": "ваш проект.",
+        "textRect": {
+          "bottom": -249.10638427734375,
+          "left": 23.976154327392575,
+          "right": 271.5553321838379,
+          "top": -307.713134765625
+        }
+      }
+    ],
+    "out": []
+  },
+  {
+    "lang": "ru",
+    "route": "",
+    "width": 767,
+    "overflow": 0,
+    "clips": [
+      {
+        "ancestor": "contact-line",
+        "clipRect": {
+          "bottom": -308.0078125,
+          "left": 30.68359375,
+          "right": 730.56640625,
+          "top": -417.5390625
+        },
+        "text": "Обсудим",
+        "textRect": {
+          "bottom": -305.2889709472656,
+          "left": 30.675357818603516,
+          "right": 375.81589126586914,
+          "top": -413.1778564453125
+        }
+      },
+      {
+        "ancestor": "contact-line",
+        "clipRect": {
+          "bottom": -198.4765625,
+          "left": 30.68359375,
+          "right": 730.56640625,
+          "top": -308.0078125
+        },
+        "text": "ваш проект.",
+        "textRect": {
+          "bottom": -190.9474945068359,
+          "left": 30.665647506713867,
+          "right": 494.85412406921387,
+          "top": -299.5869140625
+        }
+      }
+    ],
+    "out": []
+  },
+  {
+    "lang": "ru",
+    "route": "",
+    "width": 1440,
+    "overflow": 0,
+    "clips": [
+      {
+        "ancestor": "contact-line",
+        "clipRect": {
+          "bottom": -301.85546875,
+          "left": 57.59765625,
+          "right": 1376.15234375,
+          "top": -507.3828125
+        },
+        "text": "Обсудим",
+        "textRect": {
+          "bottom": -299.7723388671875,
+          "left": 57.59054183959961,
+          "right": 705.0515403747559,
+          "top": -503.8328857421875
+        }
+      },
+      {
+        "ancestor": "contact-line",
+        "clipRect": {
+          "bottom": -96.328125,
+          "left": 57.59765625,
+          "right": 1376.15234375,
+          "top": -301.85546875
+        },
+        "text": "ваш проект.",
+        "textRect": {
+          "bottom": -89.75604248046875,
+          "left": 57.58070373535156,
+          "right": 928.2819366455078,
+          "top": -294.5014343261719
+        }
+      }
+    ],
+    "out": []
+  },
+  {
+    "lang": "ru",
+    "route": "contact/",
+    "width": 360,
+    "overflow": 0,
+    "clips": [],
+    "out": []
+  },
+  {
+    "lang": "ru",
+    "route": "contact/",
+    "width": 390,
+    "overflow": 0,
+    "clips": [],
+    "out": []
+  },
+  {
+    "lang": "ru",
+    "route": "contact/",
+    "width": 767,
+    "overflow": 0,
+    "clips": [],
+    "out": []
+  },
+  {
+    "lang": "ru",
+    "route": "contact/",
+    "width": 1440,
+    "overflow": 0,
+    "clips": [],
+    "out": []
+  },
+  {
+    "lang": "en",
+    "route": "",
+    "width": 360,
+    "overflow": 0,
+    "clips": [
+      {
+        "ancestor": "scene-line",
+        "clipRect": {
+          "bottom": -1303.125,
+          "left": 20,
+          "right": 333.75,
+          "top": -1425.9765625
+        },
+        "text": "Theatre is where",
+        "textRect": {
+          "bottom": -1285.3282470703125,
+          "left": 20,
+          "right": 167.96875,
+          "top": -1345.3282470703125
+        }
+      },
+      {
+        "ancestor": "scene-line",
+        "clipRect": {
+          "bottom": -1303.125,
+          "left": 20,
+          "right": 333.75,
+          "top": -1425.9765625
+        },
+        "text": "Theatre is where",
+        "textRect": {
+          "bottom": -1229.0196533203125,
+          "left": 20,
+          "right": 178.73046875,
+          "top": -1289.0196533203125
+        }
+      },
+      {
+        "ancestor": "scene-line",
+        "clipRect": {
+          "bottom": -1238.359375,
+          "left": 20,
+          "right": 333.75,
+          "top": -1304.90234375
+        },
+        "text": "we begin.",
+        "textRect": {
+          "bottom": -1200.0537109375,
+          "left": 20,
+          "right": 199.47265625,
+          "top": -1260.0537109375
+        }
+      },
+      {
+        "ancestor": "contact-line",
+        "clipRect": {
+          "bottom": -350.0390625,
+          "left": 20,
+          "right": 333.75,
+          "top": -408.59375
+        },
+        "text": "Let’s discuss",
+        "textRect": {
+          "bottom": -345.3196716308594,
+          "left": 19.994613647460938,
+          "right": 275.58673095703125,
+          "top": -401.3551330566406
+        }
+      },
+      {
+        "ancestor": "contact-line",
+        "clipRect": {
+          "bottom": -291.484375,
+          "left": 20,
+          "right": 333.75,
+          "top": -350.0390625
+        },
+        "text": "your project.",
+        "textRect": {
+          "bottom": -278.2595520019531,
+          "left": 19.988792419433594,
+          "right": 296.92745208740234,
+          "top": -335.5908508300781
+        }
+      }
+    ],
+    "out": []
+  },
+  {
+    "lang": "en",
+    "route": "",
+    "width": 390,
+    "overflow": 0,
+    "clips": [
+      {
+        "ancestor": "scene-line",
+        "clipRect": {
+          "bottom": -1324.6484375,
+          "left": 23.984375,
+          "right": 345.80078125,
+          "top": -1392.05078125
+        },
+        "text": "Theatre is where",
+        "textRect": {
+          "bottom": -1303.656982421875,
+          "left": 23.984375,
+          "right": 345.80078125,
+          "top": -1363.656982421875
+        }
+      },
+      {
+        "ancestor": "scene-line",
+        "clipRect": {
+          "bottom": -1259.04296875,
+          "left": 23.984375,
+          "right": 345.80078125,
+          "top": -1326.4453125
+        },
+        "text": "we begin.",
+        "textRect": {
+          "bottom": -1220.9814453125,
+          "left": 23.984375,
+          "right": 205.76171875,
+          "top": -1280.9814453125
+        }
+      },
+      {
+        "ancestor": "contact-line",
+        "clipRect": {
+          "bottom": -349.86328125,
+          "left": 23.984375,
+          "right": 359.765625,
+          "top": -410.76171875
+        },
+        "text": "Let’s discuss",
+        "textRect": {
+          "bottom": -347.2961120605469,
+          "left": 23.979520797729492,
+          "right": 289.67748832702637,
+          "top": -405.4978942871094
+        }
+      },
+      {
+        "ancestor": "contact-line",
+        "clipRect": {
+          "bottom": -288.96484375,
+          "left": 23.984375,
+          "right": 359.765625,
+          "top": -349.86328125
+        },
+        "text": "your project.",
+        "textRect": {
+          "bottom": -280.5944519042969,
+          "left": 23.9742431640625,
+          "right": 311.7872314453125,
+          "top": -339.680419921875
+        }
+      }
+    ],
+    "out": []
+  },
+  {
+    "lang": "en",
+    "route": "",
+    "width": 767,
+    "overflow": 0,
+    "clips": [
+      {
+        "ancestor": "scene-line",
+        "clipRect": {
+          "bottom": -1247.421875,
+          "left": 30.68359375,
+          "right": 386.07421875,
+          "top": -1392.03125
+        },
+        "text": "Theatre is where",
+        "textRect": {
+          "bottom": -1213.0625,
+          "left": 30.68359375,
+          "right": 229.1015625,
+          "top": -1286.8125
+        }
+      },
+      {
+        "ancestor": "scene-line",
+        "clipRect": {
+          "bottom": -1170.95703125,
+          "left": 30.68359375,
+          "right": 386.07421875,
+          "top": -1249.6484375
+        },
+        "text": "we begin.",
+        "textRect": {
+          "bottom": -1138.413818359375,
+          "left": 30.68359375,
+          "right": 255.01953125,
+          "top": -1212.163818359375
+        }
+      },
+      {
+        "ancestor": "contact-line",
+        "clipRect": {
+          "bottom": -308.0078125,
+          "left": 30.68359375,
+          "right": 730.56640625,
+          "top": -417.5390625
+        },
+        "text": "Let’s discuss",
+        "textRect": {
+          "bottom": -303.06781005859375,
+          "left": 30.671146392822266,
+          "right": 528.9395790100098,
+          "top": -411.41650390625
+        }
+      },
+      {
+        "ancestor": "contact-line",
+        "clipRect": {
+          "bottom": -198.4765625,
+          "left": 30.68359375,
+          "right": 730.56640625,
+          "top": -308.0078125
+        },
+        "text": "your project.",
+        "textRect": {
+          "bottom": -186.59857177734375,
+          "left": 30.65718460083008,
+          "right": 570.3197212219238,
+          "top": -296.04766845703125
+        }
+      }
+    ],
+    "out": []
+  },
+  {
+    "lang": "en",
+    "route": "",
+    "width": 1440,
+    "overflow": 0,
+    "clips": [
+      {
+        "ancestor": "scene-line",
+        "clipRect": {
+          "bottom": -1725.9765625,
+          "left": 57.59765625,
+          "right": 818.69140625,
+          "top": -1862.32421875
+        },
+        "text": "Theatre is where",
+        "textRect": {
+          "bottom": -1712.080810546875,
+          "left": 57.59765625,
+          "right": 745.5859375,
+          "top": -1839.580810546875
+        }
+      },
+      {
+        "ancestor": "scene-line",
+        "clipRect": {
+          "bottom": -1593.49609375,
+          "left": 57.59765625,
+          "right": 818.69140625,
+          "top": -1729.84375
+        },
+        "text": "we begin.",
+        "textRect": {
+          "bottom": -1562.181884765625,
+          "left": 57.59765625,
+          "right": 446.23046875,
+          "top": -1689.681884765625
+        }
+      },
+      {
+        "ancestor": "contact-line",
+        "clipRect": {
+          "bottom": -301.85546875,
+          "left": 57.59765625,
+          "right": 1376.15234375,
+          "top": -507.3828125
+        },
+        "text": "Let’s discuss",
+        "textRect": {
+          "bottom": -296.3238830566406,
+          "left": 57.58317947387695,
+          "right": 992.371509552002,
+          "top": -500.9864501953125
+        }
+      },
+      {
+        "ancestor": "contact-line",
+        "clipRect": {
+          "bottom": -96.328125,
+          "left": 57.59765625,
+          "right": 1376.15234375,
+          "top": -301.85546875
+        },
+        "text": "your project.",
+        "textRect": {
+          "bottom": -82.78755187988281,
+          "left": 57.56573486328125,
+          "right": 1069.8966064453125,
+          "top": -288.7159729003906
+        }
+      }
+    ],
+    "out": []
+  },
+  {
+    "lang": "en",
+    "route": "contact/",
+    "width": 360,
+    "overflow": 0,
+    "clips": [],
+    "out": []
+  },
+  {
+    "lang": "en",
+    "route": "contact/",
+    "width": 390,
+    "overflow": 0,
+    "clips": [],
+    "out": []
+  },
+  {
+    "lang": "en",
+    "route": "contact/",
+    "width": 767,
+    "overflow": 0,
+    "clips": [],
+    "out": []
+  },
+  {
+    "lang": "en",
+    "route": "contact/",
+    "width": 1440,
+    "overflow": 0,
+    "clips": [],
+    "out": []
+  }
+]

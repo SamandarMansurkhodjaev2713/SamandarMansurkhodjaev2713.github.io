@@ -1,0 +1,65 @@
+{
+  "image": "https://byro-cinematic-review-20261103.majorquail512.chatgpt.site/assets/media/pushkin-01-1440.webp",
+  "metrics": {
+    "cls": 0.00008566068782555453,
+    "lcp": 8556,
+    "longTasks": 2
+  },
+  "nav": [
+    {
+      "bytes": 52538,
+      "duration": 10195.19999999972,
+      "ttfb": 3562.100000000093
+    }
+  ],
+  "resources": [
+    {
+      "bytes": 39812,
+      "duration": 1673,
+      "name": "oranienbaum-normal-400.woff2",
+      "start": 3587
+    },
+    {
+      "bytes": 30076,
+      "duration": 2422,
+      "name": "onest-normal-400.woff2",
+      "start": 3587
+    },
+    {
+      "bytes": 1676,
+      "duration": 1079,
+      "name": "byro-mark.svg",
+      "start": 4885
+    },
+    {
+      "bytes": 192524,
+      "duration": 3598,
+      "name": "pushkin-01-1440.webp",
+      "start": 4908
+    },
+    {
+      "bytes": 1676,
+      "duration": 1038,
+      "name": "byro-mark.svg",
+      "start": 4910
+    },
+    {
+      "bytes": 1676,
+      "duration": 5203,
+      "name": "byro-mark.svg",
+      "start": 4957
+    },
+    {
+      "bytes": 221,
+      "duration": 5144,
+      "name": "architectural-lines.svg",
+      "start": 4984
+    },
+    {
+      "bytes": 178016,
+      "duration": 4995,
+      "name": "pushkin-02-1440.webp",
+      "start": 5196
+    }
+  ]
+}

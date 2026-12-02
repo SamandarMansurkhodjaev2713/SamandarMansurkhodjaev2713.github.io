@@ -1,0 +1,22 @@
+{
+  "rapid7": {
+    "expanded": "true",
+    "navInert": false,
+    "open": true
+  },
+  "close7": {
+    "focus": true,
+    "locked": false,
+    "open": false,
+    "y": 0
+  },
+  "beforeLocale7": {
+    "lang": "ru",
+    "y": 2300
+  },
+  "afterLocale7": {
+    "active": "Find the light.\n\nMuseum restrictions shaped the lighting. Candles, velvet and the reception details set the atmosphere for the evening.\n\nLighting and scenography",
+    "lang": "en",
+    "y": 2300
+  }
+}

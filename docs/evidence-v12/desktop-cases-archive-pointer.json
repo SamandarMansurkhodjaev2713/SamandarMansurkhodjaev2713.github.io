@@ -1,0 +1,374 @@
+{
+  "cases": [
+    {
+      "url": "/ru/projects/pushkin-museum/",
+      "overflow": 0,
+      "clips": 0,
+      "out": 0
+    },
+    {
+      "url": "/ru/projects/cathedral/",
+      "overflow": 0,
+      "clips": 0,
+      "out": 0
+    },
+    {
+      "url": "/ru/projects/zarina-rogov/",
+      "overflow": 0,
+      "clips": 0,
+      "out": 0
+    },
+    {
+      "url": "/ru/projects/hamlet/",
+      "overflow": 0,
+      "clips": 0,
+      "out": 0
+    },
+    {
+      "url": "/ru/projects/sminex/",
+      "overflow": 0,
+      "clips": 0,
+      "out": 0
+    },
+    {
+      "url": "/ru/projects/art-auction/",
+      "overflow": 0,
+      "clips": 0,
+      "out": 0
+    },
+    {
+      "url": "/ru/projects/circus/",
+      "overflow": 0,
+      "clips": 0,
+      "out": 0
+    },
+    {
+      "url": "/ru/projects/winter-moscow/",
+      "overflow": 0,
+      "clips": 0,
+      "out": 0
+    },
+    {
+      "url": "/ru/projects/blazar/",
+      "overflow": 0,
+      "clips": 0,
+      "out": 0
+    },
+    {
+      "url": "/ru/projects/alfa-bank/",
+      "overflow": 0,
+      "clips": 0,
+      "out": 0
+    },
+    {
+      "url": "/ru/projects/product-launch/",
+      "overflow": 0,
+      "clips": 0,
+      "out": 0
+    },
+    {
+      "url": "/ru/projects/mr-group/",
+      "overflow": 0,
+      "clips": 0,
+      "out": 0
+    },
+    {
+      "url": "/ru/projects/symphony/",
+      "overflow": 0,
+      "clips": 0,
+      "out": 0
+    },
+    {
+      "url": "/ru/projects/estate/",
+      "overflow": 0,
+      "clips": 0,
+      "out": 0
+    },
+    {
+      "url": "/ru/projects/print/",
+      "overflow": 0,
+      "clips": 0,
+      "out": 0
+    },
+    {
+      "url": "/ru/projects/graphic/",
+      "overflow": 0,
+      "clips": 0,
+      "out": 0
+    },
+    {
+      "url": "/en/projects/pushkin-museum/",
+      "overflow": 0,
+      "clips": 0,
+      "out": 0
+    },
+    {
+      "url": "/en/projects/cathedral/",
+      "overflow": 0,
+      "clips": 0,
+      "out": 0
+    },
+    {
+      "url": "/en/projects/zarina-rogov/",
+      "overflow": 0,
+      "clips": 0,
+      "out": 0
+    },
+    {
+      "url": "/en/projects/hamlet/",
+      "overflow": 0,
+      "clips": 0,
+      "out": 0
+    },
+    {
+      "url": "/en/projects/sminex/",
+      "overflow": 0,
+      "clips": 0,
+      "out": 0
+    },
+    {
+      "url": "/en/projects/art-auction/",
+      "overflow": 0,
+      "clips": 0,
+      "out": 0
+    },
+    {
+      "url": "/en/projects/circus/",
+      "overflow": 0,
+      "clips": 0,
+      "out": 0
+    },
+    {
+      "url": "/en/projects/winter-moscow/",
+      "overflow": 0,
+      "clips": 0,
+      "out": 0
+    },
+    {
+      "url": "/en/projects/blazar/",
+      "overflow": 0,
+      "clips": 0,
+      "out": 0
+    },
+    {
+      "url": "/en/projects/alfa-bank/",
+      "overflow": 0,
+      "clips": 0,
+      "out": 0
+    },
+    {
+      "url": "/en/projects/product-launch/",
+      "overflow": 0,
+      "clips": 0,
+      "out": 0
+    },
+    {
+      "url": "/en/projects/mr-group/",
+      "overflow": 0,
+      "clips": 0,
+      "out": 0
+    },
+    {
+      "url": "/en/projects/symphony/",
+      "overflow": 0,
+      "clips": 0,
+      "out": 0
+    },
+    {
+      "url": "/en/projects/estate/",
+      "overflow": 0,
+      "clips": 0,
+      "out": 0
+    },
+    {
+      "url": "/en/projects/print/",
+      "overflow": 0,
+      "clips": 0,
+      "out": 0
+    },
+    {
+      "url": "/en/projects/graphic/",
+      "overflow": 0,
+      "clips": 0,
+      "out": 0
+    }
+  ],
+  "hovers": [
+    {
+      "selector": ".archive-item",
+      "index": 0,
+      "text": "01Пушкинский музей2023",
+      "x": 518.8085243225098,
+      "y": 510.4225158691406,
+      "hit": true,
+      "labelTransform": "none",
+      "mode": "project",
+      "replaced": true
+    },
+    {
+      "selector": ".archive-item",
+      "index": 1,
+      "text": "02Кафедральный собор2023",
+      "x": 518.8085243225098,
+      "y": 509.4992370605469,
+      "hit": true,
+      "labelTransform": "none",
+      "mode": "project",
+      "replaced": true
+    },
+    {
+      "selector": ".archive-item",
+      "index": 2,
+      "text": "03ZARINA × ROGOV2025",
+      "x": 518.8085243225098,
+      "y": 509.7123107910156,
+      "hit": true,
+      "labelTransform": "none",
+      "mode": "project",
+      "replaced": true
+    },
+    {
+      "selector": ".archive-item",
+      "index": 3,
+      "text": "04Гамлет2024",
+      "x": 518.8085243225098,
+      "y": 509.92535400390625,
+      "hit": true,
+      "labelTransform": "none",
+      "mode": "project",
+      "replaced": true
+    },
+    {
+      "selector": ".archive-item",
+      "index": 4,
+      "text": "05Sminex",
+      "x": 518.8085243225098,
+      "y": 510.138427734375,
+      "hit": true,
+      "labelTransform": "none",
+      "mode": "project",
+      "replaced": true
+    },
+    {
+      "selector": ".archive-item",
+      "index": 5,
+      "text": "06Аукцион искусства",
+      "x": 518.8085243225098,
+      "y": 510.35150146484375,
+      "hit": true,
+      "labelTransform": "none",
+      "mode": "project",
+      "replaced": true
+    },
+    {
+      "selector": ".archive-item",
+      "index": 6,
+      "text": "07Старый цирк",
+      "x": 518.8085243225098,
+      "y": 509.42822265625,
+      "hit": true,
+      "labelTransform": "none",
+      "mode": "project",
+      "replaced": true
+    },
+    {
+      "selector": ".archive-item",
+      "index": 7,
+      "text": "08Зима в Москве",
+      "x": 518.8085243225098,
+      "y": 509.6412658691406,
+      "hit": true,
+      "labelTransform": "none",
+      "mode": "project",
+      "replaced": true
+    },
+    {
+      "selector": ".archive-item",
+      "index": 8,
+      "text": "BYROBlazarАрхив проекта09Blazar",
+      "x": 518.8085243225098,
+      "y": 509.8543395996094,
+      "hit": true,
+      "labelTransform": "none",
+      "mode": "project",
+      "replaced": true
+    },
+    {
+      "selector": ".archive-item",
+      "index": 9,
+      "text": "BYROАльфа-БанкАрхив проекта10Альфа-Банк",
+      "x": 518.8085243225098,
+      "y": 510.0674133300781,
+      "hit": true,
+      "labelTransform": "none",
+      "mode": "project",
+      "replaced": true
+    },
+    {
+      "selector": ".archive-item",
+      "index": 10,
+      "text": "BYROПрезентация продуктаАрхив проекта11Презентация",
+      "x": 518.8085243225098,
+      "y": 510.2804870605469,
+      "hit": true,
+      "labelTransform": "none",
+      "mode": "project",
+      "replaced": true
+    },
+    {
+      "selector": ".archive-item",
+      "index": 11,
+      "text": "BYROMR GROUPАрхив проекта12MR GROUP",
+      "x": 518.8085243225098,
+      "y": 510.4935607910156,
+      "hit": true,
+      "labelTransform": "none",
+      "mode": "project",
+      "replaced": true
+    },
+    {
+      "selector": ".archive-item",
+      "index": 12,
+      "text": "BYROSymphony 34Архив проекта13Symphony 34",
+      "x": 518.8085243225098,
+      "y": 509.57025146484375,
+      "hit": true,
+      "labelTransform": "none",
+      "mode": "project",
+      "replaced": true
+    },
+    {
+      "selector": ".archive-item",
+      "index": 13,
+      "text": "BYROОрлово-ДавыдовскоеАрхив проекта14Орлово-Давыдо",
+      "x": 518.8085243225098,
+      "y": 509.7833251953125,
+      "hit": true,
+      "labelTransform": "none",
+      "mode": "project",
+      "replaced": true
+    },
+    {
+      "selector": ".archive-item",
+      "index": 14,
+      "text": "BYROЯков и ПартнёрыАрхив проекта15Яков и Партнёры",
+      "x": 518.8085243225098,
+      "y": 509.9963989257813,
+      "hit": true,
+      "labelTransform": "none",
+      "mode": "project",
+      "replaced": true
+    },
+    {
+      "selector": ".archive-item",
+      "index": 15,
+      "text": "BYROПолиграфияАрхив проекта16Полиграфия",
+      "x": 518.8085243225098,
+      "y": 510.20947265625,
+      "hit": true,
+      "labelTransform": "none",
+      "mode": "project",
+      "replaced": true
+    }
+  ]
+}

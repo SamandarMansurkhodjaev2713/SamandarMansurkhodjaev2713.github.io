@@ -1,0 +1,16 @@
+{
+  "h": 667,
+  "metrics": {
+    "cls": 0,
+    "lcp": 2044,
+    "longTasks": 1
+  },
+  "nav": [
+    {
+      "bytes": 220098,
+      "load": 2024.800000000745
+    }
+  ],
+  "roomReady": true,
+  "w": 360
+}

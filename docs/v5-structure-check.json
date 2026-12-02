@@ -1,0 +1,8 @@
+{
+  "kind": "Static HTML/CSS/source checks, not rendering",
+  "documents": 43,
+  "imageElements": 408,
+  "fragmentReferences": 108,
+  "stylesheets": 4,
+  "errors": []
+}

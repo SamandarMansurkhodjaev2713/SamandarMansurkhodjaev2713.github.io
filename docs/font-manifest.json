@@ -1,0 +1,120 @@
+[
+  {
+    "family": "Bodoni Moda",
+    "style": "normal",
+    "weight": 500,
+    "file": "bodoni-moda-normal-500.woff2",
+    "sourceUrl": "https://fonts.gstatic.com/s/bodonimoda/v28/aFT67PxzY382XsXX63LUYL6GYFcan6NJrKp-pPvfJMShrpsGFUt8oXzawIA.ttf",
+    "sourcePage": "https://github.com/google/fonts/tree/main/ofl/bodonimoda",
+    "bytes": 17972,
+    "sha256": "78855078913a5c35a3cf3125c8eb1c945447ca4588d99dbdc61383aa10ef444e",
+    "glyphCheck": "Latin complete; used only on English pages",
+    "hhea": {
+      "ascent": 1.125,
+      "descent": 0.4,
+      "lineGap": 0.0
+    },
+    "selected": false
+  },
+  {
+    "family": "IBM Plex Mono",
+    "style": "normal",
+    "weight": 400,
+    "file": "ibm-plex-mono-normal-400.woff2",
+    "sourceUrl": "https://fonts.gstatic.com/s/ibmplexmono/v20/-F63fjptAgt5VM-kVkqdyU8n5ig.ttf",
+    "sourcePage": "https://github.com/google/fonts/tree/main/ofl/ibmplexmono",
+    "bytes": 44268,
+    "sha256": "34332b37c131f8843ac37745b0e341fbf1d76bea095497d53e00fea926db7069",
+    "glyphCheck": "Latin complete; Cyrillic complete",
+    "hhea": {
+      "ascent": 1.025,
+      "descent": 0.275,
+      "lineGap": 0.0
+    },
+    "selected": false,
+    "derivative": "WOFF2 format-only conversion; full source character repertoire and font tables retained. No subsetting.",
+    "tableEquivalence": "Every source table identical after decompression, excluding head format checksum adjustment and WOFF2 compression flag (bit 11). No glyph, hinting, layout or naming change."
+  },
+  {
+    "family": "Onest",
+    "style": "normal",
+    "weight": 400,
+    "file": "onest-normal-400.woff2",
+    "sourceUrl": "https://fonts.gstatic.com/s/onest/v11/gNMZW3F-SZuj7zOT0IfSjTS16cPh9R-Zsg.ttf",
+    "sourcePage": "https://github.com/google/fonts/tree/main/ofl/onest",
+    "bytes": 30076,
+    "sha256": "bc3750c1648b3326f70d2237349eeb8d5ddb67e04b6ce2e1fb9eca6a4e288f13",
+    "glyphCheck": "Latin complete; Cyrillic complete",
+    "hhea": {
+      "ascent": 0.97,
+      "descent": 0.305,
+      "lineGap": 0.0
+    },
+    "selected": true
+  },
+  {
+    "family": "Onest",
+    "style": "normal",
+    "weight": 500,
+    "file": "onest-normal-500.woff2",
+    "sourceUrl": "https://fonts.gstatic.com/s/onest/v11/gNMZW3F-SZuj7zOT0IfSjTS16cPhxx-Zsg.ttf",
+    "sourcePage": "https://github.com/google/fonts/tree/main/ofl/onest",
+    "bytes": 31984,
+    "sha256": "16d25d14a32ad3e550b9d9362e0d53601795f787f9f115671890b4737cc9ddbd",
+    "glyphCheck": "Latin complete; Cyrillic complete",
+    "hhea": {
+      "ascent": 0.97,
+      "descent": 0.305,
+      "lineGap": 0.0
+    },
+    "selected": false
+  },
+  {
+    "family": "Onest",
+    "style": "normal",
+    "weight": 600,
+    "file": "onest-normal-600.woff2",
+    "sourceUrl": "https://fonts.gstatic.com/s/onest/v11/gNMZW3F-SZuj7zOT0IfSjTS16cPhKxiZsg.ttf",
+    "sourcePage": "https://github.com/google/fonts/tree/main/ofl/onest",
+    "bytes": 32108,
+    "sha256": "d8b1d6d768d858dce6acc1b915291cd4aa5018e457455af7b0cf8b5f7cfacb0a",
+    "glyphCheck": "Latin complete; Cyrillic complete",
+    "hhea": {
+      "ascent": 0.97,
+      "descent": 0.305,
+      "lineGap": 0.0
+    },
+    "selected": false
+  },
+  {
+    "family": "Oranienbaum",
+    "style": "normal",
+    "weight": 400,
+    "file": "oranienbaum-normal-400.woff2",
+    "sourceUrl": "https://fonts.gstatic.com/s/oranienbaum/v16/OZpHg_txtzZKMuXLIVrx-3zn.ttf",
+    "licenseUrl": "https://raw.githubusercontent.com/google/fonts/main/ofl/oranienbaum/OFL.txt",
+    "bytes": 39812,
+    "sha256": "fd721709cc05896978f8dc9e4055988a6fba4df29250a89c77f14aefdfefe20e",
+    "glyphCheck": "Complete Russian alphabet, Ё/Й and Latin verified",
+    "selected": true,
+    "derivative": "WOFF2 format-only conversion; full source character repertoire and font tables retained. No subsetting.",
+    "tableEquivalence": "Every source table identical after decompression, excluding head format checksum adjustment and WOFF2 compression flag (bit 11). No glyph, hinting, layout or naming change."
+  },
+  {
+    "family": "Commissioner",
+    "designer": "Kostas Bartsokas",
+    "style": "normal",
+    "weight": 550,
+    "file": "commissioner-display-550.woff2",
+    "sourceUrl": "https://raw.githubusercontent.com/google/fonts/main/ofl/commissioner/Commissioner%5BFLAR%2CVOLM%2Cslnt%2Cwght%5D.ttf",
+    "sourcePage": "https://github.com/google/fonts/tree/main/ofl/commissioner",
+    "sourceSha256": "db01279a6eb8676ee62675a4d7e5edbfe5f08fbc109358e2f49760b70c0447d3",
+    "bytes": 39204,
+    "sha256": "c21bc3ec324a23527b04ef02820d5abcefeb8b9848a59c7aefd2d23427b61ecf",
+    "glyphCheck": "Russian alphabet incl Ё/ё Й/й and punctuation verified in source; derivative retains Latin/Cyrillic/punctuation",
+    "derivative": "Static instance wght550 FLAR25 VOLM0 slnt0; Latin/Cyrillic subset; WOFF2",
+    "license": "SIL OFL1.1, Commissioner-OFL.txt; no reserved font name declared",
+    "roles": "Grotesk display, project/service/menu/narrative titles; Onest remains body/UI; serif only climaxes",
+    "selected": false
+  }
+]

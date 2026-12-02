@@ -1,0 +1,170 @@
+[
+  {
+    "path": "/ru/projects/",
+    "bodyFont": "Onest, Arial, sans-serif",
+    "clippedText": [],
+    "displayFont": "Oranienbaum, Georgia, serif",
+    "imageTitleCollisions": [],
+    "lang": "ru",
+    "overflow": 0,
+    "smallKeyTargets": [],
+    "textOutside": [],
+    "url": "/ru/projects/",
+    "viewport": {
+      "contentWidth": 353,
+      "height": 667,
+      "width": 360
+    },
+    "cover": null,
+    "menuEnabled": true,
+    "ready": true,
+    "title": "ВСЕ\nСОБЫТИЯ."
+  },
+  {
+    "path": "/ru/services/",
+    "bodyFont": "Onest, Arial, sans-serif",
+    "clippedText": [],
+    "displayFont": "Oranienbaum, Georgia, serif",
+    "imageTitleCollisions": [],
+    "lang": "ru",
+    "overflow": 0,
+    "smallKeyTargets": [],
+    "textOutside": [],
+    "url": "/ru/services/",
+    "viewport": {
+      "contentWidth": 353,
+      "height": 667,
+      "width": 360
+    },
+    "cover": null,
+    "menuEnabled": true,
+    "ready": true,
+    "title": "ФОРМЫ\nВОПЛОЩЕНИЯ."
+  },
+  {
+    "path": "/ru/studio/",
+    "bodyFont": "Onest, Arial, sans-serif",
+    "clippedText": [],
+    "displayFont": "Oranienbaum, Georgia, serif",
+    "imageTitleCollisions": [],
+    "lang": "ru",
+    "overflow": 0,
+    "smallKeyTargets": [],
+    "textOutside": [],
+    "url": "/ru/studio/",
+    "viewport": {
+      "contentWidth": 353,
+      "height": 667,
+      "width": 360
+    },
+    "cover": null,
+    "menuEnabled": true,
+    "ready": true,
+    "title": "ТЕАТР\nНАЧИНАЕТСЯ\nС ЛЮДЕЙ."
+  },
+  {
+    "path": "/ru/contact/",
+    "bodyFont": "Onest, Arial, sans-serif",
+    "clippedText": [],
+    "displayFont": "Oranienbaum, Georgia, serif",
+    "imageTitleCollisions": [],
+    "lang": "ru",
+    "overflow": 0,
+    "smallKeyTargets": [],
+    "textOutside": [],
+    "url": "/ru/contact/",
+    "viewport": {
+      "contentWidth": 353,
+      "height": 667,
+      "width": 360
+    },
+    "cover": null,
+    "menuEnabled": true,
+    "ready": true,
+    "title": "ОБСУДИМ\nВАШ ПРОЕКТ."
+  },
+  {
+    "path": "/en/projects/",
+    "bodyFont": "Onest, Arial, sans-serif",
+    "clippedText": [],
+    "displayFont": "Oranienbaum, Georgia, serif",
+    "imageTitleCollisions": [],
+    "lang": "en",
+    "overflow": 0,
+    "smallKeyTargets": [],
+    "textOutside": [],
+    "url": "/en/projects/",
+    "viewport": {
+      "contentWidth": 353,
+      "height": 667,
+      "width": 360
+    },
+    "cover": null,
+    "menuEnabled": true,
+    "ready": true,
+    "title": "ALL\nOCCASIONS."
+  },
+  {
+    "path": "/en/services/",
+    "bodyFont": "Onest, Arial, sans-serif",
+    "clippedText": [],
+    "displayFont": "Oranienbaum, Georgia, serif",
+    "imageTitleCollisions": [],
+    "lang": "en",
+    "overflow": 0,
+    "smallKeyTargets": [],
+    "textOutside": [],
+    "url": "/en/services/",
+    "viewport": {
+      "contentWidth": 353,
+      "height": 667,
+      "width": 360
+    },
+    "cover": null,
+    "menuEnabled": true,
+    "ready": true,
+    "title": "WAYS\nOF MAKING."
+  },
+  {
+    "path": "/en/studio/",
+    "bodyFont": "Onest, Arial, sans-serif",
+    "clippedText": [],
+    "displayFont": "Oranienbaum, Georgia, serif",
+    "imageTitleCollisions": [],
+    "lang": "en",
+    "overflow": 0,
+    "smallKeyTargets": [],
+    "textOutside": [],
+    "url": "/en/studio/",
+    "viewport": {
+      "contentWidth": 353,
+      "height": 667,
+      "width": 360
+    },
+    "cover": null,
+    "menuEnabled": true,
+    "ready": true,
+    "title": "IT BEGINS\nWITH\nPEOPLE."
+  },
+  {
+    "path": "/en/contact/",
+    "bodyFont": "Onest, Arial, sans-serif",
+    "clippedText": [],
+    "displayFont": "Oranienbaum, Georgia, serif",
+    "imageTitleCollisions": [],
+    "lang": "en",
+    "overflow": 0,
+    "smallKeyTargets": [],
+    "textOutside": [],
+    "url": "/en/contact/",
+    "viewport": {
+      "contentWidth": 353,
+      "height": 667,
+      "width": 360
+    },
+    "cover": null,
+    "menuEnabled": true,
+    "ready": true,
+    "title": "LET’S DISCUSS\nYOUR PROJECT."
+  }
+]

@@ -1,0 +1,230 @@
+[
+  {
+    "metrics": {
+      "lcp": 2396,
+      "cls": 0,
+      "longTasks": 2
+    },
+    "w": 390,
+    "h": 620,
+    "y": 0,
+    "navigation": [
+      {
+        "dcl": 2232.1999999997206,
+        "load": 2432.899999999907
+      }
+    ],
+    "resources": [
+      {
+        "name": "onest-normal-400.woff2",
+        "bytes": 30376,
+        "encoded": 30076,
+        "duration": 1041
+      },
+      {
+        "name": "oranienbaum-normal-400.woff2",
+        "bytes": 40112,
+        "encoded": 39812,
+        "duration": 1281.3999999999069
+      },
+      {
+        "name": "fonts.css",
+        "bytes": 610,
+        "encoded": 310,
+        "duration": 210.39999999990687
+      },
+      {
+        "name": "pages.css",
+        "bytes": 11538,
+        "encoded": 11238,
+        "duration": 487.39999999990687
+      },
+      {
+        "name": "world.css",
+        "bytes": 44614,
+        "encoded": 44314,
+        "duration": 1314.5
+      },
+      {
+        "name": "director.js",
+        "bytes": 25662,
+        "encoded": 25362,
+        "duration": 1006.7999999998137
+      },
+      {
+        "name": "byro-mark.svg",
+        "bytes": 3780,
+        "encoded": 3480,
+        "duration": 887.3000000002794
+      },
+      {
+        "name": "pushkin-01-640.webp",
+        "bytes": 54496,
+        "encoded": 54196,
+        "duration": 1411
+      },
+      {
+        "name": "byro-mark.svg",
+        "bytes": 3780,
+        "encoded": 3480,
+        "duration": 194.5
+      }
+    ],
+    "fonts": [
+      "Onest",
+      "Oranienbaum"
+    ]
+  },
+  {
+    "metrics": {
+      "lcp": 2388,
+      "cls": 0,
+      "longTasks": 2
+    },
+    "w": 390,
+    "h": 620,
+    "y": 0,
+    "navigation": [
+      {
+        "dcl": 2252,
+        "load": 2370.899999999907
+      }
+    ],
+    "resources": [
+      {
+        "name": "onest-normal-400.woff2",
+        "bytes": 30376,
+        "encoded": 30076,
+        "duration": 984.7999999998137
+      },
+      {
+        "name": "oranienbaum-normal-400.woff2",
+        "bytes": 40112,
+        "encoded": 39812,
+        "duration": 1124.9000000003725
+      },
+      {
+        "name": "fonts.css",
+        "bytes": 610,
+        "encoded": 310,
+        "duration": 224.79999999981374
+      },
+      {
+        "name": "pages.css",
+        "bytes": 11538,
+        "encoded": 11238,
+        "duration": 471.29999999981374
+      },
+      {
+        "name": "world.css",
+        "bytes": 44614,
+        "encoded": 44314,
+        "duration": 1209.1000000000931
+      },
+      {
+        "name": "byro-mark.svg",
+        "bytes": 3780,
+        "encoded": 3480,
+        "duration": 767.8999999999069
+      },
+      {
+        "name": "director.js",
+        "bytes": 25662,
+        "encoded": 25362,
+        "duration": 965.6999999997206
+      },
+      {
+        "name": "pushkin-01-640.webp",
+        "bytes": 54496,
+        "encoded": 54196,
+        "duration": 1330.5
+      },
+      {
+        "name": "byro-mark.svg",
+        "bytes": 3780,
+        "encoded": 3480,
+        "duration": 207.20000000018626
+      }
+    ],
+    "fonts": [
+      "Onest",
+      "Oranienbaum"
+    ]
+  },
+  {
+    "metrics": {
+      "lcp": 2352,
+      "cls": 0,
+      "longTasks": 2
+    },
+    "w": 390,
+    "h": 620,
+    "y": 0,
+    "navigation": [
+      {
+        "dcl": 2218.2999999998137,
+        "load": 2340.600000000093
+      }
+    ],
+    "resources": [
+      {
+        "name": "onest-normal-400.woff2",
+        "bytes": 30376,
+        "encoded": 30076,
+        "duration": 949.5
+      },
+      {
+        "name": "oranienbaum-normal-400.woff2",
+        "bytes": 40112,
+        "encoded": 39812,
+        "duration": 1102.8000000002794
+      },
+      {
+        "name": "fonts.css",
+        "bytes": 610,
+        "encoded": 310,
+        "duration": 179.29999999981374
+      },
+      {
+        "name": "pages.css",
+        "bytes": 11538,
+        "encoded": 11238,
+        "duration": 442.70000000018626
+      },
+      {
+        "name": "world.css",
+        "bytes": 44614,
+        "encoded": 44314,
+        "duration": 1159.5
+      },
+      {
+        "name": "director.js",
+        "bytes": 25662,
+        "encoded": 25362,
+        "duration": 989.6999999997206
+      },
+      {
+        "name": "byro-mark.svg",
+        "bytes": 3780,
+        "encoded": 3480,
+        "duration": 732
+      },
+      {
+        "name": "pushkin-01-640.webp",
+        "bytes": 54496,
+        "encoded": 54196,
+        "duration": 1254
+      },
+      {
+        "name": "byro-mark.svg",
+        "bytes": 3780,
+        "encoded": 3480,
+        "duration": 197.29999999981374
+      }
+    ],
+    "fonts": [
+      "Onest",
+      "Oranienbaum"
+    ]
+  }
+]

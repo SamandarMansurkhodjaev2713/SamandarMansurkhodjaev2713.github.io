@@ -1,0 +1,296 @@
+{
+  "conditions": "Local uncompressed preview, 1.6Mbps/0.8Mbps, 150ms latency, CPU4x, cache disabled, intro skipped with #top",
+  "runs": [
+    {
+      "metrics": {
+        "lcp": 1876,
+        "cls": 0.0031617639173737618,
+        "longTasks": 1
+      },
+      "resources": [
+        {
+          "name": "/assets/fonts/onest-normal-400.woff2",
+          "bytes": 30376,
+          "encoded": 30076,
+          "start": 208.30000000074506,
+          "end": 1204.4000000003725
+        },
+        {
+          "name": "/assets/fonts/oranienbaum-normal-400.woff2",
+          "bytes": 40112,
+          "encoded": 39812,
+          "start": 208.90000000037253,
+          "end": 1464.9000000003725
+        },
+        {
+          "name": "/fonts.css",
+          "bytes": 610,
+          "encoded": 310,
+          "start": 209.40000000037253,
+          "end": 382.5
+        },
+        {
+          "name": "/pages.css",
+          "bytes": 11538,
+          "encoded": 11238,
+          "start": 209.7000000011176,
+          "end": 631.5
+        },
+        {
+          "name": "/world.css",
+          "bytes": 47925,
+          "encoded": 47625,
+          "start": 209.90000000037253,
+          "end": 1557.4000000003725
+        },
+        {
+          "name": "/experience.css",
+          "bytes": 32593,
+          "encoded": 32293,
+          "start": 210.30000000074506,
+          "end": 1409.2000000011176
+        },
+        {
+          "name": "/director.js",
+          "bytes": 34932,
+          "encoded": 34632,
+          "start": 210.80000000074506,
+          "end": 1513.5
+        },
+        {
+          "name": "/assets/byro-mark.svg",
+          "bytes": 3780,
+          "encoded": 3480,
+          "start": 211.40000000037253,
+          "end": 1485.9000000003725
+        },
+        {
+          "name": "/assets/media/pushkin-01-640.webp",
+          "bytes": 54496,
+          "encoded": 54196,
+          "start": 288.6000000014901,
+          "end": 1682.300000000745
+        },
+        {
+          "name": "/scene-navigation.mjs",
+          "bytes": 2117,
+          "encoded": 1817,
+          "start": 1519.9000000003725,
+          "end": 1698.800000000745
+        },
+        {
+          "name": "/assets/byro-mark.svg",
+          "bytes": 3780,
+          "encoded": 3480,
+          "start": 1571.5,
+          "end": 1784.5
+        },
+        {
+          "name": "/assets/architectural-lines.svg",
+          "bytes": 706,
+          "encoded": 406,
+          "start": 1572.2000000011176,
+          "end": 1757.9000000003725
+        }
+      ],
+      "viewport": {
+        "width": 390,
+        "height": 843
+      }
+    },
+    {
+      "metrics": {
+        "lcp": 1828,
+        "cls": 0.0031617639173737618,
+        "longTasks": 1
+      },
+      "resources": [
+        {
+          "name": "/assets/fonts/onest-normal-400.woff2",
+          "bytes": 30376,
+          "encoded": 30076,
+          "start": 194,
+          "end": 1172.7999999988824
+        },
+        {
+          "name": "/assets/fonts/oranienbaum-normal-400.woff2",
+          "bytes": 40112,
+          "encoded": 39812,
+          "start": 195.09999999962747,
+          "end": 1437.0999999996275
+        },
+        {
+          "name": "/fonts.css",
+          "bytes": 610,
+          "encoded": 310,
+          "start": 195.2999999988824,
+          "end": 383.7999999988824
+        },
+        {
+          "name": "/pages.css",
+          "bytes": 11538,
+          "encoded": 11238,
+          "start": 195.5,
+          "end": 672.6999999992549
+        },
+        {
+          "name": "/world.css",
+          "bytes": 47925,
+          "encoded": 47625,
+          "start": 195.59999999962747,
+          "end": 1540.699999999255
+        },
+        {
+          "name": "/experience.css",
+          "bytes": 32593,
+          "encoded": 32293,
+          "start": 195.69999999925494,
+          "end": 1415.7999999988824
+        },
+        {
+          "name": "/director.js",
+          "bytes": 34932,
+          "encoded": 34632,
+          "start": 195.90000000037253,
+          "end": 1499.4000000003725
+        },
+        {
+          "name": "/assets/byro-mark.svg",
+          "bytes": 3780,
+          "encoded": 3480,
+          "start": 196,
+          "end": 1450.5
+        },
+        {
+          "name": "/assets/media/pushkin-01-640.webp",
+          "bytes": 54496,
+          "encoded": 54196,
+          "start": 266.59999999962747,
+          "end": 1688.0999999996275
+        },
+        {
+          "name": "/scene-navigation.mjs",
+          "bytes": 2117,
+          "encoded": 1817,
+          "start": 1504.5,
+          "end": 1687.7999999988824
+        },
+        {
+          "name": "/assets/byro-mark.svg",
+          "bytes": 3780,
+          "encoded": 3480,
+          "start": 1553.9000000003725,
+          "end": 1742.0999999996275
+        },
+        {
+          "name": "/assets/architectural-lines.svg",
+          "bytes": 706,
+          "encoded": 406,
+          "start": 1554.5999999996275,
+          "end": 1733.9000000003725
+        }
+      ],
+      "viewport": {
+        "width": 390,
+        "height": 843
+      }
+    },
+    {
+      "metrics": {
+        "lcp": 1800,
+        "cls": 0.0031617639173737618,
+        "longTasks": 1
+      },
+      "resources": [
+        {
+          "name": "/assets/fonts/onest-normal-400.woff2",
+          "bytes": 30376,
+          "encoded": 30076,
+          "start": 198.59999999962747,
+          "end": 1168.2999999988824
+        },
+        {
+          "name": "/assets/fonts/oranienbaum-normal-400.woff2",
+          "bytes": 40112,
+          "encoded": 39812,
+          "start": 199.59999999962747,
+          "end": 1424.4000000003725
+        },
+        {
+          "name": "/fonts.css",
+          "bytes": 610,
+          "encoded": 310,
+          "start": 199.7999999988824,
+          "end": 369
+        },
+        {
+          "name": "/pages.css",
+          "bytes": 11538,
+          "encoded": 11238,
+          "start": 199.7999999988824,
+          "end": 625.5
+        },
+        {
+          "name": "/world.css",
+          "bytes": 47925,
+          "encoded": 47625,
+          "start": 200.09999999962747,
+          "end": 1536.4000000003725
+        },
+        {
+          "name": "/experience.css",
+          "bytes": 32593,
+          "encoded": 32293,
+          "start": 200.19999999925494,
+          "end": 1404.5
+        },
+        {
+          "name": "/director.js",
+          "bytes": 34932,
+          "encoded": 34632,
+          "start": 200.40000000037253,
+          "end": 1502.199999999255
+        },
+        {
+          "name": "/assets/byro-mark.svg",
+          "bytes": 3780,
+          "encoded": 3480,
+          "start": 200.7999999988824,
+          "end": 1451.7999999988824
+        },
+        {
+          "name": "/assets/media/pushkin-01-640.webp",
+          "bytes": 54496,
+          "encoded": 54196,
+          "start": 283.19999999925494,
+          "end": 1671.4000000003725
+        },
+        {
+          "name": "/scene-navigation.mjs",
+          "bytes": 2117,
+          "encoded": 1817,
+          "start": 1506.199999999255,
+          "end": 1680.4000000003725
+        },
+        {
+          "name": "/assets/byro-mark.svg",
+          "bytes": 3780,
+          "encoded": 3480,
+          "start": 1546.0999999996275,
+          "end": 1736.5
+        },
+        {
+          "name": "/assets/architectural-lines.svg",
+          "bytes": 706,
+          "encoded": 406,
+          "start": 1546.699999999255,
+          "end": 1718.2999999988824
+        }
+      ],
+      "viewport": {
+        "width": 390,
+        "height": 843
+      }
+    }
+  ]
+}

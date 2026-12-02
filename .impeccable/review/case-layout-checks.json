@@ -1,0 +1,642 @@
+[
+  {
+    "lang": "ru",
+    "path": "projects/pushkin-museum/",
+    "audit": {
+      "bodyFont": "Onest, Arial, sans-serif",
+      "clippedText": [],
+      "displayFont": "Commissioner, Arial, sans-serif",
+      "imageTitleCollisions": [],
+      "lang": "ru",
+      "overflow": 0,
+      "smallKeyTargets": [],
+      "textOutside": [],
+      "url": "/ru/projects/pushkin-museum/",
+      "viewport": {
+        "contentWidth": 383,
+        "height": 620,
+        "width": 390
+      }
+    }
+  },
+  {
+    "lang": "ru",
+    "path": "projects/cathedral/",
+    "audit": {
+      "bodyFont": "Onest, Arial, sans-serif",
+      "clippedText": [],
+      "displayFont": "Commissioner, Arial, sans-serif",
+      "imageTitleCollisions": [],
+      "lang": "ru",
+      "overflow": 0,
+      "smallKeyTargets": [],
+      "textOutside": [],
+      "url": "/ru/projects/cathedral/",
+      "viewport": {
+        "contentWidth": 383,
+        "height": 620,
+        "width": 390
+      }
+    }
+  },
+  {
+    "lang": "ru",
+    "path": "projects/zarina-rogov/",
+    "audit": {
+      "bodyFont": "Onest, Arial, sans-serif",
+      "clippedText": [],
+      "displayFont": "Commissioner, Arial, sans-serif",
+      "imageTitleCollisions": [],
+      "lang": "ru",
+      "overflow": 0,
+      "smallKeyTargets": [],
+      "textOutside": [],
+      "url": "/ru/projects/zarina-rogov/",
+      "viewport": {
+        "contentWidth": 383,
+        "height": 620,
+        "width": 390
+      }
+    }
+  },
+  {
+    "lang": "ru",
+    "path": "projects/hamlet/",
+    "audit": {
+      "bodyFont": "Onest, Arial, sans-serif",
+      "clippedText": [],
+      "displayFont": "Commissioner, Arial, sans-serif",
+      "imageTitleCollisions": [],
+      "lang": "ru",
+      "overflow": 0,
+      "smallKeyTargets": [],
+      "textOutside": [],
+      "url": "/ru/projects/hamlet/",
+      "viewport": {
+        "contentWidth": 383,
+        "height": 620,
+        "width": 390
+      }
+    }
+  },
+  {
+    "lang": "ru",
+    "path": "projects/sminex/",
+    "audit": {
+      "bodyFont": "Onest, Arial, sans-serif",
+      "clippedText": [],
+      "displayFont": "Commissioner, Arial, sans-serif",
+      "imageTitleCollisions": [],
+      "lang": "ru",
+      "overflow": 0,
+      "smallKeyTargets": [],
+      "textOutside": [],
+      "url": "/ru/projects/sminex/",
+      "viewport": {
+        "contentWidth": 383,
+        "height": 620,
+        "width": 390
+      }
+    }
+  },
+  {
+    "lang": "ru",
+    "path": "projects/art-auction/",
+    "audit": {
+      "bodyFont": "Onest, Arial, sans-serif",
+      "clippedText": [],
+      "displayFont": "Commissioner, Arial, sans-serif",
+      "imageTitleCollisions": [],
+      "lang": "ru",
+      "overflow": 0,
+      "smallKeyTargets": [],
+      "textOutside": [],
+      "url": "/ru/projects/art-auction/",
+      "viewport": {
+        "contentWidth": 383,
+        "height": 620,
+        "width": 390
+      }
+    }
+  },
+  {
+    "lang": "ru",
+    "path": "projects/circus/",
+    "audit": {
+      "bodyFont": "Onest, Arial, sans-serif",
+      "clippedText": [],
+      "displayFont": "Commissioner, Arial, sans-serif",
+      "imageTitleCollisions": [],
+      "lang": "ru",
+      "overflow": 0,
+      "smallKeyTargets": [],
+      "textOutside": [],
+      "url": "/ru/projects/circus/",
+      "viewport": {
+        "contentWidth": 383,
+        "height": 620,
+        "width": 390
+      }
+    }
+  },
+  {
+    "lang": "ru",
+    "path": "projects/blazar/",
+    "audit": {
+      "bodyFont": "Onest, Arial, sans-serif",
+      "clippedText": [],
+      "displayFont": "Commissioner, Arial, sans-serif",
+      "imageTitleCollisions": [],
+      "lang": "ru",
+      "overflow": 0,
+      "smallKeyTargets": [],
+      "textOutside": [],
+      "url": "/ru/projects/blazar/",
+      "viewport": {
+        "contentWidth": 383,
+        "height": 620,
+        "width": 390
+      }
+    }
+  },
+  {
+    "lang": "ru",
+    "path": "projects/winter-moscow/",
+    "audit": {
+      "bodyFont": "Onest, Arial, sans-serif",
+      "clippedText": [],
+      "displayFont": "Commissioner, Arial, sans-serif",
+      "imageTitleCollisions": [],
+      "lang": "ru",
+      "overflow": 0,
+      "smallKeyTargets": [],
+      "textOutside": [],
+      "url": "/ru/projects/winter-moscow/",
+      "viewport": {
+        "contentWidth": 383,
+        "height": 620,
+        "width": 390
+      }
+    }
+  },
+  {
+    "lang": "ru",
+    "path": "projects/alfa-bank/",
+    "audit": {
+      "bodyFont": "Onest, Arial, sans-serif",
+      "clippedText": [],
+      "displayFont": "Commissioner, Arial, sans-serif",
+      "imageTitleCollisions": [],
+      "lang": "ru",
+      "overflow": 0,
+      "smallKeyTargets": [],
+      "textOutside": [],
+      "url": "/ru/projects/alfa-bank/",
+      "viewport": {
+        "contentWidth": 383,
+        "height": 620,
+        "width": 390
+      }
+    }
+  },
+  {
+    "lang": "ru",
+    "path": "projects/product-launch/",
+    "audit": {
+      "bodyFont": "Onest, Arial, sans-serif",
+      "clippedText": [],
+      "displayFont": "Commissioner, Arial, sans-serif",
+      "imageTitleCollisions": [],
+      "lang": "ru",
+      "overflow": 0,
+      "smallKeyTargets": [],
+      "textOutside": [],
+      "url": "/ru/projects/product-launch/",
+      "viewport": {
+        "contentWidth": 383,
+        "height": 620,
+        "width": 390
+      }
+    }
+  },
+  {
+    "lang": "ru",
+    "path": "projects/mr-group/",
+    "audit": {
+      "bodyFont": "Onest, Arial, sans-serif",
+      "clippedText": [],
+      "displayFont": "Commissioner, Arial, sans-serif",
+      "imageTitleCollisions": [],
+      "lang": "ru",
+      "overflow": 0,
+      "smallKeyTargets": [],
+      "textOutside": [],
+      "url": "/ru/projects/mr-group/",
+      "viewport": {
+        "contentWidth": 383,
+        "height": 620,
+        "width": 390
+      }
+    }
+  },
+  {
+    "lang": "ru",
+    "path": "projects/symphony/",
+    "audit": {
+      "bodyFont": "Onest, Arial, sans-serif",
+      "clippedText": [],
+      "displayFont": "Commissioner, Arial, sans-serif",
+      "imageTitleCollisions": [],
+      "lang": "ru",
+      "overflow": 0,
+      "smallKeyTargets": [],
+      "textOutside": [],
+      "url": "/ru/projects/symphony/",
+      "viewport": {
+        "contentWidth": 383,
+        "height": 620,
+        "width": 390
+      }
+    }
+  },
+  {
+    "lang": "ru",
+    "path": "projects/estate/",
+    "audit": {
+      "bodyFont": "Onest, Arial, sans-serif",
+      "clippedText": [],
+      "displayFont": "Commissioner, Arial, sans-serif",
+      "imageTitleCollisions": [],
+      "lang": "ru",
+      "overflow": 0,
+      "smallKeyTargets": [],
+      "textOutside": [],
+      "url": "/ru/projects/estate/",
+      "viewport": {
+        "contentWidth": 383,
+        "height": 620,
+        "width": 390
+      }
+    }
+  },
+  {
+    "lang": "ru",
+    "path": "projects/print/",
+    "audit": {
+      "bodyFont": "Onest, Arial, sans-serif",
+      "clippedText": [],
+      "displayFont": "Commissioner, Arial, sans-serif",
+      "imageTitleCollisions": [],
+      "lang": "ru",
+      "overflow": 0,
+      "smallKeyTargets": [],
+      "textOutside": [],
+      "url": "/ru/projects/print/",
+      "viewport": {
+        "contentWidth": 383,
+        "height": 620,
+        "width": 390
+      }
+    }
+  },
+  {
+    "lang": "ru",
+    "path": "projects/graphic/",
+    "audit": {
+      "bodyFont": "Onest, Arial, sans-serif",
+      "clippedText": [],
+      "displayFont": "Commissioner, Arial, sans-serif",
+      "imageTitleCollisions": [],
+      "lang": "ru",
+      "overflow": 0,
+      "smallKeyTargets": [],
+      "textOutside": [],
+      "url": "/ru/projects/graphic/",
+      "viewport": {
+        "contentWidth": 383,
+        "height": 620,
+        "width": 390
+      }
+    }
+  },
+  {
+    "lang": "en",
+    "path": "projects/pushkin-museum/",
+    "audit": {
+      "bodyFont": "Onest, Arial, sans-serif",
+      "clippedText": [],
+      "displayFont": "Commissioner, Arial, sans-serif",
+      "imageTitleCollisions": [],
+      "lang": "en",
+      "overflow": 0,
+      "smallKeyTargets": [],
+      "textOutside": [],
+      "url": "/en/projects/pushkin-museum/",
+      "viewport": {
+        "contentWidth": 383,
+        "height": 620,
+        "width": 390
+      }
+    }
+  },
+  {
+    "lang": "en",
+    "path": "projects/cathedral/",
+    "audit": {
+      "bodyFont": "Onest, Arial, sans-serif",
+      "clippedText": [],
+      "displayFont": "Commissioner, Arial, sans-serif",
+      "imageTitleCollisions": [],
+      "lang": "en",
+      "overflow": 0,
+      "smallKeyTargets": [],
+      "textOutside": [],
+      "url": "/en/projects/cathedral/",
+      "viewport": {
+        "contentWidth": 383,
+        "height": 620,
+        "width": 390
+      }
+    }
+  },
+  {
+    "lang": "en",
+    "path": "projects/zarina-rogov/",
+    "audit": {
+      "bodyFont": "Onest, Arial, sans-serif",
+      "clippedText": [],
+      "displayFont": "Commissioner, Arial, sans-serif",
+      "imageTitleCollisions": [],
+      "lang": "en",
+      "overflow": 0,
+      "smallKeyTargets": [],
+      "textOutside": [],
+      "url": "/en/projects/zarina-rogov/",
+      "viewport": {
+        "contentWidth": 383,
+        "height": 620,
+        "width": 390
+      }
+    }
+  },
+  {
+    "lang": "en",
+    "path": "projects/hamlet/",
+    "audit": {
+      "bodyFont": "Onest, Arial, sans-serif",
+      "clippedText": [],
+      "displayFont": "Commissioner, Arial, sans-serif",
+      "imageTitleCollisions": [],
+      "lang": "en",
+      "overflow": 0,
+      "smallKeyTargets": [],
+      "textOutside": [],
+      "url": "/en/projects/hamlet/",
+      "viewport": {
+        "contentWidth": 383,
+        "height": 620,
+        "width": 390
+      }
+    }
+  },
+  {
+    "lang": "en",
+    "path": "projects/sminex/",
+    "audit": {
+      "bodyFont": "Onest, Arial, sans-serif",
+      "clippedText": [],
+      "displayFont": "Commissioner, Arial, sans-serif",
+      "imageTitleCollisions": [],
+      "lang": "en",
+      "overflow": 0,
+      "smallKeyTargets": [],
+      "textOutside": [],
+      "url": "/en/projects/sminex/",
+      "viewport": {
+        "contentWidth": 383,
+        "height": 620,
+        "width": 390
+      }
+    }
+  },
+  {
+    "lang": "en",
+    "path": "projects/art-auction/",
+    "audit": {
+      "bodyFont": "Onest, Arial, sans-serif",
+      "clippedText": [],
+      "displayFont": "Commissioner, Arial, sans-serif",
+      "imageTitleCollisions": [],
+      "lang": "en",
+      "overflow": 0,
+      "smallKeyTargets": [],
+      "textOutside": [],
+      "url": "/en/projects/art-auction/",
+      "viewport": {
+        "contentWidth": 383,
+        "height": 620,
+        "width": 390
+      }
+    }
+  },
+  {
+    "lang": "en",
+    "path": "projects/circus/",
+    "audit": {
+      "bodyFont": "Onest, Arial, sans-serif",
+      "clippedText": [],
+      "displayFont": "Commissioner, Arial, sans-serif",
+      "imageTitleCollisions": [],
+      "lang": "en",
+      "overflow": 0,
+      "smallKeyTargets": [],
+      "textOutside": [],
+      "url": "/en/projects/circus/",
+      "viewport": {
+        "contentWidth": 383,
+        "height": 620,
+        "width": 390
+      }
+    }
+  },
+  {
+    "lang": "en",
+    "path": "projects/blazar/",
+    "audit": {
+      "bodyFont": "Onest, Arial, sans-serif",
+      "clippedText": [],
+      "displayFont": "Commissioner, Arial, sans-serif",
+      "imageTitleCollisions": [],
+      "lang": "en",
+      "overflow": 0,
+      "smallKeyTargets": [],
+      "textOutside": [],
+      "url": "/en/projects/blazar/",
+      "viewport": {
+        "contentWidth": 383,
+        "height": 620,
+        "width": 390
+      }
+    }
+  },
+  {
+    "lang": "en",
+    "path": "projects/winter-moscow/",
+    "audit": {
+      "bodyFont": "Onest, Arial, sans-serif",
+      "clippedText": [],
+      "displayFont": "Commissioner, Arial, sans-serif",
+      "imageTitleCollisions": [],
+      "lang": "en",
+      "overflow": 0,
+      "smallKeyTargets": [],
+      "textOutside": [],
+      "url": "/en/projects/winter-moscow/",
+      "viewport": {
+        "contentWidth": 383,
+        "height": 620,
+        "width": 390
+      }
+    }
+  },
+  {
+    "lang": "en",
+    "path": "projects/alfa-bank/",
+    "audit": {
+      "bodyFont": "Onest, Arial, sans-serif",
+      "clippedText": [],
+      "displayFont": "Commissioner, Arial, sans-serif",
+      "imageTitleCollisions": [],
+      "lang": "en",
+      "overflow": 0,
+      "smallKeyTargets": [],
+      "textOutside": [],
+      "url": "/en/projects/alfa-bank/",
+      "viewport": {
+        "contentWidth": 383,
+        "height": 620,
+        "width": 390
+      }
+    }
+  },
+  {
+    "lang": "en",
+    "path": "projects/product-launch/",
+    "audit": {
+      "bodyFont": "Onest, Arial, sans-serif",
+      "clippedText": [],
+      "displayFont": "Commissioner, Arial, sans-serif",
+      "imageTitleCollisions": [],
+      "lang": "en",
+      "overflow": 0,
+      "smallKeyTargets": [],
+      "textOutside": [],
+      "url": "/en/projects/product-launch/",
+      "viewport": {
+        "contentWidth": 383,
+        "height": 620,
+        "width": 390
+      }
+    }
+  },
+  {
+    "lang": "en",
+    "path": "projects/mr-group/",
+    "audit": {
+      "bodyFont": "Onest, Arial, sans-serif",
+      "clippedText": [],
+      "displayFont": "Commissioner, Arial, sans-serif",
+      "imageTitleCollisions": [],
+      "lang": "en",
+      "overflow": 0,
+      "smallKeyTargets": [],
+      "textOutside": [],
+      "url": "/en/projects/mr-group/",
+      "viewport": {
+        "contentWidth": 383,
+        "height": 620,
+        "width": 390
+      }
+    }
+  },
+  {
+    "lang": "en",
+    "path": "projects/symphony/",
+    "audit": {
+      "bodyFont": "Onest, Arial, sans-serif",
+      "clippedText": [],
+      "displayFont": "Commissioner, Arial, sans-serif",
+      "imageTitleCollisions": [],
+      "lang": "en",
+      "overflow": 0,
+      "smallKeyTargets": [],
+      "textOutside": [],
+      "url": "/en/projects/symphony/",
+      "viewport": {
+        "contentWidth": 383,
+        "height": 620,
+        "width": 390
+      }
+    }
+  },
+  {
+    "lang": "en",
+    "path": "projects/estate/",
+    "audit": {
+      "bodyFont": "Onest, Arial, sans-serif",
+      "clippedText": [],
+      "displayFont": "Commissioner, Arial, sans-serif",
+      "imageTitleCollisions": [],
+      "lang": "en",
+      "overflow": 0,
+      "smallKeyTargets": [],
+      "textOutside": [],
+      "url": "/en/projects/estate/",
+      "viewport": {
+        "contentWidth": 383,
+        "height": 620,
+        "width": 390
+      }
+    }
+  },
+  {
+    "lang": "en",
+    "path": "projects/print/",
+    "audit": {
+      "bodyFont": "Onest, Arial, sans-serif",
+      "clippedText": [],
+      "displayFont": "Commissioner, Arial, sans-serif",
+      "imageTitleCollisions": [],
+      "lang": "en",
+      "overflow": 0,
+      "smallKeyTargets": [],
+      "textOutside": [],
+      "url": "/en/projects/print/",
+      "viewport": {
+        "contentWidth": 383,
+        "height": 620,
+        "width": 390
+      }
+    }
+  },
+  {
+    "lang": "en",
+    "path": "projects/graphic/",
+    "audit": {
+      "bodyFont": "Onest, Arial, sans-serif",
+      "clippedText": [],
+      "displayFont": "Commissioner, Arial, sans-serif",
+      "imageTitleCollisions": [],
+      "lang": "en",
+      "overflow": 0,
+      "smallKeyTargets": [],
+      "textOutside": [],
+      "url": "/en/projects/graphic/",
+      "viewport": {
+        "contentWidth": 383,
+        "height": 620,
+        "width": 390
+      }
+    }
+  }
+]

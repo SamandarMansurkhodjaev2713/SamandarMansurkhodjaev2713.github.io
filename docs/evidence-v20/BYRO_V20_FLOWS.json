@@ -1,0 +1,12 @@
+{
+  "archive": {
+    "url": "?view=grid&filter=set",
+    "grid": true,
+    "count": 2,
+    "text": "Projects: 2"
+  },
+  "brief": {
+    "ready": "ready",
+    "valid": true
+  }
+}

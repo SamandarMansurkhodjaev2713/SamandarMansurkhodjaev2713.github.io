@@ -1,0 +1,534 @@
+[
+  {
+    "width": 360,
+    "path": "/ru/",
+    "broken": [],
+    "out": [],
+    "overflow": 0
+  },
+  {
+    "width": 360,
+    "path": "/en/",
+    "broken": [],
+    "out": [],
+    "overflow": 0
+  },
+  {
+    "width": 360,
+    "path": "/ru/projects/",
+    "broken": [],
+    "out": [],
+    "overflow": 0
+  },
+  {
+    "width": 360,
+    "path": "/en/projects/",
+    "broken": [],
+    "out": [],
+    "overflow": 0
+  },
+  {
+    "width": 360,
+    "path": "/ru/services/",
+    "broken": [],
+    "out": [],
+    "overflow": 76
+  },
+  {
+    "width": 360,
+    "path": "/en/services/",
+    "broken": [],
+    "out": [],
+    "overflow": 0
+  },
+  {
+    "width": 360,
+    "path": "/ru/studio/",
+    "broken": [],
+    "out": [
+      "Режиссура.\nСценография.\nПродюсирование."
+    ],
+    "overflow": 39
+  },
+  {
+    "width": 360,
+    "path": "/en/studio/",
+    "broken": [],
+    "out": [],
+    "overflow": 0
+  },
+  {
+    "width": 360,
+    "path": "/ru/contact/",
+    "broken": [],
+    "out": [],
+    "overflow": 0
+  },
+  {
+    "width": 360,
+    "path": "/en/contact/",
+    "broken": [],
+    "out": [],
+    "overflow": 0
+  },
+  {
+    "width": 360,
+    "path": "/ru/projects/cathedral/",
+    "broken": [],
+    "out": [],
+    "overflow": 0
+  },
+  {
+    "width": 360,
+    "path": "/en/projects/zarina-rogov/",
+    "broken": [],
+    "out": [],
+    "overflow": 0
+  },
+  {
+    "width": 390,
+    "path": "/ru/",
+    "broken": [],
+    "out": [],
+    "overflow": 0
+  },
+  {
+    "width": 390,
+    "path": "/en/",
+    "broken": [],
+    "out": [],
+    "overflow": 0
+  },
+  {
+    "width": 390,
+    "path": "/ru/projects/",
+    "broken": [],
+    "out": [],
+    "overflow": 0
+  },
+  {
+    "width": 390,
+    "path": "/en/projects/",
+    "broken": [],
+    "out": [],
+    "overflow": 0
+  },
+  {
+    "width": 390,
+    "path": "/ru/services/",
+    "broken": [],
+    "out": [],
+    "overflow": 79
+  },
+  {
+    "width": 390,
+    "path": "/en/services/",
+    "broken": [],
+    "out": [],
+    "overflow": 0
+  },
+  {
+    "width": 390,
+    "path": "/ru/studio/",
+    "broken": [],
+    "out": [
+      "Режиссура.\nСценография.\nПродюсирование."
+    ],
+    "overflow": 39
+  },
+  {
+    "width": 390,
+    "path": "/en/studio/",
+    "broken": [],
+    "out": [],
+    "overflow": 0
+  },
+  {
+    "width": 390,
+    "path": "/ru/contact/",
+    "broken": [],
+    "out": [],
+    "overflow": 0
+  },
+  {
+    "width": 390,
+    "path": "/en/contact/",
+    "broken": [],
+    "out": [],
+    "overflow": 0
+  },
+  {
+    "width": 390,
+    "path": "/ru/projects/cathedral/",
+    "broken": [],
+    "out": [],
+    "overflow": 0
+  },
+  {
+    "width": 390,
+    "path": "/en/projects/zarina-rogov/",
+    "broken": [],
+    "out": [],
+    "overflow": 0
+  },
+  {
+    "width": 768,
+    "path": "/ru/",
+    "broken": [],
+    "out": [],
+    "overflow": 0
+  },
+  {
+    "width": 768,
+    "path": "/en/",
+    "broken": [],
+    "out": [],
+    "overflow": 0
+  },
+  {
+    "width": 768,
+    "path": "/ru/projects/",
+    "broken": [],
+    "out": [],
+    "overflow": 0
+  },
+  {
+    "width": 768,
+    "path": "/en/projects/",
+    "broken": [],
+    "out": [],
+    "overflow": 0
+  },
+  {
+    "width": 768,
+    "path": "/ru/services/",
+    "broken": [],
+    "out": [],
+    "overflow": 0
+  },
+  {
+    "width": 768,
+    "path": "/en/services/",
+    "broken": [],
+    "out": [],
+    "overflow": 0
+  },
+  {
+    "width": 768,
+    "path": "/ru/studio/",
+    "broken": [],
+    "out": [],
+    "overflow": 0
+  },
+  {
+    "width": 768,
+    "path": "/en/studio/",
+    "broken": [],
+    "out": [],
+    "overflow": 0
+  },
+  {
+    "width": 768,
+    "path": "/ru/contact/",
+    "broken": [],
+    "out": [],
+    "overflow": 0
+  },
+  {
+    "width": 768,
+    "path": "/en/contact/",
+    "broken": [],
+    "out": [],
+    "overflow": 0
+  },
+  {
+    "width": 768,
+    "path": "/ru/projects/cathedral/",
+    "broken": [],
+    "out": [],
+    "overflow": 0
+  },
+  {
+    "width": 768,
+    "path": "/en/projects/zarina-rogov/",
+    "broken": [],
+    "out": [],
+    "overflow": 0
+  },
+  {
+    "width": 1024,
+    "path": "/ru/",
+    "broken": [],
+    "out": [],
+    "overflow": 0
+  },
+  {
+    "width": 1024,
+    "path": "/en/",
+    "broken": [],
+    "out": [],
+    "overflow": 0
+  },
+  {
+    "width": 1024,
+    "path": "/ru/projects/",
+    "broken": [],
+    "out": [],
+    "overflow": 0
+  },
+  {
+    "width": 1024,
+    "path": "/en/projects/",
+    "broken": [],
+    "out": [],
+    "overflow": 0
+  },
+  {
+    "width": 1024,
+    "path": "/ru/services/",
+    "broken": [],
+    "out": [],
+    "overflow": 0
+  },
+  {
+    "width": 1024,
+    "path": "/en/services/",
+    "broken": [],
+    "out": [],
+    "overflow": 0
+  },
+  {
+    "width": 1024,
+    "path": "/ru/studio/",
+    "broken": [],
+    "out": [],
+    "overflow": 0
+  },
+  {
+    "width": 1024,
+    "path": "/en/studio/",
+    "broken": [],
+    "out": [],
+    "overflow": 0
+  },
+  {
+    "width": 1024,
+    "path": "/ru/contact/",
+    "broken": [],
+    "out": [],
+    "overflow": 0
+  },
+  {
+    "width": 1024,
+    "path": "/en/contact/",
+    "broken": [],
+    "out": [],
+    "overflow": 0
+  },
+  {
+    "width": 1024,
+    "path": "/ru/projects/cathedral/",
+    "broken": [],
+    "out": [],
+    "overflow": 0
+  },
+  {
+    "width": 1024,
+    "path": "/en/projects/zarina-rogov/",
+    "broken": [],
+    "out": [],
+    "overflow": 0
+  },
+  {
+    "width": 1440,
+    "path": "/ru/",
+    "broken": [],
+    "out": [],
+    "overflow": 0
+  },
+  {
+    "width": 1440,
+    "path": "/en/",
+    "broken": [],
+    "out": [],
+    "overflow": 0
+  },
+  {
+    "width": 1440,
+    "path": "/ru/projects/",
+    "broken": [],
+    "out": [],
+    "overflow": 0
+  },
+  {
+    "width": 1440,
+    "path": "/en/projects/",
+    "broken": [],
+    "out": [],
+    "overflow": 0
+  },
+  {
+    "width": 1440,
+    "path": "/ru/services/",
+    "broken": [],
+    "out": [],
+    "overflow": 0
+  },
+  {
+    "width": 1440,
+    "path": "/en/services/",
+    "broken": [],
+    "out": [],
+    "overflow": 0
+  },
+  {
+    "width": 1440,
+    "path": "/ru/studio/",
+    "broken": [],
+    "out": [],
+    "overflow": 0
+  },
+  {
+    "width": 1440,
+    "path": "/en/studio/",
+    "broken": [],
+    "out": [],
+    "overflow": 0
+  },
+  {
+    "width": 1440,
+    "path": "/ru/contact/",
+    "broken": [],
+    "out": [],
+    "overflow": 0
+  },
+  {
+    "width": 1440,
+    "path": "/en/contact/",
+    "broken": [],
+    "out": [],
+    "overflow": 0
+  },
+  {
+    "width": 1440,
+    "path": "/ru/projects/cathedral/",
+    "broken": [],
+    "out": [],
+    "overflow": 0
+  },
+  {
+    "width": 1440,
+    "path": "/en/projects/zarina-rogov/",
+    "broken": [],
+    "out": [],
+    "overflow": 0
+  },
+  {
+    "width": 1920,
+    "path": "/ru/",
+    "broken": [],
+    "out": [],
+    "overflow": 0
+  },
+  {
+    "width": 1920,
+    "path": "/en/",
+    "broken": [],
+    "out": [],
+    "overflow": 0
+  },
+  {
+    "width": 1920,
+    "path": "/ru/projects/",
+    "broken": [],
+    "out": [],
+    "overflow": 0
+  },
+  {
+    "width": 1920,
+    "path": "/en/projects/",
+    "broken": [],
+    "out": [],
+    "overflow": 0
+  },
+  {
+    "width": 1920,
+    "path": "/ru/services/",
+    "broken": [],
+    "out": [],
+    "overflow": 0
+  },
+  {
+    "width": 1920,
+    "path": "/en/services/",
+    "broken": [],
+    "out": [],
+    "overflow": 0
+  },
+  {
+    "width": 1920,
+    "path": "/ru/studio/",
+    "broken": [],
+    "out": [],
+    "overflow": 0
+  },
+  {
+    "width": 1920,
+    "path": "/en/studio/",
+    "broken": [],
+    "out": [],
+    "overflow": 0
+  },
+  {
+    "width": 1920,
+    "path": "/ru/contact/",
+    "broken": [],
+    "out": [],
+    "overflow": 0
+  },
+  {
+    "width": 1920,
+    "path": "/en/contact/",
+    "broken": [],
+    "out": [],
+    "overflow": 0
+  },
+  {
+    "width": 1920,
+    "path": "/ru/projects/cathedral/",
+    "broken": [],
+    "out": [],
+    "overflow": 0
+  },
+  {
+    "width": 1920,
+    "path": "/en/projects/zarina-rogov/",
+    "broken": [],
+    "out": [],
+    "overflow": 0
+  },
+  {
+    "width": 360,
+    "path": "/ru/services/",
+    "afterFix": true,
+    "overflow": 76
+  },
+  {
+    "width": 360,
+    "path": "/ru/studio/",
+    "afterFix": true,
+    "overflow": 22
+  },
+  {
+    "width": 390,
+    "path": "/ru/services/",
+    "afterFix": true,
+    "overflow": 79
+  },
+  {
+    "width": 390,
+    "path": "/ru/studio/",
+    "afterFix": true,
+    "overflow": 21
+  }
+]

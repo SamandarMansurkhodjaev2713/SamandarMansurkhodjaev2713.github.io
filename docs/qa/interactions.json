@@ -1,0 +1,20 @@
+{
+  "archive": {
+    "count": "Проектов: 2",
+    "mode": "archive-list",
+    "visible": 2
+  },
+  "locale": {
+    "lang": "en",
+    "url": "http://localhost:4173/en/projects/?filter=set&view=index"
+  },
+  "escape": {
+    "focus": true,
+    "open": false
+  },
+  "reduced": {
+    "heroPosition": "relative",
+    "montagePosition": "relative",
+    "overflow": 0
+  }
+}

@@ -1,0 +1,167 @@
+[
+  {
+    "selector": ".hero-base .action",
+    "index": 0,
+    "text": "Смотреть проекты",
+    "x": 1160.8796844482422,
+    "y": 711.9884872436523,
+    "hit": true,
+    "labelTransform": "none",
+    "mode": "action",
+    "replaced": true
+  },
+  {
+    "selector": ".locale",
+    "index": 0,
+    "text": "EN",
+    "x": 1168.2180490493774,
+    "y": 1,
+    "hit": true,
+    "labelTransform": "none",
+    "mode": "locale",
+    "replaced": true
+  },
+  {
+    "selector": "[data-menu-button]",
+    "index": 0,
+    "text": "Меню",
+    "x": 1284.3819854736328,
+    "y": 19.64824151992798,
+    "hit": true,
+    "labelTransform": "none",
+    "mode": "menu",
+    "replaced": true
+  },
+  {
+    "selector": "[data-work-row]",
+    "index": 0,
+    "text": "01Пушкинский музейГМИИ им. А. С. Пушкина, Москва ·",
+    "x": 322.22563247680665,
+    "y": 510.4225387573242,
+    "hit": true,
+    "labelTransform": "none",
+    "mode": "project",
+    "replaced": true
+  },
+  {
+    "selector": "[data-work-row]",
+    "index": 1,
+    "text": "02Кафедральный соборСобор святых Петра и Павла, Мо",
+    "x": 322.22563247680665,
+    "y": 510.4580307006836,
+    "hit": true,
+    "labelTransform": "none",
+    "mode": "project",
+    "replaced": true
+  },
+  {
+    "selector": "[data-work-row]",
+    "index": 2,
+    "text": "03ZARINA × ROGOVКультурный центр BLAR · 2025",
+    "x": 322.22563247680665,
+    "y": 510.4935531616211,
+    "hit": true,
+    "labelTransform": "none",
+    "mode": "project",
+    "replaced": true
+  },
+  {
+    "selector": "[data-work-row]",
+    "index": 3,
+    "text": "04ГамлетТеатр «Около дома Станиславского» · 2024",
+    "x": 322.22563247680665,
+    "y": 510.52904510498047,
+    "hit": true,
+    "labelTransform": "none",
+    "mode": "project",
+    "replaced": true
+  },
+  {
+    "selector": "[data-work-row]",
+    "index": 4,
+    "text": "05SminexNoodome",
+    "x": 322.22563247680665,
+    "y": 509.4282150268554,
+    "hit": true,
+    "labelTransform": "none",
+    "mode": "project",
+    "replaced": true
+  },
+  {
+    "selector": "[data-work-row]",
+    "index": 5,
+    "text": "06Аукцион искусства",
+    "x": 322.22563247680665,
+    "y": 509.9342575073242,
+    "hit": true,
+    "labelTransform": "none",
+    "mode": "project",
+    "replaced": true
+  },
+  {
+    "selector": ".service-row",
+    "index": 0,
+    "text": "СобытияКонцерты и перформансы, презентации, открыт",
+    "x": 518.8085243225098,
+    "y": 510.47581481933594,
+    "hit": true,
+    "labelTransform": "none",
+    "mode": "action",
+    "replaced": true
+  },
+  {
+    "selector": ".service-row",
+    "index": 1,
+    "text": "Сет-дизайнОформление пространств, сезонный декор, ",
+    "x": 518.8085243225098,
+    "y": 509.4459838867187,
+    "hit": true,
+    "labelTransform": "none",
+    "mode": "action",
+    "replaced": true
+  },
+  {
+    "selector": ".service-row",
+    "index": 2,
+    "text": "Коммерческие интеграцииПоп-ап форматы, партнёрские",
+    "x": 518.8085243225098,
+    "y": 510.01414489746094,
+    "hit": true,
+    "labelTransform": "none",
+    "mode": "action",
+    "replaced": true
+  },
+  {
+    "selector": "[data-studio] .action",
+    "index": 0,
+    "text": "Подробнее о команде",
+    "x": 1078.7179122924804,
+    "y": 510.369255065918,
+    "hit": true,
+    "labelTransform": "none",
+    "mode": "action",
+    "replaced": true
+  },
+  {
+    "selector": ".contact-summary .action",
+    "index": 0,
+    "text": "Обсудить проект",
+    "x": 787.0213836669922,
+    "y": 509.76556396484375,
+    "hit": true,
+    "labelTransform": "none",
+    "mode": "action",
+    "replaced": true
+  },
+  {
+    "selector": ".contact-summary .action:nth-child(2)",
+    "index": 0,
+    "text": "Написать в Telegram",
+    "x": 1153.0431640625,
+    "y": 509.76556396484375,
+    "hit": true,
+    "labelTransform": "none",
+    "mode": "action",
+    "replaced": true
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "name": "manifesto",
+    "route": "/ru/#approach",
+    "mode": "reduced-motion still"
+  },
+  {
+    "name": "museum-chapter",
+    "route": "/ru/#chapter",
+    "mode": "reduced-motion still"
+  },
+  {
+    "name": "project-index",
+    "route": "/ru/#selected",
+    "mode": "reduced-motion still"
+  },
+  {
+    "name": "services",
+    "route": "/ru/#expertise",
+    "mode": "reduced-motion still"
+  },
+  {
+    "name": "studio",
+    "route": "/ru/studio/",
+    "mode": "reduced-motion still"
+  },
+  {
+    "name": "contact",
+    "route": "/ru/#contact",
+    "mode": "reduced-motion still"
+  }
+]

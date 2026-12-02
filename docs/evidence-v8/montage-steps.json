@@ -1,0 +1,32 @@
+[
+  {
+    "issues": [
+      {
+        "decoded": true,
+        "src": "http://localhost:4173/assets/media/cathedral-01-1440.webp"
+      }
+    ],
+    "title": "Свет.",
+    "y": 9248.75
+  },
+  {
+    "issues": [
+      {
+        "decoded": true,
+        "src": "http://localhost:4173/assets/media/sminex-01-1440.webp"
+      }
+    ],
+    "title": "Пространство.",
+    "y": 9837.5
+  },
+  {
+    "issues": [
+      {
+        "decoded": true,
+        "src": "http://localhost:4173/assets/media/hamlet-01-1440.webp"
+      }
+    ],
+    "title": "Человек.",
+    "y": 10398.75
+  }
+]

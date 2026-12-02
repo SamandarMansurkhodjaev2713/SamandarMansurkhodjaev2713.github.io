@@ -1,0 +1,139 @@
+{
+  "scenes": [
+    {
+      "section": "opening-0",
+      "world": "hero",
+      "mode": "read",
+      "native": "none"
+    },
+    {
+      "section": "opening-0.33",
+      "world": "event",
+      "mode": "read",
+      "native": "none"
+    },
+    {
+      "section": "opening-0.51",
+      "world": "place",
+      "mode": "read",
+      "native": "none"
+    },
+    {
+      "section": "opening-0.71",
+      "world": "light",
+      "mode": "read",
+      "native": "none"
+    },
+    {
+      "section": "opening-0.91",
+      "world": "gather",
+      "mode": "read",
+      "native": "none"
+    },
+    {
+      "section": "montage-0",
+      "world": "light",
+      "mode": "read"
+    },
+    {
+      "section": "montage-0.39",
+      "world": "space",
+      "mode": "read"
+    },
+    {
+      "section": "montage-0.76",
+      "world": "people",
+      "mode": "read"
+    }
+  ],
+  "controls": [
+    {
+      "selector": ".work-row",
+      "index": 0,
+      "world": "work",
+      "mode": "project",
+      "hit": "work-row is-active"
+    },
+    {
+      "selector": ".work-row",
+      "index": 1,
+      "world": "work",
+      "mode": "project",
+      "hit": "work-row is-active"
+    },
+    {
+      "selector": ".work-row",
+      "index": 2,
+      "world": "work",
+      "mode": "project",
+      "hit": "work-row is-active"
+    },
+    {
+      "selector": ".work-row",
+      "index": 3,
+      "world": "work",
+      "mode": "project",
+      "hit": "work-row is-active"
+    },
+    {
+      "selector": ".work-row",
+      "index": 4,
+      "world": "work",
+      "mode": "project",
+      "hit": "work-row is-active"
+    },
+    {
+      "selector": ".work-row",
+      "index": 5,
+      "world": "work",
+      "mode": "project",
+      "hit": "work-row is-active"
+    },
+    {
+      "selector": ".service-row",
+      "index": 0,
+      "world": "light",
+      "mode": "read"
+    },
+    {
+      "selector": ".service-row",
+      "index": 1,
+      "world": "practice",
+      "mode": "action",
+      "hit": "service-row is-active"
+    },
+    {
+      "selector": ".service-row",
+      "index": 2,
+      "world": "practice",
+      "mode": "action",
+      "hit": "service-row is-active"
+    },
+    {
+      "selector": "[data-studio] .action",
+      "index": 0,
+      "world": "people",
+      "mode": "action",
+      "hit": "action magnetic action-light"
+    },
+    {
+      "selector": ".contact-summary .action",
+      "index": 0,
+      "world": "invite",
+      "mode": "read"
+    },
+    {
+      "selector": ".contact-summary .action",
+      "index": 1,
+      "world": "invite",
+      "mode": "action",
+      "hit": "action magnetic action-light"
+    },
+    {
+      "selector": "[data-video-toggle]",
+      "index": 0,
+      "world": "light",
+      "mode": "read"
+    }
+  ]
+}

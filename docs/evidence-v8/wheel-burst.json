@@ -1,0 +1,8 @@
+{
+  "beforeThreshold": 0,
+  "afterBurst": {
+    "expected": 1069.2,
+    "y": 1068.75
+  },
+  "afterQuiet": 1068.75
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "hit": "event-room event-glimpse",
+    "mode": "scene",
+    "replaced": true,
+    "y": 0
+  },
+  {
+    "hit": "",
+    "mode": "scene",
+    "replaced": true,
+    "y": 2300
+  },
+  {
+    "hit": "montage-shot is-active",
+    "mode": "people",
+    "replaced": true,
+    "y": 7301.25
+  },
+  {
+    "hit": "montage-shot is-active",
+    "mode": "light",
+    "replaced": true,
+    "y": 7901.25
+  },
+  {
+    "hit": "montage-shot is-active",
+    "mode": "space",
+    "replaced": true,
+    "y": 8500
+  }
+]

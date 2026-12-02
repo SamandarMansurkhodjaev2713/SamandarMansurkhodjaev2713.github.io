@@ -1,0 +1,50 @@
+{
+  "controlled": true,
+  "media": [
+    {
+      "bytes": 0,
+      "ms": 4,
+      "name": "onest-normal-400.woff2",
+      "worker": true
+    },
+    {
+      "bytes": 0,
+      "ms": 3,
+      "name": "oranienbaum-normal-400.woff2",
+      "worker": true
+    },
+    {
+      "bytes": 0,
+      "ms": 3,
+      "name": "byro-mark.svg",
+      "worker": true
+    },
+    {
+      "bytes": 0,
+      "ms": 3,
+      "name": "pushkin-01-640.webp",
+      "worker": true
+    },
+    {
+      "bytes": 0,
+      "ms": 2,
+      "name": "byro-mark.svg",
+      "worker": true
+    },
+    {
+      "bytes": 0,
+      "ms": 5,
+      "name": "architectural-lines.svg",
+      "worker": true
+    }
+  ],
+  "stored": [
+    [
+      "/assets/byro-mark.svg",
+      "/assets/media/pushkin-01-640.webp",
+      "/assets/fonts/onest-normal-400.woff2",
+      "/assets/fonts/oranienbaum-normal-400.woff2",
+      "/assets/architectural-lines.svg"
+    ]
+  ]
+}

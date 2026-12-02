@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pushkin-01",
+    "ms": 41,
+    "ready": true
+  },
+  {
+    "id": "cathedral-01",
+    "ms": 98,
+    "ready": true
+  },
+  {
+    "id": "zarina-01",
+    "ms": 86,
+    "ready": true
+  },
+  {
+    "id": "auction-01",
+    "ms": 87,
+    "ready": true
+  }
+]

@@ -1,0 +1,27 @@
+[
+  {
+    "hit": "<div class=\"event-room event-glimpse\" aria-hidden=\"true\" style=\"transform: trans",
+    "mode": "scene",
+    "replaced": true
+  },
+  {
+    "hit": "<i style=\"transform: translateY(0px); opacity: 1;\">До того,</i>",
+    "mode": "rehearsal",
+    "replaced": true
+  },
+  {
+    "hit": "<figure class=\"montage-shot is-active\" data-montage-shot=\"0\" style=\"transform: t",
+    "mode": "light",
+    "replaced": true
+  },
+  {
+    "hit": "<figure class=\"montage-shot is-active\" data-montage-shot=\"1\" style=\"transform: t",
+    "mode": "space",
+    "replaced": true
+  },
+  {
+    "hit": "<figure class=\"montage-shot is-active\" data-montage-shot=\"2\" style=\"transform: t",
+    "mode": "people",
+    "replaced": true
+  }
+]

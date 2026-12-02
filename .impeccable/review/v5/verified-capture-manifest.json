@@ -1,0 +1,1068 @@
+[
+  {
+    "name": "verified-desktop-hero",
+    "state": {
+      "dpr": 0.800000011920929,
+      "h": 900,
+      "url": "http://localhost:4173/ru/#top",
+      "w": 1600,
+      "y": 0
+    },
+    "audit": {
+      "bodyFont": "Onest, Arial, sans-serif",
+      "clippedText": [],
+      "displayFont": "Oranienbaum, Georgia, serif",
+      "imageTitleCollisions": [],
+      "lang": "ru",
+      "overflow": 0,
+      "smallKeyTargets": [],
+      "textOutside": [],
+      "url": "/ru/#top",
+      "viewport": {
+        "contentWidth": 1593,
+        "height": 900,
+        "width": 1600
+      }
+    }
+  },
+  {
+    "name": "verified-desktop-event",
+    "state": {
+      "dpr": 0.800000011920929,
+      "h": 900,
+      "url": "http://localhost:4173/ru/#top",
+      "w": 1600,
+      "y": 1068.75
+    },
+    "audit": {
+      "bodyFont": "Onest, Arial, sans-serif",
+      "clippedText": [],
+      "displayFont": "Oranienbaum, Georgia, serif",
+      "imageTitleCollisions": [],
+      "lang": "ru",
+      "overflow": 0,
+      "smallKeyTargets": [],
+      "textOutside": [],
+      "url": "/ru/#top",
+      "viewport": {
+        "contentWidth": 1593,
+        "height": 900,
+        "width": 1600
+      }
+    }
+  },
+  {
+    "name": "verified-desktop-place",
+    "state": {
+      "dpr": 0.800000011920929,
+      "h": 900,
+      "url": "http://localhost:4173/ru/#top",
+      "w": 1600,
+      "y": 1652.5
+    },
+    "audit": {
+      "bodyFont": "Onest, Arial, sans-serif",
+      "clippedText": [],
+      "displayFont": "Oranienbaum, Georgia, serif",
+      "imageTitleCollisions": [],
+      "lang": "ru",
+      "overflow": 0,
+      "smallKeyTargets": [],
+      "textOutside": [],
+      "url": "/ru/#top",
+      "viewport": {
+        "contentWidth": 1593,
+        "height": 900,
+        "width": 1600
+      }
+    }
+  },
+  {
+    "name": "verified-desktop-light",
+    "state": {
+      "dpr": 0.800000011920929,
+      "h": 900,
+      "url": "http://localhost:4173/ru/#top",
+      "w": 1600,
+      "y": 2300
+    },
+    "audit": {
+      "bodyFont": "Onest, Arial, sans-serif",
+      "clippedText": [],
+      "displayFont": "Oranienbaum, Georgia, serif",
+      "imageTitleCollisions": [],
+      "lang": "ru",
+      "overflow": 0,
+      "smallKeyTargets": [],
+      "textOutside": [],
+      "url": "/ru/#top",
+      "viewport": {
+        "contentWidth": 1593,
+        "height": 900,
+        "width": 1600
+      }
+    }
+  },
+  {
+    "name": "verified-desktop-gathering",
+    "state": {
+      "dpr": 0.800000011920929,
+      "h": 900,
+      "url": "http://localhost:4173/ru/#top",
+      "w": 1600,
+      "y": 2948.75
+    },
+    "audit": {
+      "bodyFont": "Onest, Arial, sans-serif",
+      "clippedText": [],
+      "displayFont": "Oranienbaum, Georgia, serif",
+      "imageTitleCollisions": [],
+      "lang": "ru",
+      "overflow": 0,
+      "smallKeyTargets": [],
+      "textOutside": [],
+      "url": "/ru/#top",
+      "viewport": {
+        "contentWidth": 1593,
+        "height": 900,
+        "width": 1600
+      }
+    }
+  },
+  {
+    "name": "verified-desktop-museum",
+    "state": {
+      "dpr": 0.800000011920929,
+      "h": 900,
+      "url": "http://localhost:4173/ru/#top",
+      "w": 1600,
+      "y": 4140
+    },
+    "audit": {
+      "bodyFont": "Onest, Arial, sans-serif",
+      "clippedText": [],
+      "displayFont": "Oranienbaum, Georgia, serif",
+      "imageTitleCollisions": [],
+      "lang": "ru",
+      "overflow": 0,
+      "smallKeyTargets": [],
+      "textOutside": [],
+      "url": "/ru/#top",
+      "viewport": {
+        "contentWidth": 1593,
+        "height": 900,
+        "width": 1600
+      }
+    }
+  },
+  {
+    "name": "verified-desktop-selected",
+    "state": {
+      "dpr": 0.800000011920929,
+      "h": 900,
+      "url": "http://localhost:4173/ru/#top",
+      "w": 1600,
+      "y": 4932.5
+    },
+    "audit": {
+      "bodyFont": "Onest, Arial, sans-serif",
+      "clippedText": [],
+      "displayFont": "Oranienbaum, Georgia, serif",
+      "imageTitleCollisions": [],
+      "lang": "ru",
+      "overflow": 0,
+      "smallKeyTargets": [],
+      "textOutside": [],
+      "url": "/ru/#top",
+      "viewport": {
+        "contentWidth": 1593,
+        "height": 900,
+        "width": 1600
+      }
+    }
+  },
+  {
+    "name": "verified-desktop-material",
+    "state": {
+      "dpr": 0.800000011920929,
+      "h": 900,
+      "url": "http://localhost:4173/ru/#top",
+      "w": 1600,
+      "y": 6677.5
+    },
+    "audit": {
+      "bodyFont": "Onest, Arial, sans-serif",
+      "clippedText": [],
+      "displayFont": "Oranienbaum, Georgia, serif",
+      "imageTitleCollisions": [],
+      "lang": "ru",
+      "overflow": 0,
+      "smallKeyTargets": [],
+      "textOutside": [],
+      "url": "/ru/#top",
+      "viewport": {
+        "contentWidth": 1593,
+        "height": 900,
+        "width": 1600
+      }
+    }
+  },
+  {
+    "name": "verified-desktop-montage",
+    "state": {
+      "dpr": 0.800000011920929,
+      "h": 900,
+      "url": "http://localhost:4173/ru/#top",
+      "w": 1600,
+      "y": 7506.25
+    },
+    "audit": {
+      "bodyFont": "Onest, Arial, sans-serif",
+      "clippedText": [],
+      "displayFont": "Oranienbaum, Georgia, serif",
+      "imageTitleCollisions": [],
+      "lang": "ru",
+      "overflow": 0,
+      "smallKeyTargets": [],
+      "textOutside": [],
+      "url": "/ru/#top",
+      "viewport": {
+        "contentWidth": 1593,
+        "height": 900,
+        "width": 1600
+      }
+    }
+  },
+  {
+    "name": "verified-desktop-expertise",
+    "state": {
+      "dpr": 0.800000011920929,
+      "h": 900,
+      "url": "http://localhost:4173/ru/#top",
+      "w": 1600,
+      "y": 10026.25
+    },
+    "audit": {
+      "bodyFont": "Onest, Arial, sans-serif",
+      "clippedText": [],
+      "displayFont": "Oranienbaum, Georgia, serif",
+      "imageTitleCollisions": [],
+      "lang": "ru",
+      "overflow": 0,
+      "smallKeyTargets": [],
+      "textOutside": [],
+      "url": "/ru/#top",
+      "viewport": {
+        "contentWidth": 1593,
+        "height": 900,
+        "width": 1600
+      }
+    }
+  },
+  {
+    "name": "verified-desktop-studio",
+    "state": {
+      "dpr": 0.800000011920929,
+      "h": 900,
+      "url": "http://localhost:4173/ru/#top",
+      "w": 1600,
+      "y": 13096.25
+    },
+    "audit": {
+      "bodyFont": "Onest, Arial, sans-serif",
+      "clippedText": [],
+      "displayFont": "Oranienbaum, Georgia, serif",
+      "imageTitleCollisions": [],
+      "lang": "ru",
+      "overflow": 0,
+      "smallKeyTargets": [],
+      "textOutside": [],
+      "url": "/ru/#top",
+      "viewport": {
+        "contentWidth": 1593,
+        "height": 900,
+        "width": 1600
+      }
+    }
+  },
+  {
+    "name": "verified-desktop-contact",
+    "state": {
+      "dpr": 0.800000011920929,
+      "h": 900,
+      "url": "http://localhost:4173/ru/#top",
+      "w": 1600,
+      "y": 14557.5
+    },
+    "audit": {
+      "bodyFont": "Onest, Arial, sans-serif",
+      "clippedText": [],
+      "displayFont": "Oranienbaum, Georgia, serif",
+      "imageTitleCollisions": [],
+      "lang": "ru",
+      "overflow": 0,
+      "smallKeyTargets": [],
+      "textOutside": [],
+      "url": "/ru/#top",
+      "viewport": {
+        "contentWidth": 1593,
+        "height": 900,
+        "width": 1600
+      }
+    }
+  },
+  {
+    "name": "verified-desktop-footer",
+    "state": {
+      "dpr": 0.800000011920929,
+      "h": 900,
+      "url": "http://localhost:4173/ru/#top",
+      "w": 1600,
+      "y": 15011.25
+    },
+    "audit": {
+      "bodyFont": "Onest, Arial, sans-serif",
+      "clippedText": [],
+      "displayFont": "Oranienbaum, Georgia, serif",
+      "imageTitleCollisions": [],
+      "lang": "ru",
+      "overflow": 0,
+      "smallKeyTargets": [],
+      "textOutside": [],
+      "url": "/ru/#top",
+      "viewport": {
+        "contentWidth": 1593,
+        "height": 900,
+        "width": 1600
+      }
+    }
+  },
+  {
+    "name": "verified-desktop-menu",
+    "state": {
+      "dpr": 0.800000011920929,
+      "h": 900,
+      "url": "http://localhost:4173/ru/#top",
+      "w": 1600,
+      "y": 15011.25
+    },
+    "audit": {
+      "bodyFont": "Onest, Arial, sans-serif",
+      "clippedText": [],
+      "displayFont": "Oranienbaum, Georgia, serif",
+      "imageTitleCollisions": [],
+      "lang": "ru",
+      "overflow": 0,
+      "smallKeyTargets": [],
+      "textOutside": [],
+      "url": "/ru/#top",
+      "viewport": {
+        "contentWidth": 1600,
+        "height": 900,
+        "width": 1600
+      }
+    }
+  },
+  {
+    "name": "verified-desktop-grid",
+    "state": {
+      "dpr": 0.800000011920929,
+      "h": 900,
+      "url": "http://localhost:4173/en/projects/?view=grid",
+      "w": 1600,
+      "y": 617.5
+    },
+    "audit": {
+      "bodyFont": "Onest, Arial, sans-serif",
+      "clippedText": [],
+      "displayFont": "Oranienbaum, Georgia, serif",
+      "imageTitleCollisions": [],
+      "lang": "en",
+      "overflow": 0,
+      "smallKeyTargets": [],
+      "textOutside": [],
+      "url": "/en/projects/?view=grid",
+      "viewport": {
+        "contentWidth": 1593,
+        "height": 900,
+        "width": 1600
+      }
+    }
+  },
+  {
+    "name": "verified-desktop-case",
+    "state": {
+      "dpr": 0.800000011920929,
+      "h": 900,
+      "url": "http://localhost:4173/en/projects/pushkin-museum/",
+      "w": 1600,
+      "y": 0
+    },
+    "audit": {
+      "bodyFont": "Onest, Arial, sans-serif",
+      "clippedText": [],
+      "displayFont": "Oranienbaum, Georgia, serif",
+      "imageTitleCollisions": [],
+      "lang": "en",
+      "overflow": 0,
+      "smallKeyTargets": [],
+      "textOutside": [],
+      "url": "/en/projects/pushkin-museum/",
+      "viewport": {
+        "contentWidth": 1593,
+        "height": 900,
+        "width": 1600
+      }
+    }
+  },
+  {
+    "name": "verified-desktop-gallery",
+    "state": {
+      "dpr": 0.800000011920929,
+      "h": 900,
+      "url": "http://localhost:4173/en/projects/pushkin-museum/",
+      "w": 1600,
+      "y": 1777.5
+    },
+    "audit": {
+      "bodyFont": "Onest, Arial, sans-serif",
+      "clippedText": [],
+      "displayFont": "Oranienbaum, Georgia, serif",
+      "imageTitleCollisions": [],
+      "lang": "en",
+      "overflow": 0,
+      "smallKeyTargets": [],
+      "textOutside": [],
+      "url": "/en/projects/pushkin-museum/",
+      "viewport": {
+        "contentWidth": 1593,
+        "height": 900,
+        "width": 1600
+      }
+    }
+  },
+  {
+    "name": "verified-desktop-founders",
+    "state": {
+      "dpr": 0.800000011920929,
+      "h": 900,
+      "url": "http://localhost:4173/ru/studio/",
+      "w": 1600,
+      "y": 1642.5
+    },
+    "audit": {
+      "bodyFont": "Onest, Arial, sans-serif",
+      "clippedText": [],
+      "displayFont": "Oranienbaum, Georgia, serif",
+      "imageTitleCollisions": [],
+      "lang": "ru",
+      "overflow": 0,
+      "smallKeyTargets": [],
+      "textOutside": [],
+      "url": "/ru/studio/",
+      "viewport": {
+        "contentWidth": 1593,
+        "height": 900,
+        "width": 1600
+      }
+    }
+  },
+  {
+    "name": "verified-mobile-hero",
+    "state": {
+      "dpr": 0.800000011920929,
+      "h": 843,
+      "url": "http://localhost:4173/ru/#top",
+      "w": 390,
+      "y": 0
+    },
+    "audit": {
+      "bodyFont": "Onest, Arial, sans-serif",
+      "clippedText": [],
+      "displayFont": "Oranienbaum, Georgia, serif",
+      "imageTitleCollisions": [],
+      "lang": "ru",
+      "overflow": 0,
+      "smallKeyTargets": [],
+      "textOutside": [],
+      "url": "/ru/#top",
+      "viewport": {
+        "contentWidth": 383,
+        "height": 843,
+        "width": 390
+      }
+    }
+  },
+  {
+    "name": "verified-mobile-event",
+    "state": {
+      "dpr": 0.800000011920929,
+      "h": 843,
+      "url": "http://localhost:4173/ru/#top",
+      "w": 390,
+      "y": 1113.75
+    },
+    "audit": {
+      "bodyFont": "Onest, Arial, sans-serif",
+      "clippedText": [],
+      "displayFont": "Oranienbaum, Georgia, serif",
+      "imageTitleCollisions": [],
+      "lang": "ru",
+      "overflow": 0,
+      "smallKeyTargets": [],
+      "textOutside": [],
+      "url": "/ru/#top",
+      "viewport": {
+        "contentWidth": 383,
+        "height": 843,
+        "width": 390
+      }
+    }
+  },
+  {
+    "name": "verified-mobile-place",
+    "state": {
+      "dpr": 0.800000011920929,
+      "h": 843,
+      "url": "http://localhost:4173/ru/#top",
+      "w": 390,
+      "y": 1721.25
+    },
+    "audit": {
+      "bodyFont": "Onest, Arial, sans-serif",
+      "clippedText": [],
+      "displayFont": "Oranienbaum, Georgia, serif",
+      "imageTitleCollisions": [],
+      "lang": "ru",
+      "overflow": 0,
+      "smallKeyTargets": [],
+      "textOutside": [],
+      "url": "/ru/#top",
+      "viewport": {
+        "contentWidth": 383,
+        "height": 843,
+        "width": 390
+      }
+    }
+  },
+  {
+    "name": "verified-mobile-light",
+    "state": {
+      "dpr": 0.800000011920929,
+      "h": 843,
+      "url": "http://localhost:4173/ru/#top",
+      "w": 390,
+      "y": 2397.5
+    },
+    "audit": {
+      "bodyFont": "Onest, Arial, sans-serif",
+      "clippedText": [],
+      "displayFont": "Oranienbaum, Georgia, serif",
+      "imageTitleCollisions": [],
+      "lang": "ru",
+      "overflow": 0,
+      "smallKeyTargets": [],
+      "textOutside": [],
+      "url": "/ru/#top",
+      "viewport": {
+        "contentWidth": 383,
+        "height": 843,
+        "width": 390
+      }
+    }
+  },
+  {
+    "name": "verified-mobile-gathering",
+    "state": {
+      "dpr": 0.800000011920929,
+      "h": 843,
+      "url": "http://localhost:4173/ru/#top",
+      "w": 390,
+      "y": 3072.5
+    },
+    "audit": {
+      "bodyFont": "Onest, Arial, sans-serif",
+      "clippedText": [],
+      "displayFont": "Oranienbaum, Georgia, serif",
+      "imageTitleCollisions": [],
+      "lang": "ru",
+      "overflow": 0,
+      "smallKeyTargets": [],
+      "textOutside": [],
+      "url": "/ru/#top",
+      "viewport": {
+        "contentWidth": 383,
+        "height": 843,
+        "width": 390
+      }
+    }
+  },
+  {
+    "name": "verified-mobile-museum",
+    "state": {
+      "dpr": 0.800000011920929,
+      "h": 843,
+      "url": "http://localhost:4173/ru/#top",
+      "w": 390,
+      "y": 4218.75
+    },
+    "audit": {
+      "bodyFont": "Onest, Arial, sans-serif",
+      "clippedText": [],
+      "displayFont": "Oranienbaum, Georgia, serif",
+      "imageTitleCollisions": [],
+      "lang": "ru",
+      "overflow": 0,
+      "smallKeyTargets": [],
+      "textOutside": [],
+      "url": "/ru/#top",
+      "viewport": {
+        "contentWidth": 383,
+        "height": 843,
+        "width": 390
+      }
+    }
+  },
+  {
+    "name": "verified-mobile-selected",
+    "state": {
+      "dpr": 0.800000011920929,
+      "h": 843,
+      "url": "http://localhost:4173/ru/#top",
+      "w": 390,
+      "y": 4998.75
+    },
+    "audit": {
+      "bodyFont": "Onest, Arial, sans-serif",
+      "clippedText": [],
+      "displayFont": "Oranienbaum, Georgia, serif",
+      "imageTitleCollisions": [],
+      "lang": "ru",
+      "overflow": 0,
+      "smallKeyTargets": [],
+      "textOutside": [],
+      "url": "/ru/#top",
+      "viewport": {
+        "contentWidth": 383,
+        "height": 843,
+        "width": 390
+      }
+    }
+  },
+  {
+    "name": "verified-mobile-material",
+    "state": {
+      "dpr": 0.800000011920929,
+      "h": 843,
+      "url": "http://localhost:4173/ru/#top",
+      "w": 390,
+      "y": 7886.25
+    },
+    "audit": {
+      "bodyFont": "Onest, Arial, sans-serif",
+      "clippedText": [],
+      "displayFont": "Oranienbaum, Georgia, serif",
+      "imageTitleCollisions": [],
+      "lang": "ru",
+      "overflow": 0,
+      "smallKeyTargets": [],
+      "textOutside": [],
+      "url": "/ru/#top",
+      "viewport": {
+        "contentWidth": 383,
+        "height": 843,
+        "width": 390
+      }
+    }
+  },
+  {
+    "name": "verified-mobile-montage",
+    "state": {
+      "dpr": 0.800000011920929,
+      "h": 843,
+      "url": "http://localhost:4173/ru/#top",
+      "w": 390,
+      "y": 9271.25
+    },
+    "audit": {
+      "bodyFont": "Onest, Arial, sans-serif",
+      "clippedText": [],
+      "displayFont": "Oranienbaum, Georgia, serif",
+      "imageTitleCollisions": [],
+      "lang": "ru",
+      "overflow": 0,
+      "smallKeyTargets": [],
+      "textOutside": [],
+      "url": "/ru/#top",
+      "viewport": {
+        "contentWidth": 383,
+        "height": 843,
+        "width": 390
+      }
+    }
+  },
+  {
+    "name": "verified-mobile-expertise",
+    "state": {
+      "dpr": 0.800000011920929,
+      "h": 843,
+      "url": "http://localhost:4173/ru/#top",
+      "w": 390,
+      "y": 11633.75
+    },
+    "audit": {
+      "bodyFont": "Onest, Arial, sans-serif",
+      "clippedText": [],
+      "displayFont": "Oranienbaum, Georgia, serif",
+      "imageTitleCollisions": [],
+      "lang": "ru",
+      "overflow": 0,
+      "smallKeyTargets": [],
+      "textOutside": [],
+      "url": "/ru/#top",
+      "viewport": {
+        "contentWidth": 383,
+        "height": 843,
+        "width": 390
+      }
+    }
+  },
+  {
+    "name": "verified-mobile-studio",
+    "state": {
+      "dpr": 0.800000011920929,
+      "h": 843,
+      "url": "http://localhost:4173/ru/#top",
+      "w": 390,
+      "y": 13788.75
+    },
+    "audit": {
+      "bodyFont": "Onest, Arial, sans-serif",
+      "clippedText": [],
+      "displayFont": "Oranienbaum, Georgia, serif",
+      "imageTitleCollisions": [],
+      "lang": "ru",
+      "overflow": 0,
+      "smallKeyTargets": [],
+      "textOutside": [],
+      "url": "/ru/#top",
+      "viewport": {
+        "contentWidth": 383,
+        "height": 843,
+        "width": 390
+      }
+    }
+  },
+  {
+    "name": "verified-mobile-contact",
+    "state": {
+      "dpr": 0.800000011920929,
+      "h": 843,
+      "url": "http://localhost:4173/ru/#top",
+      "w": 390,
+      "y": 14782.5
+    },
+    "audit": {
+      "bodyFont": "Onest, Arial, sans-serif",
+      "clippedText": [],
+      "displayFont": "Oranienbaum, Georgia, serif",
+      "imageTitleCollisions": [],
+      "lang": "ru",
+      "overflow": 0,
+      "smallKeyTargets": [],
+      "textOutside": [],
+      "url": "/ru/#top",
+      "viewport": {
+        "contentWidth": 383,
+        "height": 843,
+        "width": 390
+      }
+    }
+  },
+  {
+    "name": "verified-mobile-footer",
+    "state": {
+      "dpr": 0.800000011920929,
+      "h": 843,
+      "url": "http://localhost:4173/ru/#top",
+      "w": 390,
+      "y": 15436.25
+    },
+    "audit": {
+      "bodyFont": "Onest, Arial, sans-serif",
+      "clippedText": [],
+      "displayFont": "Oranienbaum, Georgia, serif",
+      "imageTitleCollisions": [],
+      "lang": "ru",
+      "overflow": 0,
+      "smallKeyTargets": [],
+      "textOutside": [],
+      "url": "/ru/#top",
+      "viewport": {
+        "contentWidth": 383,
+        "height": 843,
+        "width": 390
+      }
+    }
+  },
+  {
+    "name": "verified-mobile-menu",
+    "state": {
+      "dpr": 0.800000011920929,
+      "h": 843,
+      "url": "http://localhost:4173/ru/#top",
+      "w": 390,
+      "y": 15436.25
+    },
+    "audit": {
+      "bodyFont": "Onest, Arial, sans-serif",
+      "clippedText": [],
+      "displayFont": "Oranienbaum, Georgia, serif",
+      "imageTitleCollisions": [],
+      "lang": "ru",
+      "overflow": 0,
+      "smallKeyTargets": [],
+      "textOutside": [],
+      "url": "/ru/#top",
+      "viewport": {
+        "contentWidth": 390,
+        "height": 843,
+        "width": 390
+      }
+    }
+  },
+  {
+    "name": "verified-mobile-grid",
+    "state": {
+      "dpr": 0.800000011920929,
+      "h": 843,
+      "url": "http://localhost:4173/ru/projects/?view=grid",
+      "w": 390,
+      "y": 700
+    },
+    "audit": {
+      "bodyFont": "Onest, Arial, sans-serif",
+      "clippedText": [],
+      "displayFont": "Oranienbaum, Georgia, serif",
+      "imageTitleCollisions": [],
+      "lang": "ru",
+      "overflow": 0,
+      "smallKeyTargets": [],
+      "textOutside": [],
+      "url": "/ru/projects/?view=grid",
+      "viewport": {
+        "contentWidth": 383,
+        "height": 843,
+        "width": 390
+      }
+    }
+  },
+  {
+    "name": "verified-mobile-case",
+    "state": {
+      "dpr": 0.800000011920929,
+      "h": 843,
+      "url": "http://localhost:4173/ru/projects/pushkin-museum/",
+      "w": 390,
+      "y": 0
+    },
+    "audit": {
+      "bodyFont": "Onest, Arial, sans-serif",
+      "clippedText": [],
+      "displayFont": "Oranienbaum, Georgia, serif",
+      "imageTitleCollisions": [],
+      "lang": "ru",
+      "overflow": 0,
+      "smallKeyTargets": [],
+      "textOutside": [],
+      "url": "/ru/projects/pushkin-museum/",
+      "viewport": {
+        "contentWidth": 383,
+        "height": 843,
+        "width": 390
+      }
+    }
+  },
+  {
+    "name": "verified-mobile-gallery",
+    "state": {
+      "dpr": 0.800000011920929,
+      "h": 843,
+      "url": "http://localhost:4173/ru/projects/pushkin-museum/",
+      "w": 390,
+      "y": 1898.75
+    },
+    "audit": {
+      "bodyFont": "Onest, Arial, sans-serif",
+      "clippedText": [],
+      "displayFont": "Oranienbaum, Georgia, serif",
+      "imageTitleCollisions": [],
+      "lang": "ru",
+      "overflow": 0,
+      "smallKeyTargets": [],
+      "textOutside": [],
+      "url": "/ru/projects/pushkin-museum/",
+      "viewport": {
+        "contentWidth": 383,
+        "height": 843,
+        "width": 390
+      }
+    }
+  },
+  {
+    "name": "verified-mobile-founders",
+    "state": {
+      "dpr": 0.800000011920929,
+      "h": 843,
+      "url": "http://localhost:4173/ru/studio/",
+      "w": 390,
+      "y": 1192.5
+    },
+    "audit": {
+      "bodyFont": "Onest, Arial, sans-serif",
+      "clippedText": [],
+      "displayFont": "Oranienbaum, Georgia, serif",
+      "imageTitleCollisions": [],
+      "lang": "ru",
+      "overflow": 0,
+      "smallKeyTargets": [],
+      "textOutside": [],
+      "url": "/ru/studio/",
+      "viewport": {
+        "contentWidth": 383,
+        "height": 843,
+        "width": 390
+      }
+    }
+  },
+  {
+    "name": "verified-mobile-en-event",
+    "state": {
+      "dpr": 0.800000011920929,
+      "h": 843,
+      "url": "http://localhost:4173/en/#top",
+      "w": 390,
+      "y": 1113.75
+    },
+    "audit": {
+      "bodyFont": "Onest, Arial, sans-serif",
+      "clippedText": [],
+      "displayFont": "Oranienbaum, Georgia, serif",
+      "imageTitleCollisions": [],
+      "lang": "en",
+      "overflow": 0,
+      "smallKeyTargets": [],
+      "textOutside": [],
+      "url": "/en/#top",
+      "viewport": {
+        "contentWidth": 383,
+        "height": 843,
+        "width": 390
+      }
+    }
+  },
+  {
+    "name": "verified-mobile-en-contact",
+    "state": {
+      "dpr": 0.800000011920929,
+      "h": 843,
+      "url": "http://localhost:4173/en/#top",
+      "w": 390,
+      "y": 14813.75
+    },
+    "audit": {
+      "bodyFont": "Onest, Arial, sans-serif",
+      "clippedText": [],
+      "displayFont": "Oranienbaum, Georgia, serif",
+      "imageTitleCollisions": [],
+      "lang": "en",
+      "overflow": 0,
+      "smallKeyTargets": [],
+      "textOutside": [],
+      "url": "/en/#top",
+      "viewport": {
+        "contentWidth": 383,
+        "height": 843,
+        "width": 390
+      }
+    }
+  },
+  {
+    "name": "postfix-mobile-case",
+    "state": {
+      "dpr": 0.800000011920929,
+      "h": 843,
+      "url": "http://localhost:4173/ru/projects/pushkin-museum/",
+      "w": 390,
+      "y": 0
+    },
+    "audit": {
+      "bodyFont": "Onest, Arial, sans-serif",
+      "clippedText": [],
+      "displayFont": "Oranienbaum, Georgia, serif",
+      "imageTitleCollisions": [],
+      "lang": "ru",
+      "overflow": 0,
+      "smallKeyTargets": [],
+      "textOutside": [],
+      "url": "/ru/projects/pushkin-museum/",
+      "viewport": {
+        "contentWidth": 383,
+        "height": 843,
+        "width": 390
+      }
+    }
+  },
+  {
+    "name": "postfix-mobile-case-context",
+    "state": {
+      "dpr": 0.800000011920929,
+      "h": 843,
+      "url": "http://localhost:4173/ru/projects/pushkin-museum/",
+      "w": 390,
+      "y": 541.25
+    },
+    "audit": {
+      "bodyFont": "Onest, Arial, sans-serif",
+      "clippedText": [],
+      "displayFont": "Oranienbaum, Georgia, serif",
+      "imageTitleCollisions": [],
+      "lang": "ru",
+      "overflow": 0,
+      "smallKeyTargets": [],
+      "textOutside": [],
+      "url": "/ru/projects/pushkin-museum/",
+      "viewport": {
+        "contentWidth": 383,
+        "height": 843,
+        "width": 390
+      }
+    }
+  },
+  {
+    "name": "postfix-desktop-case-context",
+    "state": {
+      "dpr": 0.800000011920929,
+      "h": 900,
+      "url": "http://localhost:4173/en/projects/pushkin-museum/",
+      "w": 1600,
+      "y": 780
+    },
+    "audit": {
+      "bodyFont": "Onest, Arial, sans-serif",
+      "clippedText": [],
+      "displayFont": "Oranienbaum, Georgia, serif",
+      "imageTitleCollisions": [],
+      "lang": "en",
+      "overflow": 0,
+      "smallKeyTargets": [],
+      "textOutside": [],
+      "url": "/en/projects/pushkin-museum/",
+      "viewport": {
+        "contentWidth": 1593,
+        "height": 900,
+        "width": 1600
+      }
+    }
+  }
+]

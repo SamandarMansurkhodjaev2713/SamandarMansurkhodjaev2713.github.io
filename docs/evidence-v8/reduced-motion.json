@@ -1,0 +1,21 @@
+{
+  "approachInert": false,
+  "heroHeight": 2713,
+  "light": true,
+  "notes": [
+    {
+      "opacity": "1",
+      "visible": "visible"
+    },
+    {
+      "opacity": "1",
+      "visible": "visible"
+    },
+    {
+      "opacity": "1",
+      "visible": "visible"
+    }
+  ],
+  "programme": "grid",
+  "programmeInert": false
+}

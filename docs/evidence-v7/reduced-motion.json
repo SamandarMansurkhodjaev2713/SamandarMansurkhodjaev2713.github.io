@@ -1,0 +1,26 @@
+{
+  "audit": {
+    "bodyFont": "Onest, Arial, sans-serif",
+    "clippedText": [],
+    "displayFont": "Oranienbaum, Georgia, serif",
+    "imageTitleCollisions": [],
+    "lang": "ru",
+    "overflow": 0,
+    "smallKeyTargets": [],
+    "textOutside": [],
+    "url": "/ru/?qa=cold-v7-final",
+    "viewport": {
+      "contentWidth": 383,
+      "height": 842,
+      "width": 390
+    }
+  },
+  "eventDisplay": "grid",
+  "eventInert": false,
+  "light": true,
+  "notes": [
+    "visible",
+    "visible",
+    "visible"
+  ]
+}

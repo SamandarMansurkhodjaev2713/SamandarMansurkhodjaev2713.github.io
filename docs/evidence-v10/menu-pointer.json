@@ -1,0 +1,17 @@
+{
+  "pointer": {
+    "enabled": true,
+    "mode": "scene",
+    "native": "none",
+    "position": "translate3d(350px, 300px, 0px)",
+    "keyboardRestored": true
+  },
+  "menu": {
+    "navInert": false,
+    "open": true,
+    "scrollTop": 0,
+    "transform": "none",
+    "closed": true,
+    "reopened": true
+  }
+}

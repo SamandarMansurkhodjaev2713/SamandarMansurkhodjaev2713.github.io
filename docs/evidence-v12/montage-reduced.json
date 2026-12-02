@@ -1,0 +1,76 @@
+{
+  "montage": [
+    {
+      "overflow": 0,
+      "photos": [
+        {
+          "fit": "contain",
+          "loaded": true
+        },
+        {
+          "fit": "contain",
+          "loaded": true
+        },
+        {
+          "fit": "contain",
+          "loaded": true
+        }
+      ],
+      "text": "Свет."
+    },
+    {
+      "overflow": 0,
+      "photos": [
+        {
+          "fit": "contain",
+          "loaded": true
+        },
+        {
+          "fit": "contain",
+          "loaded": true
+        },
+        {
+          "fit": "contain",
+          "loaded": true
+        }
+      ],
+      "text": "Пространство."
+    },
+    {
+      "overflow": 0,
+      "photos": [
+        {
+          "fit": "contain",
+          "loaded": true
+        },
+        {
+          "fit": "contain",
+          "loaded": true
+        },
+        {
+          "fit": "contain",
+          "loaded": true
+        }
+      ],
+      "text": "Человек."
+    }
+  ],
+  "reduced": {
+    "light": true,
+    "native": true,
+    "notes": [
+      {
+        "opacity": "1",
+        "visibility": "visible"
+      },
+      {
+        "opacity": "1",
+        "visibility": "visible"
+      },
+      {
+        "opacity": "1",
+        "visibility": "visible"
+      }
+    ]
+  }
+}
