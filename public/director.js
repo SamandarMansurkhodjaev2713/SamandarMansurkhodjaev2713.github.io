@@ -17,7 +17,7 @@ const easing='cubic-bezier(.16,1,.3,1)';
 const menu=$('.menu'),menuButton=$('[data-menu-button]'),closeButton=$('[data-menu-close]');
 let lastFocus=null,closeTimer=0,menuReadyTimer=0,menuGeneration=0,departing=false,menuPreviewGeneration=0,departureTimer=0;
 function captureMenuScene(){
- const candidates=$$('.hero-scene img,.event-room img,.approach-images figure img,.chapter-frame img,.row-mobile img,.montage-shot.is-active img,.service-scene img,.case-cover img,.case-gallery img,.discipline-world img,.founder-photo img,[data-studio] figure img,.studio-document img');
+ const candidates=$$('.hero-scene img,.event-room img,.approach-images figure img,.chapter-frame img,.row-mobile img,.montage-shot.is-active img,.service-scene img,.case-cover img,.case-gallery img,.discipline-world img,.founder-photo img,[data-studio] figure img,.studio-document img,.worlds-flood figure.is-active img,.film-chapter-stills img,.craft.is-active .craft-media img,.origin-photo img,.film-edit img,.film-next-frame img');
  let source=null,visibleHeight=0;
  for(const image of candidates){
   if(!image.naturalWidth)continue;
@@ -41,7 +41,7 @@ function openMenu(){
  const menuCursor=$('.cursor-layer');$('.scene-cursor')?.classList.remove('active');if(menuCursor)menu.append(menuCursor);
  const optical=$('.optical-pointer');if(optical)menu.append(optical);
  clearTimeout(menuReadyTimer);const generation=menuGeneration;
- menuReadyTimer=setTimeout(()=>{if(menu.open&&generation===menuGeneration)menu.classList.remove('is-opening');},light()?0:600);
+ menuReadyTimer=setTimeout(()=>{if(menu.open&&generation===menuGeneration){menu.classList.remove('is-opening');refreshPointerContext();}},light()?0:600);
  menu.classList.remove('is-closing','is-selecting');menu.classList.add('is-opening');
  $$('[data-menu-link]',menu).forEach(a=>a.classList.remove('is-chosen'));
  document.body.classList.add('is-menu-open');menuButton.setAttribute('aria-expanded','true');closeButton.focus({preventScroll:true});
@@ -292,6 +292,8 @@ function paint(shot){
   });
   montageWords.forEach((el,i)=>{set(el,'opacity',alphas[i].toFixed(4));set(el,'transform',`translateY(${((1-exposed[i])*28-(i<2?exposed[i+1]:0)*20).toFixed(2)}px)`);el.classList.toggle('is-active',index===i);});
   montageButtons.forEach((button,i)=>attr(button,'aria-pressed',i===index));
+  // Each cut first shows the shot through its word, then the whole frame settles into exposure.
+  [clamp(p/.08),clamp((p-.30)/.08),clamp((p-.68)/.08)].forEach((settle,i)=>{set(montageShots[i],'--settle',settle.toFixed(3));set(montageWords[i],'--settle',settle.toFixed(3));});
  }
 }
 function requestPaint(){if(openingRunning)return;if(!scheduled)scheduled=requestAnimationFrame(()=>paint());}
