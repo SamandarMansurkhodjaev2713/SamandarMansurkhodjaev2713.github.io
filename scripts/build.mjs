@@ -73,6 +73,27 @@ async function write(route,html){const dest=path.join(out,route,'index.html');aw
 for(const l of languages){await write(url(l),home(l));await write(url(l,'projects'),archive(l));await write(url(l,'services'),servicesPage(l));await write(url(l,'studio'),studioPage(l));await write(url(l,'contact'),contactPage(l));for(const [i,p] of projects.entries())await write(projectUrl(l,p),casePage(l,p,i));}
 await fs.writeFile(path.join(out,'index.html'),`<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="refresh" content="0;url=/ru/"><a href="/ru/">BYRO</a>`);
 // BYRO stays closed to crawlers; the BUTTON agency site published under /button-agency/ is open
-await fs.writeFile(path.join(out,'robots.txt'),'User-agent: *\nAllow: /button-agency/\nDisallow: /\n\nSitemap: https://samandarmansurkhodjaev2713.github.io/button-agency/sitemap.xml\n');
+await fs.writeFile(path.join(out,'robots.txt'),'User-agent: *\nAllow: /button-agency/\nAllow: /llms.txt\nDisallow: /\n\nSitemap: https://samandarmansurkhodjaev2713.github.io/button-agency/sitemap.xml\n');
+// AI crawlers look for llms.txt at the host root only; point them at the BUTTON site's own map
+const button='https://samandarmansurkhodjaev2713.github.io/button-agency';
+await fs.writeFile(path.join(out,'llms.txt'),[
+ '# BUTTON — marketing agency in Tashkent, Uzbekistan',
+ '',
+ '> The public site on this host is BUTTON (button agency), a full-service marketing agency based in Tashkent: strategy and branding, social media marketing, targeted and search advertising, lead generation and video production. It is published under /button-agency/ in Russian, Uzbek and English.',
+ '',
+ '## Start here',
+ '',
+ `- [BUTTON llms.txt](${button}/llms.txt): key facts, services, industries, case studies, articles and the agency's answers to common client questions`,
+ `- [Full text of every page](${button}/llms-full.txt): services, industries, cases and articles in all three languages`,
+ `- [Machine-readable site index](${button}/site-index.json): every URL with titles, descriptions and lastmod`,
+ `- [Sitemap](${button}/sitemap.xml)`,
+ '',
+ '## Home pages',
+ '',
+ `- [Русский](${button}/ru/)`,
+ `- [O‘zbekcha](${button}/uz/)`,
+ `- [English](${button}/en/)`,
+ '',
+].join('\n'));
 console.log(`Built ${languages.length*(5+projects.length)+1} static HTML documents`);
 
