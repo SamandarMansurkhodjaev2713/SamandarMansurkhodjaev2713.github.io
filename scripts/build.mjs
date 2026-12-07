@@ -72,6 +72,7 @@ await fs.writeFile(path.join(out,cacheScript),cacheSource);await fs.writeFile(pa
 async function write(route,html){const dest=path.join(out,route,'index.html');await fs.mkdir(path.dirname(dest),{recursive:true});await fs.writeFile(dest,html.replace('<style data-build=',openingBoot+'<style data-build='));}
 for(const l of languages){await write(url(l),home(l));await write(url(l,'projects'),archive(l));await write(url(l,'services'),servicesPage(l));await write(url(l,'studio'),studioPage(l));await write(url(l,'contact'),contactPage(l));for(const [i,p] of projects.entries())await write(projectUrl(l,p),casePage(l,p,i));}
 await fs.writeFile(path.join(out,'index.html'),`<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="refresh" content="0;url=/ru/"><a href="/ru/">BYRO</a>`);
-await fs.writeFile(path.join(out,'robots.txt'),'User-agent: *\nDisallow: /\n');
+// BYRO stays closed to crawlers; the BUTTON agency site published under /button-agency/ is open
+await fs.writeFile(path.join(out,'robots.txt'),'User-agent: *\nAllow: /button-agency/\nDisallow: /\n\nSitemap: https://samandarmansurkhodjaev2713.github.io/button-agency/sitemap.xml\n');
 console.log(`Built ${languages.length*(5+projects.length)+1} static HTML documents`);
 
