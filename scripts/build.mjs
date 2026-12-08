@@ -72,14 +72,15 @@ await fs.writeFile(path.join(out,cacheScript),cacheSource);await fs.writeFile(pa
 async function write(route,html){const dest=path.join(out,route,'index.html');await fs.mkdir(path.dirname(dest),{recursive:true});await fs.writeFile(dest,html.replace('<style data-build=',openingBoot+'<style data-build='));}
 for(const l of languages){await write(url(l),home(l));await write(url(l,'projects'),archive(l));await write(url(l,'services'),servicesPage(l));await write(url(l,'studio'),studioPage(l));await write(url(l,'contact'),contactPage(l));for(const [i,p] of projects.entries())await write(projectUrl(l,p),casePage(l,p,i));}
 await fs.writeFile(path.join(out,'index.html'),`<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="refresh" content="0;url=/ru/"><a href="/ru/">BYRO</a>`);
-// BYRO stays closed to crawlers; the BUTTON agency site published under /button-agency/ is open
-await fs.writeFile(path.join(out,'robots.txt'),'User-agent: *\nAllow: /button-agency/\nAllow: /llms.txt\nDisallow: /\n\nSitemap: https://samandarmansurkhodjaev2713.github.io/button-agency/sitemap.xml\n');
-// AI crawlers look for llms.txt at the host root only; point them at the BUTTON site's own map
-const button='https://samandarmansurkhodjaev2713.github.io/button-agency';
+// BYRO stays closed to crawlers. /button-agency/ only forwards to the BUTTON site on its own domain;
+// it stays open so crawlers can follow those redirects.
+await fs.writeFile(path.join(out,'robots.txt'),'User-agent: *\nAllow: /button-agency/\nAllow: /llms.txt\nDisallow: /\n\nSitemap: https://button-marketing-agency.uz/sitemap.xml\n');
+// AI crawlers look for llms.txt at the host root only; point them at the BUTTON site, which has moved
+const button='https://button-marketing-agency.uz';
 await fs.writeFile(path.join(out,'llms.txt'),[
  '# BUTTON — marketing agency in Tashkent, Uzbekistan',
  '',
- '> The public site on this host is BUTTON (button agency), a full-service marketing agency based in Tashkent: strategy and branding, social media marketing, targeted and search advertising, lead generation and video production. It is published under /button-agency/ in Russian, Uzbek and English.',
+ '> BUTTON (button agency) is a full-service marketing agency based in Tashkent: strategy and branding, social media marketing, targeted and search advertising, lead generation and video production. Its site has moved from /button-agency/ on this host to https://button-marketing-agency.uz (Russian, Uzbek and English); the old addresses forward there.',
  '',
  '## Start here',
  '',
